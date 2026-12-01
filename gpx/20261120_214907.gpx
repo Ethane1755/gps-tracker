@@ -1,0 +1,4990 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gpx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:agt="http://www.inmirai.com/xmlschemas/TracklogExtension/v1" version="1.0" creator="RunningFree" xmlns="http://www.topografix.com/GPX/1/0">
+<trk>
+    <trkseg>
+        <trkpt lat="24.80848648" lon="121.03237286">
+            <ele>69.0723877</ele>
+            <time>2026-11-20T13:49:17Z</time>
+            <speed>5.0</speed>
+            <course>114.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80847308" lon="121.03239893">
+            <ele>68.65283203</ele>
+            <time>2026-11-20T13:49:18Z</time>
+            <speed>11.9</speed>
+            <course>122.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8084485" lon="121.03243515">
+            <ele>69.12408447</ele>
+            <time>2026-11-20T13:49:19Z</time>
+            <speed>16.8</speed>
+            <course>129.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80840968" lon="121.03246904">
+            <ele>69.07873535</ele>
+            <time>2026-11-20T13:49:20Z</time>
+            <speed>18.9</speed>
+            <course>151.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8083683" lon="121.03248386">
+            <ele>69.74963379</ele>
+            <time>2026-11-20T13:49:21Z</time>
+            <speed>18.5</speed>
+            <course>171.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.808316" lon="121.03248259">
+            <ele>69.56170654</ele>
+            <time>2026-11-20T13:49:22Z</time>
+            <speed>22.5</speed>
+            <course>185.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80824753" lon="121.03245889">
+            <ele>69.32128906</ele>
+            <time>2026-11-20T13:49:23Z</time>
+            <speed>27.3</speed>
+            <course>196.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80816971" lon="121.03241402">
+            <ele>69.66967773</ele>
+            <time>2026-11-20T13:49:24Z</time>
+            <speed>34.3</speed>
+            <course>205.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80808971" lon="121.03236928">
+            <ele>69.4072876</ele>
+            <time>2026-11-20T13:49:25Z</time>
+            <speed>38.6</speed>
+            <course>207.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80799869" lon="121.03231362">
+            <ele>70.20635986</ele>
+            <time>2026-11-20T13:49:26Z</time>
+            <speed>40.1</speed>
+            <course>208.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80791132" lon="121.03226443">
+            <ele>70.57653809</ele>
+            <time>2026-11-20T13:49:27Z</time>
+            <speed>39.2</speed>
+            <course>208.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80783355" lon="121.03222067">
+            <ele>71.10650635</ele>
+            <time>2026-11-20T13:49:28Z</time>
+            <speed>33.9</speed>
+            <course>208.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80776488" lon="121.03217797">
+            <ele>71.31719971</ele>
+            <time>2026-11-20T13:49:29Z</time>
+            <speed>27.8</speed>
+            <course>208.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80770785" lon="121.03214375">
+            <ele>72.00402832</ele>
+            <time>2026-11-20T13:49:30Z</time>
+            <speed>25.8</speed>
+            <course>208.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80764732" lon="121.03210933">
+            <ele>72.56762695</ele>
+            <time>2026-11-20T13:49:31Z</time>
+            <speed>26.5</speed>
+            <course>208.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80758493" lon="121.03207375">
+            <ele>72.64385986</ele>
+            <time>2026-11-20T13:49:32Z</time>
+            <speed>27.8</speed>
+            <course>207.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80751853" lon="121.03203338">
+            <ele>72.47265625</ele>
+            <time>2026-11-20T13:49:33Z</time>
+            <speed>30.5</speed>
+            <course>208.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80744666" lon="121.03199352">
+            <ele>72.43121338</ele>
+            <time>2026-11-20T13:49:34Z</time>
+            <speed>33.5</speed>
+            <course>208.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80736827" lon="121.03194982">
+            <ele>72.50909424</ele>
+            <time>2026-11-20T13:49:35Z</time>
+            <speed>36.8</speed>
+            <course>207.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80728222" lon="121.03190333">
+            <ele>72.73132324</ele>
+            <time>2026-11-20T13:49:36Z</time>
+            <speed>38.7</speed>
+            <course>208.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80719641" lon="121.03185212">
+            <ele>72.14221191</ele>
+            <time>2026-11-20T13:49:37Z</time>
+            <speed>39.6</speed>
+            <course>207.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8071071" lon="121.03179989">
+            <ele>72.19915771</ele>
+            <time>2026-11-20T13:49:38Z</time>
+            <speed>41.2</speed>
+            <course>208.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80702479" lon="121.03175038">
+            <ele>71.92132568</ele>
+            <time>2026-11-20T13:49:39Z</time>
+            <speed>37.2</speed>
+            <course>208.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80694552" lon="121.03170319">
+            <ele>72.08062744</ele>
+            <time>2026-11-20T13:49:40Z</time>
+            <speed>33.5</speed>
+            <course>209.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80688225" lon="121.03166206">
+            <ele>71.74957275</ele>
+            <time>2026-11-20T13:49:41Z</time>
+            <speed>26.7</speed>
+            <course>211.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80682963" lon="121.03163167">
+            <ele>71.90777588</ele>
+            <time>2026-11-20T13:49:42Z</time>
+            <speed>20.6</speed>
+            <course>208.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80678824" lon="121.03160093">
+            <ele>71.66052246</ele>
+            <time>2026-11-20T13:49:43Z</time>
+            <speed>19.2</speed>
+            <course>218.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80675338" lon="121.03156956">
+            <ele>71.36315918</ele>
+            <time>2026-11-20T13:49:44Z</time>
+            <speed>16.7</speed>
+            <course>216.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80672233" lon="121.03155029">
+            <ele>71.46520996</ele>
+            <time>2026-11-20T13:49:45Z</time>
+            <speed>14.9</speed>
+            <course>207.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80668762" lon="121.03152582">
+            <ele>71.23022461</ele>
+            <time>2026-11-20T13:49:46Z</time>
+            <speed>15.5</speed>
+            <course>204.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8066538" lon="121.03151098">
+            <ele>71.7791748</ele>
+            <time>2026-11-20T13:49:47Z</time>
+            <speed>13.7</speed>
+            <course>202.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8066261" lon="121.03149956">
+            <ele>72.11212158</ele>
+            <time>2026-11-20T13:49:48Z</time>
+            <speed>11.6</speed>
+            <course>202.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80660151" lon="121.03149093">
+            <ele>71.92828369</ele>
+            <time>2026-11-20T13:49:49Z</time>
+            <speed>9.9</speed>
+            <course>206.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80658205" lon="121.03148184">
+            <ele>71.99969482</ele>
+            <time>2026-11-20T13:49:50Z</time>
+            <speed>7.8</speed>
+            <course>205.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80656914" lon="121.03147461">
+            <ele>71.6114502</ele>
+            <time>2026-11-20T13:49:51Z</time>
+            <speed>4.6</speed>
+            <course>208.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80655861" lon="121.03147995">
+            <ele>71.30969238</ele>
+            <time>2026-11-20T13:50:08Z</time>
+            <speed>2.8</speed>
+            <course>196.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80650801" lon="121.03144542">
+            <ele>71.18334961</ele>
+            <time>2026-11-20T13:50:09Z</time>
+            <speed>20.8</speed>
+            <course>209.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8064465" lon="121.03140334">
+            <ele>71.3416748</ele>
+            <time>2026-11-20T13:50:10Z</time>
+            <speed>29.8</speed>
+            <course>208.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80636363" lon="121.03135781">
+            <ele>71.20819092</ele>
+            <time>2026-11-20T13:50:11Z</time>
+            <speed>36.0</speed>
+            <course>207.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80627639" lon="121.03130846">
+            <ele>71.58795166</ele>
+            <time>2026-11-20T13:50:12Z</time>
+            <speed>39.9</speed>
+            <course>208.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80618584" lon="121.03125295">
+            <ele>71.48590088</ele>
+            <time>2026-11-20T13:50:13Z</time>
+            <speed>43.3</speed>
+            <course>209.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.806084" lon="121.03119293">
+            <ele>71.62365723</ele>
+            <time>2026-11-20T13:50:14Z</time>
+            <speed>46.2</speed>
+            <course>208.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80597836" lon="121.03112981">
+            <ele>71.80395508</ele>
+            <time>2026-11-20T13:50:15Z</time>
+            <speed>48.7</speed>
+            <course>208.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80586621" lon="121.03106438">
+            <ele>71.95483398</ele>
+            <time>2026-11-20T13:50:16Z</time>
+            <speed>50.6</speed>
+            <course>208.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80575552" lon="121.03100116">
+            <ele>71.60943604</ele>
+            <time>2026-11-20T13:50:17Z</time>
+            <speed>52.1</speed>
+            <course>208.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80563813" lon="121.03093398">
+            <ele>71.22094727</ele>
+            <time>2026-11-20T13:50:18Z</time>
+            <speed>52.8</speed>
+            <course>208.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80552074" lon="121.03086276">
+            <ele>70.55706787</ele>
+            <time>2026-11-20T13:50:19Z</time>
+            <speed>53.4</speed>
+            <course>208.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80540362" lon="121.03079511">
+            <ele>70.49884033</ele>
+            <time>2026-11-20T13:50:20Z</time>
+            <speed>53.4</speed>
+            <course>208.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80528288" lon="121.03072423">
+            <ele>70.8001709</ele>
+            <time>2026-11-20T13:50:21Z</time>
+            <speed>53.6</speed>
+            <course>208.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80516681" lon="121.03065471">
+            <ele>70.79174805</ele>
+            <time>2026-11-20T13:50:22Z</time>
+            <speed>53.6</speed>
+            <course>208.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80505112" lon="121.03058763">
+            <ele>70.996521</ele>
+            <time>2026-11-20T13:50:23Z</time>
+            <speed>52.6</speed>
+            <course>208.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80493934" lon="121.03052182">
+            <ele>70.88092041</ele>
+            <time>2026-11-20T13:50:24Z</time>
+            <speed>50.6</speed>
+            <course>207.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80483285" lon="121.03045962">
+            <ele>71.06518555</ele>
+            <time>2026-11-20T13:50:25Z</time>
+            <speed>47.3</speed>
+            <course>208.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80474628" lon="121.03037939">
+            <ele>72.40447998</ele>
+            <time>2026-11-20T13:50:26Z</time>
+            <speed>45.5</speed>
+            <course>208.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80465072" lon="121.03032776">
+            <ele>72.56011963</ele>
+            <time>2026-11-20T13:50:27Z</time>
+            <speed>42.2</speed>
+            <course>208.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80455972" lon="121.03027709">
+            <ele>72.61853027</ele>
+            <time>2026-11-20T13:50:28Z</time>
+            <speed>38.3</speed>
+            <course>208.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80447736" lon="121.03023085">
+            <ele>72.38140869</ele>
+            <time>2026-11-20T13:50:29Z</time>
+            <speed>35.5</speed>
+            <course>210.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80440667" lon="121.03018532">
+            <ele>72.54083252</ele>
+            <time>2026-11-20T13:50:30Z</time>
+            <speed>28.8</speed>
+            <course>210.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80434971" lon="121.03014567">
+            <ele>72.40460205</ele>
+            <time>2026-11-20T13:50:31Z</time>
+            <speed>24.0</speed>
+            <course>210.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80430601" lon="121.03012212">
+            <ele>72.90679932</ele>
+            <time>2026-11-20T13:50:32Z</time>
+            <speed>16.3</speed>
+            <course>208.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80426258" lon="121.03010232">
+            <ele>72.92193604</ele>
+            <time>2026-11-20T13:50:33Z</time>
+            <speed>17.5</speed>
+            <course>202.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80422981" lon="121.0300741">
+            <ele>72.38519287</ele>
+            <time>2026-11-20T13:50:34Z</time>
+            <speed>18.4</speed>
+            <course>217.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80420411" lon="121.03001996">
+            <ele>72.14233398</ele>
+            <time>2026-11-20T13:50:35Z</time>
+            <speed>21.9</speed>
+            <course>243.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80420138" lon="121.02994725">
+            <ele>72.12481689</ele>
+            <time>2026-11-20T13:50:36Z</time>
+            <speed>31.6</speed>
+            <course>276.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80421819" lon="121.02986495">
+            <ele>71.41851807</ele>
+            <time>2026-11-20T13:50:37Z</time>
+            <speed>35.4</speed>
+            <course>289.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80425953" lon="121.02977256">
+            <ele>70.34539795</ele>
+            <time>2026-11-20T13:50:38Z</time>
+            <speed>39.1</speed>
+            <course>298.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80430511" lon="121.029674">
+            <ele>70.26220703</ele>
+            <time>2026-11-20T13:50:39Z</time>
+            <speed>41.3</speed>
+            <course>299.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80436204" lon="121.02956179">
+            <ele>70.10412598</ele>
+            <time>2026-11-20T13:50:40Z</time>
+            <speed>47.1</speed>
+            <course>299.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8044185" lon="121.02944437">
+            <ele>69.55249023</ele>
+            <time>2026-11-20T13:50:41Z</time>
+            <speed>50.0</speed>
+            <course>296.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80447927" lon="121.02932268">
+            <ele>69.75402832</ele>
+            <time>2026-11-20T13:50:42Z</time>
+            <speed>52.9</speed>
+            <course>296.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80454256" lon="121.02918717">
+            <ele>69.23547363</ele>
+            <time>2026-11-20T13:50:43Z</time>
+            <speed>56.2</speed>
+            <course>296.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80460496" lon="121.02904779">
+            <ele>69.7288208</ele>
+            <time>2026-11-20T13:50:44Z</time>
+            <speed>57.7</speed>
+            <course>295.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80466853" lon="121.02889965">
+            <ele>69.40985107</ele>
+            <time>2026-11-20T13:50:45Z</time>
+            <speed>59.7</speed>
+            <course>295.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80473708" lon="121.02874781">
+            <ele>69.29455566</ele>
+            <time>2026-11-20T13:50:46Z</time>
+            <speed>62.5</speed>
+            <course>297.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80480732" lon="121.02859419">
+            <ele>69.296875</ele>
+            <time>2026-11-20T13:50:47Z</time>
+            <speed>62.1</speed>
+            <course>296.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80487826" lon="121.02843984">
+            <ele>69.31384277</ele>
+            <time>2026-11-20T13:50:48Z</time>
+            <speed>63.1</speed>
+            <course>296.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80494931" lon="121.02828525">
+            <ele>69.30072021</ele>
+            <time>2026-11-20T13:50:49Z</time>
+            <speed>63.3</speed>
+            <course>296.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80502122" lon="121.02812744">
+            <ele>69.02246094</ele>
+            <time>2026-11-20T13:50:50Z</time>
+            <speed>63.4</speed>
+            <course>296.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80509938" lon="121.02797707">
+            <ele>68.99688721</ele>
+            <time>2026-11-20T13:50:51Z</time>
+            <speed>63.0</speed>
+            <course>299.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80517876" lon="121.02782678">
+            <ele>68.96350098</ele>
+            <time>2026-11-20T13:50:52Z</time>
+            <speed>63.8</speed>
+            <course>302.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80525658" lon="121.02767971">
+            <ele>68.73614502</ele>
+            <time>2026-11-20T13:50:53Z</time>
+            <speed>61.4</speed>
+            <course>301.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80534007" lon="121.02753417">
+            <ele>68.16046143</ele>
+            <time>2026-11-20T13:50:54Z</time>
+            <speed>61.5</speed>
+            <course>301.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80541373" lon="121.02739593">
+            <ele>68.91143799</ele>
+            <time>2026-11-20T13:50:55Z</time>
+            <speed>57.4</speed>
+            <course>302.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80548968" lon="121.02726486">
+            <ele>69.06616211</ele>
+            <time>2026-11-20T13:50:56Z</time>
+            <speed>54.8</speed>
+            <course>302.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80556321" lon="121.02713597">
+            <ele>68.89465332</ele>
+            <time>2026-11-20T13:50:57Z</time>
+            <speed>53.7</speed>
+            <course>302.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80562995" lon="121.02701959">
+            <ele>68.66461182</ele>
+            <time>2026-11-20T13:50:58Z</time>
+            <speed>49.1</speed>
+            <course>303.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8056929" lon="121.02691559">
+            <ele>69.17651367</ele>
+            <time>2026-11-20T13:50:59Z</time>
+            <speed>43.5</speed>
+            <course>302.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80574624" lon="121.02682123">
+            <ele>69.13586426</ele>
+            <time>2026-11-20T13:51:00Z</time>
+            <speed>36.8</speed>
+            <course>301.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80579118" lon="121.02673892">
+            <ele>69.14648438</ele>
+            <time>2026-11-20T13:51:01Z</time>
+            <speed>33.1</speed>
+            <course>300.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8058345" lon="121.02666195">
+            <ele>68.90667725</ele>
+            <time>2026-11-20T13:51:02Z</time>
+            <speed>31.9</speed>
+            <course>300.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80586989" lon="121.02660511">
+            <ele>68.75830078</ele>
+            <time>2026-11-20T13:51:03Z</time>
+            <speed>23.8</speed>
+            <course>302.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80589571" lon="121.02656117">
+            <ele>68.51367188</ele>
+            <time>2026-11-20T13:51:04Z</time>
+            <speed>15.4</speed>
+            <course>301.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80591243" lon="121.02653011">
+            <ele>68.1932373</ele>
+            <time>2026-11-20T13:51:05Z</time>
+            <speed>11.6</speed>
+            <course>308.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8059289" lon="121.02650235">
+            <ele>68.24169922</ele>
+            <time>2026-11-20T13:51:06Z</time>
+            <speed>11.6</speed>
+            <course>303.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80593758" lon="121.02647413">
+            <ele>67.99279785</ele>
+            <time>2026-11-20T13:51:07Z</time>
+            <speed>9.8</speed>
+            <course>294.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80595172" lon="121.0264472">
+            <ele>68.79833984</ele>
+            <time>2026-11-20T13:51:08Z</time>
+            <speed>9.8</speed>
+            <course>300.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.805959" lon="121.02642508">
+            <ele>69.3104248</ele>
+            <time>2026-11-20T13:51:09Z</time>
+            <speed>8.7</speed>
+            <course>302.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80597827" lon="121.02639864">
+            <ele>69.38751221</ele>
+            <time>2026-11-20T13:51:10Z</time>
+            <speed>13.3</speed>
+            <course>303.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8060092" lon="121.02636549">
+            <ele>69.27545166</ele>
+            <time>2026-11-20T13:51:11Z</time>
+            <speed>18.6</speed>
+            <course>300.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80603571" lon="121.0263089">
+            <ele>69.25592041</ele>
+            <time>2026-11-20T13:51:12Z</time>
+            <speed>26.5</speed>
+            <course>301.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80607666" lon="121.02624277">
+            <ele>68.5045166</ele>
+            <time>2026-11-20T13:51:13Z</time>
+            <speed>31.9</speed>
+            <course>301.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80611691" lon="121.02616448">
+            <ele>68.73046875</ele>
+            <time>2026-11-20T13:51:14Z</time>
+            <speed>35.2</speed>
+            <course>300.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80616553" lon="121.02607883">
+            <ele>68.66442871</ele>
+            <time>2026-11-20T13:51:15Z</time>
+            <speed>40.0</speed>
+            <course>300.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80621579" lon="121.02597821">
+            <ele>68.65869141</ele>
+            <time>2026-11-20T13:51:16Z</time>
+            <speed>43.7</speed>
+            <course>300.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80627237" lon="121.02587586">
+            <ele>69.28637695</ele>
+            <time>2026-11-20T13:51:17Z</time>
+            <speed>45.8</speed>
+            <course>300.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80632874" lon="121.0257624">
+            <ele>68.82189941</ele>
+            <time>2026-11-20T13:51:18Z</time>
+            <speed>49.1</speed>
+            <course>299.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80639383" lon="121.0256418">
+            <ele>68.53735352</ele>
+            <time>2026-11-20T13:51:19Z</time>
+            <speed>50.9</speed>
+            <course>301.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80646041" lon="121.02551956">
+            <ele>68.43334961</ele>
+            <time>2026-11-20T13:51:20Z</time>
+            <speed>52.1</speed>
+            <course>302.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80653164" lon="121.02539683">
+            <ele>68.29223633</ele>
+            <time>2026-11-20T13:51:21Z</time>
+            <speed>53.7</speed>
+            <course>302.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80661441" lon="121.02529833">
+            <ele>70.19683838</ele>
+            <time>2026-11-20T13:51:22Z</time>
+            <speed>51.0</speed>
+            <course>306.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80669112" lon="121.02516397">
+            <ele>69.9909668</ele>
+            <time>2026-11-20T13:51:23Z</time>
+            <speed>55.7</speed>
+            <course>303.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80677163" lon="121.02504165">
+            <ele>70.03137207</ele>
+            <time>2026-11-20T13:51:24Z</time>
+            <speed>56.0</speed>
+            <course>308.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80685562" lon="121.02491646">
+            <ele>69.48846436</ele>
+            <time>2026-11-20T13:51:25Z</time>
+            <speed>57.0</speed>
+            <course>307.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80694378" lon="121.02479514">
+            <ele>68.72973633</ele>
+            <time>2026-11-20T13:51:26Z</time>
+            <speed>56.4</speed>
+            <course>306.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8070289" lon="121.02467468">
+            <ele>68.75524902</ele>
+            <time>2026-11-20T13:51:27Z</time>
+            <speed>55.4</speed>
+            <course>307.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8071088" lon="121.02455054">
+            <ele>67.89752197</ele>
+            <time>2026-11-20T13:51:28Z</time>
+            <speed>55.2</speed>
+            <course>305.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80719087" lon="121.02442857">
+            <ele>67.590271</ele>
+            <time>2026-11-20T13:51:29Z</time>
+            <speed>55.8</speed>
+            <course>307.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8072801" lon="121.02430515">
+            <ele>67.65625</ele>
+            <time>2026-11-20T13:51:30Z</time>
+            <speed>56.2</speed>
+            <course>308.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80736642" lon="121.0241868">
+            <ele>67.29632568</ele>
+            <time>2026-11-20T13:51:31Z</time>
+            <speed>55.7</speed>
+            <course>310.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80745688" lon="121.02406473">
+            <ele>67.56121826</ele>
+            <time>2026-11-20T13:51:32Z</time>
+            <speed>56.8</speed>
+            <course>310.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80756083" lon="121.02394824">
+            <ele>67.70214844</ele>
+            <time>2026-11-20T13:51:33Z</time>
+            <speed>57.1</speed>
+            <course>314.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80765035" lon="121.02383496">
+            <ele>67.62780762</ele>
+            <time>2026-11-20T13:51:34Z</time>
+            <speed>54.1</speed>
+            <course>310.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80774016" lon="121.02372273">
+            <ele>67.81945801</ele>
+            <time>2026-11-20T13:51:35Z</time>
+            <speed>53.0</speed>
+            <course>307.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80782621" lon="121.02360023">
+            <ele>67.9609375</ele>
+            <time>2026-11-20T13:51:36Z</time>
+            <speed>54.9</speed>
+            <course>307.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80790289" lon="121.02347923">
+            <ele>68.54956055</ele>
+            <time>2026-11-20T13:51:37Z</time>
+            <speed>51.2</speed>
+            <course>306.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80797733" lon="121.02337534">
+            <ele>67.71936035</ele>
+            <time>2026-11-20T13:51:38Z</time>
+            <speed>49.6</speed>
+            <course>306.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80805054" lon="121.02327275">
+            <ele>67.6651001</ele>
+            <time>2026-11-20T13:51:39Z</time>
+            <speed>47.5</speed>
+            <course>307.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80812716" lon="121.0231673">
+            <ele>67.55334473</ele>
+            <time>2026-11-20T13:51:40Z</time>
+            <speed>48.6</speed>
+            <course>308.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80819884" lon="121.02306433">
+            <ele>67.20391846</ele>
+            <time>2026-11-20T13:51:41Z</time>
+            <speed>47.5</speed>
+            <course>306.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80827389" lon="121.02295904">
+            <ele>66.97814941</ele>
+            <time>2026-11-20T13:51:42Z</time>
+            <speed>48.4</speed>
+            <course>309.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80834702" lon="121.02285589">
+            <ele>66.97302246</ele>
+            <time>2026-11-20T13:51:43Z</time>
+            <speed>47.9</speed>
+            <course>307.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80842062" lon="121.02275149">
+            <ele>67.44006348</ele>
+            <time>2026-11-20T13:51:44Z</time>
+            <speed>48.8</speed>
+            <course>307.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80849471" lon="121.02264228">
+            <ele>67.87365723</ele>
+            <time>2026-11-20T13:51:45Z</time>
+            <speed>49.0</speed>
+            <course>306.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80856699" lon="121.02253442">
+            <ele>67.91046143</ele>
+            <time>2026-11-20T13:51:46Z</time>
+            <speed>48.8</speed>
+            <course>306.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80864329" lon="121.0224337">
+            <ele>68.86737061</ele>
+            <time>2026-11-20T13:51:47Z</time>
+            <speed>48.8</speed>
+            <course>306.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80872153" lon="121.02232257">
+            <ele>69.03991699</ele>
+            <time>2026-11-20T13:51:48Z</time>
+            <speed>50.1</speed>
+            <course>308.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80880347" lon="121.02221664">
+            <ele>68.85021973</ele>
+            <time>2026-11-20T13:51:49Z</time>
+            <speed>49.2</speed>
+            <course>309.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80888091" lon="121.02211264">
+            <ele>68.51953125</ele>
+            <time>2026-11-20T13:51:50Z</time>
+            <speed>49.3</speed>
+            <course>309.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80896045" lon="121.02200507">
+            <ele>68.19006348</ele>
+            <time>2026-11-20T13:51:51Z</time>
+            <speed>49.3</speed>
+            <course>309.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80903587" lon="121.02190284">
+            <ele>67.31536865</ele>
+            <time>2026-11-20T13:51:52Z</time>
+            <speed>46.9</speed>
+            <course>309.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80910632" lon="121.02180546">
+            <ele>66.480896</ele>
+            <time>2026-11-20T13:51:53Z</time>
+            <speed>44.3</speed>
+            <course>310.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80917759" lon="121.02171758">
+            <ele>66.16162109</ele>
+            <time>2026-11-20T13:51:54Z</time>
+            <speed>42.7</speed>
+            <course>312.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80924289" lon="121.02163733">
+            <ele>65.56555176</ele>
+            <time>2026-11-20T13:51:55Z</time>
+            <speed>37.7</speed>
+            <course>312.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80930454" lon="121.02155418">
+            <ele>64.74761963</ele>
+            <time>2026-11-20T13:51:56Z</time>
+            <speed>37.3</speed>
+            <course>310.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80936224" lon="121.02149196">
+            <ele>64.421875</ele>
+            <time>2026-11-20T13:51:57Z</time>
+            <speed>32.3</speed>
+            <course>313.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80941153" lon="121.02142896">
+            <ele>64.65875244</ele>
+            <time>2026-11-20T13:51:58Z</time>
+            <speed>29.9</speed>
+            <course>312.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80945964" lon="121.02136728">
+            <ele>63.78375244</ele>
+            <time>2026-11-20T13:51:59Z</time>
+            <speed>27.8</speed>
+            <course>311.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80948627" lon="121.02132898">
+            <ele>63.64697266</ele>
+            <time>2026-11-20T13:52:00Z</time>
+            <speed>16.7</speed>
+            <course>305.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80951502" lon="121.02129257">
+            <ele>63.32983398</ele>
+            <time>2026-11-20T13:52:01Z</time>
+            <speed>14.0</speed>
+            <course>308.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80953959" lon="121.02126922">
+            <ele>63.515625</ele>
+            <time>2026-11-20T13:52:02Z</time>
+            <speed>12.8</speed>
+            <course>309.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80956366" lon="121.02124933">
+            <ele>63.20428467</ele>
+            <time>2026-11-20T13:52:03Z</time>
+            <speed>11.4</speed>
+            <course>328.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80958596" lon="121.02122917">
+            <ele>63.07434082</ele>
+            <time>2026-11-20T13:52:04Z</time>
+            <speed>12.4</speed>
+            <course>319.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80961215" lon="121.02120539">
+            <ele>62.50268555</ele>
+            <time>2026-11-20T13:52:05Z</time>
+            <speed>12.7</speed>
+            <course>315.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80963082" lon="121.02118247">
+            <ele>62.35766602</ele>
+            <time>2026-11-20T13:52:06Z</time>
+            <speed>10.6</speed>
+            <course>299.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80963739" lon="121.02116838">
+            <ele>62.50152588</ele>
+            <time>2026-11-20T13:52:07Z</time>
+            <speed>4.5</speed>
+            <course>302.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80964413" lon="121.02115383">
+            <ele>61.79455566</ele>
+            <time>2026-11-20T13:52:43Z</time>
+            <speed>6.8</speed>
+            <course>308.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80966957" lon="121.02112272">
+            <ele>61.36724854</ele>
+            <time>2026-11-20T13:52:44Z</time>
+            <speed>17.3</speed>
+            <course>310.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80971769" lon="121.02106354">
+            <ele>61.75585938</ele>
+            <time>2026-11-20T13:52:45Z</time>
+            <speed>26.5</speed>
+            <course>310.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80976807" lon="121.02099103">
+            <ele>61.90820312</ele>
+            <time>2026-11-20T13:52:46Z</time>
+            <speed>35.3</speed>
+            <course>307.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80982953" lon="121.0209036">
+            <ele>61.88433838</ele>
+            <time>2026-11-20T13:52:47Z</time>
+            <speed>41.0</speed>
+            <course>307.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80989374" lon="121.02080843">
+            <ele>60.97149658</ele>
+            <time>2026-11-20T13:52:48Z</time>
+            <speed>42.9</speed>
+            <course>307.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80996791" lon="121.02071343">
+            <ele>60.65710449</ele>
+            <time>2026-11-20T13:52:49Z</time>
+            <speed>47.5</speed>
+            <course>308.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81004787" lon="121.02061412">
+            <ele>60.6114502</ele>
+            <time>2026-11-20T13:52:50Z</time>
+            <speed>48.4</speed>
+            <course>310.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81012719" lon="121.02051319">
+            <ele>60.62261963</ele>
+            <time>2026-11-20T13:52:51Z</time>
+            <speed>47.4</speed>
+            <course>310.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81020854" lon="121.020414">
+            <ele>61.02557373</ele>
+            <time>2026-11-20T13:52:52Z</time>
+            <speed>48.3</speed>
+            <course>311.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8102908" lon="121.02031537">
+            <ele>60.95855713</ele>
+            <time>2026-11-20T13:52:53Z</time>
+            <speed>48.1</speed>
+            <course>312.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81037213" lon="121.02021704">
+            <ele>61.37524414</ele>
+            <time>2026-11-20T13:52:54Z</time>
+            <speed>48.6</speed>
+            <course>311.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8104527" lon="121.02011892">
+            <ele>61.22131348</ele>
+            <time>2026-11-20T13:52:55Z</time>
+            <speed>48.5</speed>
+            <course>312.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81054077" lon="121.02002058">
+            <ele>61.54162598</ele>
+            <time>2026-11-20T13:52:56Z</time>
+            <speed>50.2</speed>
+            <course>314.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81062902" lon="121.01992118">
+            <ele>61.74108887</ele>
+            <time>2026-11-20T13:52:57Z</time>
+            <speed>49.9</speed>
+            <course>315.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81071621" lon="121.01982802">
+            <ele>61.41680908</ele>
+            <time>2026-11-20T13:52:58Z</time>
+            <speed>47.8</speed>
+            <course>314.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81079842" lon="121.0197397">
+            <ele>61.24749756</ele>
+            <time>2026-11-20T13:52:59Z</time>
+            <speed>44.2</speed>
+            <course>315.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81086984" lon="121.01966216">
+            <ele>61.07171631</ele>
+            <time>2026-11-20T13:53:00Z</time>
+            <speed>37.0</speed>
+            <course>316.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81093268" lon="121.01960678">
+            <ele>61.04663086</ele>
+            <time>2026-11-20T13:53:01Z</time>
+            <speed>32.4</speed>
+            <course>321.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81100547" lon="121.01958324">
+            <ele>61.21405029</ele>
+            <time>2026-11-20T13:53:02Z</time>
+            <speed>28.2</speed>
+            <course>351.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81107791" lon="121.0195943">
+            <ele>60.83337402</ele>
+            <time>2026-11-20T13:53:03Z</time>
+            <speed>32.3</speed>
+            <course>22.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81114917" lon="121.0196183">
+            <ele>60.29968262</ele>
+            <time>2026-11-20T13:53:04Z</time>
+            <speed>31.8</speed>
+            <course>19.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81123607" lon="121.01966338">
+            <ele>60.4944458</ele>
+            <time>2026-11-20T13:53:05Z</time>
+            <speed>37.6</speed>
+            <course>25.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81131796" lon="121.01972673">
+            <ele>61.0211792</ele>
+            <time>2026-11-20T13:53:06Z</time>
+            <speed>38.8</speed>
+            <course>27.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81140594" lon="121.01977498">
+            <ele>61.28320312</ele>
+            <time>2026-11-20T13:53:07Z</time>
+            <speed>40.6</speed>
+            <course>26.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81150006" lon="121.01981948">
+            <ele>62.88525391</ele>
+            <time>2026-11-20T13:53:08Z</time>
+            <speed>40.8</speed>
+            <course>25.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81159337" lon="121.01986928">
+            <ele>62.90014648</ele>
+            <time>2026-11-20T13:53:09Z</time>
+            <speed>41.8</speed>
+            <course>24.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81168883" lon="121.01991839">
+            <ele>62.80133057</ele>
+            <time>2026-11-20T13:53:10Z</time>
+            <speed>42.9</speed>
+            <course>23.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81178913" lon="121.01996652">
+            <ele>63.2166748</ele>
+            <time>2026-11-20T13:53:11Z</time>
+            <speed>43.3</speed>
+            <course>25.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81187497" lon="121.02001627">
+            <ele>62.84082031</ele>
+            <time>2026-11-20T13:53:12Z</time>
+            <speed>39.0</speed>
+            <course>25.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8119674" lon="121.02006018">
+            <ele>62.57122803</ele>
+            <time>2026-11-20T13:53:13Z</time>
+            <speed>40.4</speed>
+            <course>23.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81205572" lon="121.02011102">
+            <ele>62.27258301</ele>
+            <time>2026-11-20T13:53:14Z</time>
+            <speed>39.4</speed>
+            <course>26.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81214158" lon="121.02015327">
+            <ele>62.8494873</ele>
+            <time>2026-11-20T13:53:15Z</time>
+            <speed>36.1</speed>
+            <course>25.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81222216" lon="121.02019904">
+            <ele>62.39257812</ele>
+            <time>2026-11-20T13:53:16Z</time>
+            <speed>36.6</speed>
+            <course>26.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81229693" lon="121.02024093">
+            <ele>62.56866455</ele>
+            <time>2026-11-20T13:53:17Z</time>
+            <speed>33.7</speed>
+            <course>26.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8123771" lon="121.02026625">
+            <ele>62.62127686</ele>
+            <time>2026-11-20T13:53:18Z</time>
+            <speed>32.1</speed>
+            <course>16.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.6</vdop>
+        </trkpt>
+        <trkpt lat="24.8124427" lon="121.0203127">
+            <ele>62.37030029</ele>
+            <time>2026-11-20T13:53:19Z</time>
+            <speed>31.0</speed>
+            <course>29.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81251522" lon="121.02034428">
+            <ele>62.41430664</ele>
+            <time>2026-11-20T13:53:20Z</time>
+            <speed>32.4</speed>
+            <course>25.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81258698" lon="121.02039155">
+            <ele>62.65075684</ele>
+            <time>2026-11-20T13:53:21Z</time>
+            <speed>35.1</speed>
+            <course>28.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81264759" lon="121.02044518">
+            <ele>63.71746826</ele>
+            <time>2026-11-20T13:53:22Z</time>
+            <speed>32.9</speed>
+            <course>27.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81272456" lon="121.02049869">
+            <ele>63.48095703</ele>
+            <time>2026-11-20T13:53:23Z</time>
+            <speed>33.0</speed>
+            <course>26.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81278654" lon="121.02054961">
+            <ele>65.03448486</ele>
+            <time>2026-11-20T13:53:24Z</time>
+            <speed>34.5</speed>
+            <course>24.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81285317" lon="121.02061864">
+            <ele>64.49468994</ele>
+            <time>2026-11-20T13:53:25Z</time>
+            <speed>35.0</speed>
+            <course>29.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81293927" lon="121.02065321">
+            <ele>65.23730469</ele>
+            <time>2026-11-20T13:53:26Z</time>
+            <speed>35.0</speed>
+            <course>24.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81302255" lon="121.02067993">
+            <ele>66.17346191</ele>
+            <time>2026-11-20T13:53:27Z</time>
+            <speed>33.0</speed>
+            <course>25.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81309817" lon="121.02071131">
+            <ele>66.68414307</ele>
+            <time>2026-11-20T13:53:28Z</time>
+            <speed>31.3</speed>
+            <course>25.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81317304" lon="121.02074572">
+            <ele>65.94519043</ele>
+            <time>2026-11-20T13:53:29Z</time>
+            <speed>30.3</speed>
+            <course>25.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81324373" lon="121.02077773">
+            <ele>65.75964355</ele>
+            <time>2026-11-20T13:53:30Z</time>
+            <speed>29.8</speed>
+            <course>23.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8133125" lon="121.02080455">
+            <ele>65.04699707</ele>
+            <time>2026-11-20T13:53:31Z</time>
+            <speed>29.0</speed>
+            <course>23.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81337842" lon="121.02083308">
+            <ele>64.80566406</ele>
+            <time>2026-11-20T13:53:32Z</time>
+            <speed>27.3</speed>
+            <course>23.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81343497" lon="121.02086285">
+            <ele>64.7734375</ele>
+            <time>2026-11-20T13:53:33Z</time>
+            <speed>22.8</speed>
+            <course>24.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81346694" lon="121.02088009">
+            <ele>64.41033936</ele>
+            <time>2026-11-20T13:53:34Z</time>
+            <speed>12.9</speed>
+            <course>29.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81349839" lon="121.02089833">
+            <ele>63.92016602</ele>
+            <time>2026-11-20T13:53:35Z</time>
+            <speed>13.5</speed>
+            <course>44.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81351996" lon="121.02092514">
+            <ele>62.62237549</ele>
+            <time>2026-11-20T13:53:36Z</time>
+            <speed>11.8</speed>
+            <course>56.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81350971" lon="121.02096323">
+            <ele>62.6048584</ele>
+            <time>2026-11-20T13:53:37Z</time>
+            <speed>13.3</speed>
+            <course>98.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8134996" lon="121.02099704">
+            <ele>61.81164551</ele>
+            <time>2026-11-20T13:53:38Z</time>
+            <speed>14.7</speed>
+            <course>105.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81347626" lon="121.02103054">
+            <ele>62.10394287</ele>
+            <time>2026-11-20T13:53:39Z</time>
+            <speed>16.2</speed>
+            <course>118.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81343779" lon="121.02107262">
+            <ele>61.75054932</ele>
+            <time>2026-11-20T13:53:40Z</time>
+            <speed>22.0</speed>
+            <course>123.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81340671" lon="121.02113542">
+            <ele>61.21881104</ele>
+            <time>2026-11-20T13:53:41Z</time>
+            <speed>26.8</speed>
+            <course>115.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81337644" lon="121.02120106">
+            <ele>60.79467773</ele>
+            <time>2026-11-20T13:53:42Z</time>
+            <speed>26.6</speed>
+            <course>115.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81335009" lon="121.02126049">
+            <ele>60.14892578</ele>
+            <time>2026-11-20T13:53:43Z</time>
+            <speed>24.4</speed>
+            <course>119.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81332461" lon="121.02131613">
+            <ele>60.03839111</ele>
+            <time>2026-11-20T13:53:44Z</time>
+            <speed>23.8</speed>
+            <course>121.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81328243" lon="121.02137084">
+            <ele>60.49560547</ele>
+            <time>2026-11-20T13:53:45Z</time>
+            <speed>25.0</speed>
+            <course>127.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81324903" lon="121.02143417">
+            <ele>60.13842773</ele>
+            <time>2026-11-20T13:53:46Z</time>
+            <speed>26.0</speed>
+            <course>128.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81321599" lon="121.0215028">
+            <ele>59.98144531</ele>
+            <time>2026-11-20T13:53:47Z</time>
+            <speed>27.3</speed>
+            <course>126.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81318636" lon="121.02157254">
+            <ele>59.67181396</ele>
+            <time>2026-11-20T13:53:48Z</time>
+            <speed>28.3</speed>
+            <course>125.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81315627" lon="121.0216435">
+            <ele>59.32666016</ele>
+            <time>2026-11-20T13:53:49Z</time>
+            <speed>28.9</speed>
+            <course>124.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81311653" lon="121.02171856">
+            <ele>58.94482422</ele>
+            <time>2026-11-20T13:53:50Z</time>
+            <speed>30.6</speed>
+            <course>118.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8130797" lon="121.02179092">
+            <ele>58.59350586</ele>
+            <time>2026-11-20T13:53:51Z</time>
+            <speed>31.3</speed>
+            <course>125.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8130379" lon="121.02187016">
+            <ele>58.12298584</ele>
+            <time>2026-11-20T13:53:52Z</time>
+            <speed>32.5</speed>
+            <course>119.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81300433" lon="121.02195246">
+            <ele>57.91137695</ele>
+            <time>2026-11-20T13:53:53Z</time>
+            <speed>33.4</speed>
+            <course>121.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81297209" lon="121.02203447">
+            <ele>58.01477051</ele>
+            <time>2026-11-20T13:53:54Z</time>
+            <speed>34.1</speed>
+            <course>117.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81293477" lon="121.0221179">
+            <ele>58.42089844</ele>
+            <time>2026-11-20T13:53:55Z</time>
+            <speed>34.6</speed>
+            <course>119.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81289912" lon="121.02220456">
+            <ele>58.33813477</ele>
+            <time>2026-11-20T13:53:56Z</time>
+            <speed>35.0</speed>
+            <course>118.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81285909" lon="121.02228607">
+            <ele>58.45263672</ele>
+            <time>2026-11-20T13:53:57Z</time>
+            <speed>34.6</speed>
+            <course>118.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81282347" lon="121.02236368">
+            <ele>58.72320557</ele>
+            <time>2026-11-20T13:53:58Z</time>
+            <speed>30.7</speed>
+            <course>118.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81279031" lon="121.02243539">
+            <ele>58.79638672</ele>
+            <time>2026-11-20T13:53:59Z</time>
+            <speed>28.4</speed>
+            <course>116.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81275652" lon="121.02249337">
+            <ele>58.60705566</ele>
+            <time>2026-11-20T13:54:00Z</time>
+            <speed>24.4</speed>
+            <course>122.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81272727" lon="121.02255021">
+            <ele>58.05200195</ele>
+            <time>2026-11-20T13:54:01Z</time>
+            <speed>22.8</speed>
+            <course>121.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8126959" lon="121.02259509">
+            <ele>58.03387451</ele>
+            <time>2026-11-20T13:54:02Z</time>
+            <speed>20.1</speed>
+            <course>122.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81268299" lon="121.02262351">
+            <ele>58.6307373</ele>
+            <time>2026-11-20T13:54:03Z</time>
+            <speed>11.7</speed>
+            <course>146.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81267003" lon="121.02264519">
+            <ele>58.96588135</ele>
+            <time>2026-11-20T13:54:04Z</time>
+            <speed>7.5</speed>
+            <course>146.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8126542" lon="121.02266108">
+            <ele>59.09594727</ele>
+            <time>2026-11-20T13:54:05Z</time>
+            <speed>8.1</speed>
+            <course>143.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81263654" lon="121.02268326">
+            <ele>59.47271729</ele>
+            <time>2026-11-20T13:54:06Z</time>
+            <speed>12.6</speed>
+            <course>144.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81260631" lon="121.02270123">
+            <ele>59.01379395</ele>
+            <time>2026-11-20T13:54:07Z</time>
+            <speed>13.9</speed>
+            <course>167.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81257136" lon="121.02270625">
+            <ele>59.70092773</ele>
+            <time>2026-11-20T13:54:08Z</time>
+            <speed>15.2</speed>
+            <course>183.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81252015" lon="121.02269264">
+            <ele>60.15759277</ele>
+            <time>2026-11-20T13:54:09Z</time>
+            <speed>23.2</speed>
+            <course>200.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81246127" lon="121.02265488">
+            <ele>61.21948242</ele>
+            <time>2026-11-20T13:54:10Z</time>
+            <speed>27.9</speed>
+            <course>211.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81238553" lon="121.02259937">
+            <ele>61.46942139</ele>
+            <time>2026-11-20T13:54:11Z</time>
+            <speed>34.8</speed>
+            <course>212.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81230537" lon="121.02254966">
+            <ele>61.58660889</ele>
+            <time>2026-11-20T13:54:12Z</time>
+            <speed>36.3</speed>
+            <course>215.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81222464" lon="121.0224983">
+            <ele>62.03649902</ele>
+            <time>2026-11-20T13:54:13Z</time>
+            <speed>38.9</speed>
+            <course>213.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81213596" lon="121.02243972">
+            <ele>62.85174561</ele>
+            <time>2026-11-20T13:54:14Z</time>
+            <speed>41.8</speed>
+            <course>211.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81203822" lon="121.02238094">
+            <ele>63.52319336</ele>
+            <time>2026-11-20T13:54:15Z</time>
+            <speed>44.2</speed>
+            <course>211.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8119372" lon="121.02231582">
+            <ele>63.76629639</ele>
+            <time>2026-11-20T13:54:16Z</time>
+            <speed>47.2</speed>
+            <course>210.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81183172" lon="121.02224891">
+            <ele>64.02294922</ele>
+            <time>2026-11-20T13:54:17Z</time>
+            <speed>49.6</speed>
+            <course>210.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81171496" lon="121.02217824">
+            <ele>64.79882812</ele>
+            <time>2026-11-20T13:54:18Z</time>
+            <speed>52.7</speed>
+            <course>209.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81159513" lon="121.02210643">
+            <ele>65.3380127</ele>
+            <time>2026-11-20T13:54:19Z</time>
+            <speed>54.7</speed>
+            <course>209.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81147151" lon="121.02203672">
+            <ele>65.940979</ele>
+            <time>2026-11-20T13:54:20Z</time>
+            <speed>56.2</speed>
+            <course>208.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8113417" lon="121.02196302">
+            <ele>66.82434082</ele>
+            <time>2026-11-20T13:54:21Z</time>
+            <speed>57.4</speed>
+            <course>207.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81121159" lon="121.02189228">
+            <ele>67.75964355</ele>
+            <time>2026-11-20T13:54:22Z</time>
+            <speed>57.8</speed>
+            <course>207.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81108245" lon="121.02181677">
+            <ele>68.38824463</ele>
+            <time>2026-11-20T13:54:23Z</time>
+            <speed>57.1</speed>
+            <course>206.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81095644" lon="121.02174246">
+            <ele>68.97241211</ele>
+            <time>2026-11-20T13:54:24Z</time>
+            <speed>56.2</speed>
+            <course>207.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81083024" lon="121.02167138">
+            <ele>69.97454834</ele>
+            <time>2026-11-20T13:54:25Z</time>
+            <speed>56.3</speed>
+            <course>208.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81070768" lon="121.02159887">
+            <ele>70.29968262</ele>
+            <time>2026-11-20T13:54:26Z</time>
+            <speed>56.3</speed>
+            <course>207.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81058573" lon="121.02152515">
+            <ele>70.9241333</ele>
+            <time>2026-11-20T13:54:27Z</time>
+            <speed>55.6</speed>
+            <course>210.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81047315" lon="121.0214384">
+            <ele>70.33874512</ele>
+            <time>2026-11-20T13:54:28Z</time>
+            <speed>55.7</speed>
+            <course>215.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81036295" lon="121.02134255">
+            <ele>70.16534424</ele>
+            <time>2026-11-20T13:54:29Z</time>
+            <speed>56.6</speed>
+            <course>219.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81025399" lon="121.02123431">
+            <ele>69.3963623</ele>
+            <time>2026-11-20T13:54:30Z</time>
+            <speed>58.6</speed>
+            <course>221.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.81013776" lon="121.02113136">
+            <ele>69.47973633</ele>
+            <time>2026-11-20T13:54:31Z</time>
+            <speed>60.1</speed>
+            <course>218.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8100206" lon="121.02102874">
+            <ele>69.64996338</ele>
+            <time>2026-11-20T13:54:32Z</time>
+            <speed>60.7</speed>
+            <course>219.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80990742" lon="121.02092238">
+            <ele>69.63079834</ele>
+            <time>2026-11-20T13:54:33Z</time>
+            <speed>59.7</speed>
+            <course>220.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80978933" lon="121.02081217">
+            <ele>69.79302979</ele>
+            <time>2026-11-20T13:54:34Z</time>
+            <speed>61.3</speed>
+            <course>220.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80966873" lon="121.02070627">
+            <ele>69.62341309</ele>
+            <time>2026-11-20T13:54:35Z</time>
+            <speed>62.0</speed>
+            <course>218.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80954837" lon="121.02059656">
+            <ele>69.28924561</ele>
+            <time>2026-11-20T13:54:36Z</time>
+            <speed>62.2</speed>
+            <course>218.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80943255" lon="121.02047669">
+            <ele>69.22235107</ele>
+            <time>2026-11-20T13:54:37Z</time>
+            <speed>62.9</speed>
+            <course>219.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80931602" lon="121.02035858">
+            <ele>69.41064453</ele>
+            <time>2026-11-20T13:54:38Z</time>
+            <speed>63.6</speed>
+            <course>219.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80919365" lon="121.0202398">
+            <ele>68.95861816</ele>
+            <time>2026-11-20T13:54:39Z</time>
+            <speed>64.1</speed>
+            <course>220.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80907717" lon="121.02012303">
+            <ele>68.61071777</ele>
+            <time>2026-11-20T13:54:40Z</time>
+            <speed>63.9</speed>
+            <course>222.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80895894" lon="121.02000365">
+            <ele>68.87017822</ele>
+            <time>2026-11-20T13:54:41Z</time>
+            <speed>64.3</speed>
+            <course>222.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80883749" lon="121.01988604">
+            <ele>68.34820557</ele>
+            <time>2026-11-20T13:54:42Z</time>
+            <speed>64.9</speed>
+            <course>221.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80871618" lon="121.01976704">
+            <ele>67.89056396</ele>
+            <time>2026-11-20T13:54:43Z</time>
+            <speed>65.3</speed>
+            <course>221.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80859092" lon="121.01964974">
+            <ele>67.99969482</ele>
+            <time>2026-11-20T13:54:44Z</time>
+            <speed>65.5</speed>
+            <course>221.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80846648" lon="121.01952631">
+            <ele>67.94787598</ele>
+            <time>2026-11-20T13:54:45Z</time>
+            <speed>66.1</speed>
+            <course>220.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8083398" lon="121.01940715">
+            <ele>68.09460449</ele>
+            <time>2026-11-20T13:54:46Z</time>
+            <speed>66.6</speed>
+            <course>220.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80821081" lon="121.01929487">
+            <ele>67.88879395</ele>
+            <time>2026-11-20T13:54:47Z</time>
+            <speed>66.7</speed>
+            <course>219.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80808229" lon="121.01917758">
+            <ele>67.96594238</ele>
+            <time>2026-11-20T13:54:48Z</time>
+            <speed>66.6</speed>
+            <course>219.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80795438" lon="121.01906172">
+            <ele>67.8449707</ele>
+            <time>2026-11-20T13:54:49Z</time>
+            <speed>66.5</speed>
+            <course>219.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8078255" lon="121.01894947">
+            <ele>67.94152832</ele>
+            <time>2026-11-20T13:54:50Z</time>
+            <speed>67.0</speed>
+            <course>218.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80769163" lon="121.01883297">
+            <ele>67.66375732</ele>
+            <time>2026-11-20T13:54:51Z</time>
+            <speed>67.1</speed>
+            <course>218.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80755966" lon="121.01871526">
+            <ele>67.97668457</ele>
+            <time>2026-11-20T13:54:52Z</time>
+            <speed>67.1</speed>
+            <course>218.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80742746" lon="121.01859933">
+            <ele>67.88671875</ele>
+            <time>2026-11-20T13:54:53Z</time>
+            <speed>67.2</speed>
+            <course>218.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80729715" lon="121.01849044">
+            <ele>68.06207275</ele>
+            <time>2026-11-20T13:54:54Z</time>
+            <speed>66.8</speed>
+            <course>217.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80716853" lon="121.0183822">
+            <ele>68.19372559</ele>
+            <time>2026-11-20T13:54:55Z</time>
+            <speed>63.4</speed>
+            <course>218.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80704408" lon="121.01827413">
+            <ele>68.13885498</ele>
+            <time>2026-11-20T13:54:56Z</time>
+            <speed>61.8</speed>
+            <course>218.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80691878" lon="121.01816766">
+            <ele>68.15637207</ele>
+            <time>2026-11-20T13:54:57Z</time>
+            <speed>62.4</speed>
+            <course>217.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80679435" lon="121.01806525">
+            <ele>68.52856445</ele>
+            <time>2026-11-20T13:54:58Z</time>
+            <speed>62.4</speed>
+            <course>217.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8066711" lon="121.0179553">
+            <ele>68.64678955</ele>
+            <time>2026-11-20T13:54:59Z</time>
+            <speed>62.2</speed>
+            <course>217.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80654909" lon="121.01784973">
+            <ele>68.47497559</ele>
+            <time>2026-11-20T13:55:00Z</time>
+            <speed>62.4</speed>
+            <course>217.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80642618" lon="121.01774711">
+            <ele>68.74957275</ele>
+            <time>2026-11-20T13:55:01Z</time>
+            <speed>62.1</speed>
+            <course>217.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80630078" lon="121.0176402">
+            <ele>68.66589355</ele>
+            <time>2026-11-20T13:55:02Z</time>
+            <speed>62.3</speed>
+            <course>217.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80617456" lon="121.01752991">
+            <ele>68.80523682</ele>
+            <time>2026-11-20T13:55:03Z</time>
+            <speed>64.3</speed>
+            <course>219.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80605147" lon="121.01743438">
+            <ele>69.1282959</ele>
+            <time>2026-11-20T13:55:04Z</time>
+            <speed>61.5</speed>
+            <course>216.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80592974" lon="121.01733388">
+            <ele>69.36669922</ele>
+            <time>2026-11-20T13:55:05Z</time>
+            <speed>61.3</speed>
+            <course>217.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8058092" lon="121.01723102">
+            <ele>69.96722412</ele>
+            <time>2026-11-20T13:55:06Z</time>
+            <speed>61.3</speed>
+            <course>218.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80569213" lon="121.01712989">
+            <ele>69.81958008</ele>
+            <time>2026-11-20T13:55:07Z</time>
+            <speed>60.6</speed>
+            <course>218.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80557329" lon="121.01702804">
+            <ele>70.52307129</ele>
+            <time>2026-11-20T13:55:08Z</time>
+            <speed>60.0</speed>
+            <course>218.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80545365" lon="121.01692701">
+            <ele>70.75634766</ele>
+            <time>2026-11-20T13:55:09Z</time>
+            <speed>59.5</speed>
+            <course>218.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80533742" lon="121.01683072">
+            <ele>70.44500732</ele>
+            <time>2026-11-20T13:55:10Z</time>
+            <speed>58.7</speed>
+            <course>218.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80522293" lon="121.01672896">
+            <ele>70.58630371</ele>
+            <time>2026-11-20T13:55:11Z</time>
+            <speed>58.3</speed>
+            <course>218.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80510658" lon="121.01662908">
+            <ele>71.02996826</ele>
+            <time>2026-11-20T13:55:12Z</time>
+            <speed>58.2</speed>
+            <course>217.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80499057" lon="121.01652855">
+            <ele>70.70782471</ele>
+            <time>2026-11-20T13:55:13Z</time>
+            <speed>58.0</speed>
+            <course>218.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80488102" lon="121.01643255">
+            <ele>70.28753662</ele>
+            <time>2026-11-20T13:55:14Z</time>
+            <speed>55.4</speed>
+            <course>218.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80476977" lon="121.01633869">
+            <ele>70.4666748</ele>
+            <time>2026-11-20T13:55:15Z</time>
+            <speed>53.1</speed>
+            <course>217.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80466502" lon="121.01624915">
+            <ele>70.22753906</ele>
+            <time>2026-11-20T13:55:16Z</time>
+            <speed>53.2</speed>
+            <course>217.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.804553" lon="121.01615163">
+            <ele>70.07788086</ele>
+            <time>2026-11-20T13:55:17Z</time>
+            <speed>57.1</speed>
+            <course>218.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80443873" lon="121.01605183">
+            <ele>69.91650391</ele>
+            <time>2026-11-20T13:55:18Z</time>
+            <speed>58.6</speed>
+            <course>218.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80432762" lon="121.01594937">
+            <ele>69.60565186</ele>
+            <time>2026-11-20T13:55:19Z</time>
+            <speed>59.5</speed>
+            <course>219.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80420971" lon="121.01584162">
+            <ele>69.49633789</ele>
+            <time>2026-11-20T13:55:20Z</time>
+            <speed>61.3</speed>
+            <course>218.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80408848" lon="121.01573542">
+            <ele>68.91687012</ele>
+            <time>2026-11-20T13:55:21Z</time>
+            <speed>63.2</speed>
+            <course>218.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80396439" lon="121.01562968">
+            <ele>69.5927124</ele>
+            <time>2026-11-20T13:55:22Z</time>
+            <speed>63.7</speed>
+            <course>217.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80384861" lon="121.01551505">
+            <ele>68.81365967</ele>
+            <time>2026-11-20T13:55:23Z</time>
+            <speed>63.8</speed>
+            <course>221.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80372997" lon="121.01539782">
+            <ele>69.09973145</ele>
+            <time>2026-11-20T13:55:24Z</time>
+            <speed>64.7</speed>
+            <course>221.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80361002" lon="121.01527964">
+            <ele>69.6751709</ele>
+            <time>2026-11-20T13:55:25Z</time>
+            <speed>64.1</speed>
+            <course>222.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8034931" lon="121.01515821">
+            <ele>70.19177246</ele>
+            <time>2026-11-20T13:55:26Z</time>
+            <speed>63.9</speed>
+            <course>223.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80337652" lon="121.01503374">
+            <ele>70.07824707</ele>
+            <time>2026-11-20T13:55:27Z</time>
+            <speed>64.2</speed>
+            <course>224.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80326218" lon="121.01491215">
+            <ele>69.9730835</ele>
+            <time>2026-11-20T13:55:28Z</time>
+            <speed>62.7</speed>
+            <course>224.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80315009" lon="121.01479364">
+            <ele>69.8013916</ele>
+            <time>2026-11-20T13:55:29Z</time>
+            <speed>60.3</speed>
+            <course>223.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80304102" lon="121.01468058">
+            <ele>69.80950928</ele>
+            <time>2026-11-20T13:55:30Z</time>
+            <speed>60.0</speed>
+            <course>222.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80292612" lon="121.01457187">
+            <ele>69.67999268</ele>
+            <time>2026-11-20T13:55:31Z</time>
+            <speed>59.7</speed>
+            <course>219.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8028072" lon="121.01446741">
+            <ele>69.90930176</ele>
+            <time>2026-11-20T13:55:32Z</time>
+            <speed>60.9</speed>
+            <course>217.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80268203" lon="121.0143679">
+            <ele>70.25341797</ele>
+            <time>2026-11-20T13:55:33Z</time>
+            <speed>61.8</speed>
+            <course>215.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80255413" lon="121.01427071">
+            <ele>70.65484619</ele>
+            <time>2026-11-20T13:55:34Z</time>
+            <speed>62.1</speed>
+            <course>213.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80242199" lon="121.01418323">
+            <ele>70.63763428</ele>
+            <time>2026-11-20T13:55:35Z</time>
+            <speed>62.6</speed>
+            <course>211.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8022882" lon="121.01410012">
+            <ele>70.81176758</ele>
+            <time>2026-11-20T13:55:36Z</time>
+            <speed>61.4</speed>
+            <course>208.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80215251" lon="121.01402205">
+            <ele>71.02667236</ele>
+            <time>2026-11-20T13:55:37Z</time>
+            <speed>60.9</speed>
+            <course>207.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80202253" lon="121.01395211">
+            <ele>70.87548828</ele>
+            <time>2026-11-20T13:55:38Z</time>
+            <speed>58.3</speed>
+            <course>205.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80189178" lon="121.01388643">
+            <ele>70.63323975</ele>
+            <time>2026-11-20T13:55:39Z</time>
+            <speed>57.7</speed>
+            <course>203.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80175228" lon="121.01383468">
+            <ele>70.80273438</ele>
+            <time>2026-11-20T13:55:40Z</time>
+            <speed>58.8</speed>
+            <course>197.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80161352" lon="121.01378635">
+            <ele>71.45379639</ele>
+            <time>2026-11-20T13:55:41Z</time>
+            <speed>58.7</speed>
+            <course>196.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80146537" lon="121.01374512">
+            <ele>71.26495361</ele>
+            <time>2026-11-20T13:55:42Z</time>
+            <speed>59.2</speed>
+            <course>194.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80132038" lon="121.01370771">
+            <ele>70.78588867</ele>
+            <time>2026-11-20T13:55:43Z</time>
+            <speed>59.7</speed>
+            <course>193.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80117297" lon="121.01367488">
+            <ele>71.3081665</ele>
+            <time>2026-11-20T13:55:44Z</time>
+            <speed>59.8</speed>
+            <course>191.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80102815" lon="121.01363871">
+            <ele>71.57531738</ele>
+            <time>2026-11-20T13:55:45Z</time>
+            <speed>59.7</speed>
+            <course>192.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80088058" lon="121.01360553">
+            <ele>71.32861328</ele>
+            <time>2026-11-20T13:55:46Z</time>
+            <speed>61.2</speed>
+            <course>191.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8007289" lon="121.01357041">
+            <ele>71.47961426</ele>
+            <time>2026-11-20T13:55:47Z</time>
+            <speed>62.2</speed>
+            <course>191.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80057342" lon="121.01354179">
+            <ele>71.28167725</ele>
+            <time>2026-11-20T13:55:48Z</time>
+            <speed>62.6</speed>
+            <course>188.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80041963" lon="121.01351689">
+            <ele>71.62231445</ele>
+            <time>2026-11-20T13:55:49Z</time>
+            <speed>62.6</speed>
+            <course>187.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80025758" lon="121.01349788">
+            <ele>72.27728271</ele>
+            <time>2026-11-20T13:55:50Z</time>
+            <speed>63.5</speed>
+            <course>184.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80009852" lon="121.01348423">
+            <ele>73.32452393</ele>
+            <time>2026-11-20T13:55:51Z</time>
+            <speed>63.5</speed>
+            <course>184.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79994071" lon="121.01346681">
+            <ele>74.05718994</ele>
+            <time>2026-11-20T13:55:52Z</time>
+            <speed>62.9</speed>
+            <course>185.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79978056" lon="121.01345111">
+            <ele>74.87506104</ele>
+            <time>2026-11-20T13:55:53Z</time>
+            <speed>63.0</speed>
+            <course>185.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79962673" lon="121.01344499">
+            <ele>75.12524414</ele>
+            <time>2026-11-20T13:55:54Z</time>
+            <speed>61.6</speed>
+            <course>182.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79947135" lon="121.01343824">
+            <ele>75.61633301</ele>
+            <time>2026-11-20T13:55:55Z</time>
+            <speed>60.7</speed>
+            <course>181.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79932284" lon="121.01343639">
+            <ele>76.55786133</ele>
+            <time>2026-11-20T13:55:56Z</time>
+            <speed>60.3</speed>
+            <course>180.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79917987" lon="121.01343323">
+            <ele>76.93835449</ele>
+            <time>2026-11-20T13:55:57Z</time>
+            <speed>58.1</speed>
+            <course>180.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.7990372" lon="121.01343335">
+            <ele>77.13244629</ele>
+            <time>2026-11-20T13:55:58Z</time>
+            <speed>56.8</speed>
+            <course>180.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79889737" lon="121.01342739">
+            <ele>77.79431152</ele>
+            <time>2026-11-20T13:55:59Z</time>
+            <speed>54.5</speed>
+            <course>184.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79876063" lon="121.0134143">
+            <ele>78.43945312</ele>
+            <time>2026-11-20T13:56:00Z</time>
+            <speed>53.6</speed>
+            <course>183.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79862535" lon="121.01340182">
+            <ele>79.36700439</ele>
+            <time>2026-11-20T13:56:01Z</time>
+            <speed>53.0</speed>
+            <course>184.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79849501" lon="121.01339156">
+            <ele>79.87628174</ele>
+            <time>2026-11-20T13:56:02Z</time>
+            <speed>52.7</speed>
+            <course>184.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79836054" lon="121.0133752">
+            <ele>79.82696533</ele>
+            <time>2026-11-20T13:56:03Z</time>
+            <speed>52.5</speed>
+            <course>185.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.7982316" lon="121.0133646">
+            <ele>80.05981445</ele>
+            <time>2026-11-20T13:56:04Z</time>
+            <speed>52.0</speed>
+            <course>183.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79810748" lon="121.01334991">
+            <ele>80.41680908</ele>
+            <time>2026-11-20T13:56:05Z</time>
+            <speed>51.0</speed>
+            <course>186.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79798096" lon="121.01333568">
+            <ele>81.07598877</ele>
+            <time>2026-11-20T13:56:06Z</time>
+            <speed>51.0</speed>
+            <course>183.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79785336" lon="121.01332785">
+            <ele>81.40917969</ele>
+            <time>2026-11-20T13:56:07Z</time>
+            <speed>51.1</speed>
+            <course>185.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79772925" lon="121.01331089">
+            <ele>81.93292236</ele>
+            <time>2026-11-20T13:56:08Z</time>
+            <speed>50.7</speed>
+            <course>187.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79760276" lon="121.01329624">
+            <ele>82.03649902</ele>
+            <time>2026-11-20T13:56:09Z</time>
+            <speed>50.1</speed>
+            <course>185.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79747861" lon="121.01328393">
+            <ele>82.33752441</ele>
+            <time>2026-11-20T13:56:10Z</time>
+            <speed>49.1</speed>
+            <course>184.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79735791" lon="121.01327024">
+            <ele>82.42449951</ele>
+            <time>2026-11-20T13:56:11Z</time>
+            <speed>47.2</speed>
+            <course>185.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79724221" lon="121.01326265">
+            <ele>83.16870117</ele>
+            <time>2026-11-20T13:56:12Z</time>
+            <speed>46.3</speed>
+            <course>184.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79712683" lon="121.01325274">
+            <ele>83.88989258</ele>
+            <time>2026-11-20T13:56:13Z</time>
+            <speed>44.8</speed>
+            <course>183.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79702139" lon="121.01324767">
+            <ele>84.23449707</ele>
+            <time>2026-11-20T13:56:14Z</time>
+            <speed>42.4</speed>
+            <course>184.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79691937" lon="121.01323716">
+            <ele>84.35443115</ele>
+            <time>2026-11-20T13:56:15Z</time>
+            <speed>40.0</speed>
+            <course>184.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79681273" lon="121.01322934">
+            <ele>84.60754395</ele>
+            <time>2026-11-20T13:56:16Z</time>
+            <speed>40.7</speed>
+            <course>184.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79671596" lon="121.01322415">
+            <ele>84.6696167</ele>
+            <time>2026-11-20T13:56:17Z</time>
+            <speed>40.1</speed>
+            <course>183.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.7966149" lon="121.01321437">
+            <ele>85.12713623</ele>
+            <time>2026-11-20T13:56:18Z</time>
+            <speed>40.9</speed>
+            <course>184.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.7965089" lon="121.01320907">
+            <ele>85.49682617</ele>
+            <time>2026-11-20T13:56:19Z</time>
+            <speed>41.1</speed>
+            <course>182.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79642003" lon="121.01319502">
+            <ele>86.11425781</ele>
+            <time>2026-11-20T13:56:20Z</time>
+            <speed>35.5</speed>
+            <course>190.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79633279" lon="121.01317348">
+            <ele>86.30926514</ele>
+            <time>2026-11-20T13:56:21Z</time>
+            <speed>34.8</speed>
+            <course>195.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79626345" lon="121.01312656">
+            <ele>85.26141357</ele>
+            <time>2026-11-20T13:56:22Z</time>
+            <speed>32.2</speed>
+            <course>215.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79620592" lon="121.013063">
+            <ele>85.7177124</ele>
+            <time>2026-11-20T13:56:23Z</time>
+            <speed>31.7</speed>
+            <course>230.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79616823" lon="121.0129955">
+            <ele>86.30957031</ele>
+            <time>2026-11-20T13:56:24Z</time>
+            <speed>28.3</speed>
+            <course>246.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79614822" lon="121.01292552">
+            <ele>86.22869873</ele>
+            <time>2026-11-20T13:56:25Z</time>
+            <speed>26.9</speed>
+            <course>260.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79614079" lon="121.01285045">
+            <ele>86.49938965</ele>
+            <time>2026-11-20T13:56:26Z</time>
+            <speed>27.6</speed>
+            <course>269.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79614664" lon="121.01277352">
+            <ele>86.33135986</ele>
+            <time>2026-11-20T13:56:27Z</time>
+            <speed>28.9</speed>
+            <course>279.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79616129" lon="121.01269282">
+            <ele>86.85369873</ele>
+            <time>2026-11-20T13:56:28Z</time>
+            <speed>32.1</speed>
+            <course>289.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79618204" lon="121.01260693">
+            <ele>86.9664917</ele>
+            <time>2026-11-20T13:56:29Z</time>
+            <speed>33.3</speed>
+            <course>284.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79620542" lon="121.0125241">
+            <ele>86.73046875</ele>
+            <time>2026-11-20T13:56:30Z</time>
+            <speed>32.4</speed>
+            <course>286.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79622715" lon="121.01242608">
+            <ele>87.32653809</ele>
+            <time>2026-11-20T13:56:31Z</time>
+            <speed>37.8</speed>
+            <course>283.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.7962565" lon="121.01232032">
+            <ele>87.30810547</ele>
+            <time>2026-11-20T13:56:32Z</time>
+            <speed>42.8</speed>
+            <course>287.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79628983" lon="121.01220525">
+            <ele>87.11755371</ele>
+            <time>2026-11-20T13:56:33Z</time>
+            <speed>44.9</speed>
+            <course>287.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79632449" lon="121.01208442">
+            <ele>86.93096924</ele>
+            <time>2026-11-20T13:56:34Z</time>
+            <speed>46.0</speed>
+            <course>287.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79636419" lon="121.01196398">
+            <ele>87.05578613</ele>
+            <time>2026-11-20T13:56:35Z</time>
+            <speed>48.0</speed>
+            <course>289.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79640344" lon="121.01183164">
+            <ele>86.68341064</ele>
+            <time>2026-11-20T13:56:36Z</time>
+            <speed>50.5</speed>
+            <course>288.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79644426" lon="121.01169725">
+            <ele>86.37506104</ele>
+            <time>2026-11-20T13:56:37Z</time>
+            <speed>52.8</speed>
+            <course>288.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.7964845" lon="121.01155499">
+            <ele>85.99365234</ele>
+            <time>2026-11-20T13:56:38Z</time>
+            <speed>54.4</speed>
+            <course>288.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79652601" lon="121.01141336">
+            <ele>85.28118896</ele>
+            <time>2026-11-20T13:56:39Z</time>
+            <speed>55.3</speed>
+            <course>288.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79657378" lon="121.01127269">
+            <ele>85.14550781</ele>
+            <time>2026-11-20T13:56:40Z</time>
+            <speed>56.2</speed>
+            <course>291.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79662721" lon="121.01112992">
+            <ele>84.87878418</ele>
+            <time>2026-11-20T13:56:41Z</time>
+            <speed>56.2</speed>
+            <course>293.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79668326" lon="121.01098772">
+            <ele>84.51147461</ele>
+            <time>2026-11-20T13:56:42Z</time>
+            <speed>56.6</speed>
+            <course>293.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.796741" lon="121.01084301">
+            <ele>84.19311523</ele>
+            <time>2026-11-20T13:56:43Z</time>
+            <speed>57.1</speed>
+            <course>294.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79680326" lon="121.01070253">
+            <ele>84.03375244</ele>
+            <time>2026-11-20T13:56:44Z</time>
+            <speed>56.5</speed>
+            <course>296.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79686527" lon="121.01056507">
+            <ele>83.69036865</ele>
+            <time>2026-11-20T13:56:45Z</time>
+            <speed>55.4</speed>
+            <course>297.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79692927" lon="121.0104304">
+            <ele>83.57104492</ele>
+            <time>2026-11-20T13:56:46Z</time>
+            <speed>54.0</speed>
+            <course>298.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79699536" lon="121.01029671">
+            <ele>83.76116943</ele>
+            <time>2026-11-20T13:56:47Z</time>
+            <speed>54.0</speed>
+            <course>297.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79705764" lon="121.01016604">
+            <ele>83.71716309</ele>
+            <time>2026-11-20T13:56:48Z</time>
+            <speed>53.7</speed>
+            <course>298.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79712348" lon="121.01003921">
+            <ele>83.9720459</ele>
+            <time>2026-11-20T13:56:49Z</time>
+            <speed>52.8</speed>
+            <course>299.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79718464" lon="121.00991011">
+            <ele>84.13366699</ele>
+            <time>2026-11-20T13:56:50Z</time>
+            <speed>52.9</speed>
+            <course>298.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79724632" lon="121.00977988">
+            <ele>84.01464844</ele>
+            <time>2026-11-20T13:56:51Z</time>
+            <speed>52.5</speed>
+            <course>298.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79730945" lon="121.00965295">
+            <ele>84.25720215</ele>
+            <time>2026-11-20T13:56:52Z</time>
+            <speed>53.4</speed>
+            <course>298.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79737317" lon="121.0095251">
+            <ele>84.32580566</ele>
+            <time>2026-11-20T13:56:53Z</time>
+            <speed>54.2</speed>
+            <course>298.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79743618" lon="121.00939663">
+            <ele>84.61920166</ele>
+            <time>2026-11-20T13:56:54Z</time>
+            <speed>53.8</speed>
+            <course>298.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79750011" lon="121.00926512">
+            <ele>84.59863281</ele>
+            <time>2026-11-20T13:56:55Z</time>
+            <speed>52.9</speed>
+            <course>298.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79756535" lon="121.00914201">
+            <ele>84.54821777</ele>
+            <time>2026-11-20T13:56:56Z</time>
+            <speed>50.5</speed>
+            <course>299.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79762316" lon="121.00902384">
+            <ele>84.38696289</ele>
+            <time>2026-11-20T13:56:57Z</time>
+            <speed>48.3</speed>
+            <course>298.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79767814" lon="121.00891152">
+            <ele>84.37750244</ele>
+            <time>2026-11-20T13:56:58Z</time>
+            <speed>46.3</speed>
+            <course>298.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79773651" lon="121.00879927">
+            <ele>84.48718262</ele>
+            <time>2026-11-20T13:56:59Z</time>
+            <speed>45.3</speed>
+            <course>298.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79779234" lon="121.00868596">
+            <ele>84.41345215</ele>
+            <time>2026-11-20T13:57:00Z</time>
+            <speed>46.0</speed>
+            <course>297.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79784482" lon="121.00858056">
+            <ele>84.31170654</ele>
+            <time>2026-11-20T13:57:01Z</time>
+            <speed>43.4</speed>
+            <course>298.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79789192" lon="121.00847497">
+            <ele>83.70965576</ele>
+            <time>2026-11-20T13:57:02Z</time>
+            <speed>43.2</speed>
+            <course>298.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79794387" lon="121.00837255">
+            <ele>83.1763916</ele>
+            <time>2026-11-20T13:57:03Z</time>
+            <speed>41.7</speed>
+            <course>298.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79799058" lon="121.00827472">
+            <ele>82.78045654</ele>
+            <time>2026-11-20T13:57:04Z</time>
+            <speed>40.6</speed>
+            <course>298.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79804039" lon="121.00817473">
+            <ele>82.65258789</ele>
+            <time>2026-11-20T13:57:05Z</time>
+            <speed>40.8</speed>
+            <course>298.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79809245" lon="121.00807265">
+            <ele>82.34777832</ele>
+            <time>2026-11-20T13:57:06Z</time>
+            <speed>40.5</speed>
+            <course>298.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79813719" lon="121.00797815">
+            <ele>81.74609375</ele>
+            <time>2026-11-20T13:57:07Z</time>
+            <speed>38.9</speed>
+            <course>298.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79818153" lon="121.007887">
+            <ele>81.40197754</ele>
+            <time>2026-11-20T13:57:08Z</time>
+            <speed>37.0</speed>
+            <course>298.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79822607" lon="121.0077999">
+            <ele>81.29199219</ele>
+            <time>2026-11-20T13:57:09Z</time>
+            <speed>35.5</speed>
+            <course>298.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79826584" lon="121.00771622">
+            <ele>81.29626465</ele>
+            <time>2026-11-20T13:57:10Z</time>
+            <speed>33.9</speed>
+            <course>298.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79830692" lon="121.00763857">
+            <ele>80.73052979</ele>
+            <time>2026-11-20T13:57:11Z</time>
+            <speed>31.8</speed>
+            <course>298.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79834262" lon="121.00756392">
+            <ele>80.37786865</ele>
+            <time>2026-11-20T13:57:12Z</time>
+            <speed>30.5</speed>
+            <course>296.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79837379" lon="121.00749651">
+            <ele>80.10778809</ele>
+            <time>2026-11-20T13:57:13Z</time>
+            <speed>27.6</speed>
+            <course>297.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79840571" lon="121.0074378">
+            <ele>80.20428467</ele>
+            <time>2026-11-20T13:57:14Z</time>
+            <speed>24.4</speed>
+            <course>296.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.7984346" lon="121.00738235">
+            <ele>80.09130859</ele>
+            <time>2026-11-20T13:57:15Z</time>
+            <speed>21.8</speed>
+            <course>297.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79846306" lon="121.00733538">
+            <ele>79.93499756</ele>
+            <time>2026-11-20T13:57:16Z</time>
+            <speed>19.8</speed>
+            <course>299.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79848875" lon="121.00728901">
+            <ele>79.95831299</ele>
+            <time>2026-11-20T13:57:17Z</time>
+            <speed>18.4</speed>
+            <course>297.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79851479" lon="121.00724262">
+            <ele>79.8503418</ele>
+            <time>2026-11-20T13:57:18Z</time>
+            <speed>19.7</speed>
+            <course>297.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79854382" lon="121.00720036">
+            <ele>79.93530273</ele>
+            <time>2026-11-20T13:57:19Z</time>
+            <speed>19.7</speed>
+            <course>302.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79856243" lon="121.00715587">
+            <ele>79.63006592</ele>
+            <time>2026-11-20T13:57:20Z</time>
+            <speed>17.6</speed>
+            <course>295.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79858794" lon="121.0071111">
+            <ele>79.34112549</ele>
+            <time>2026-11-20T13:57:21Z</time>
+            <speed>16.2</speed>
+            <course>301.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79861227" lon="121.00707883">
+            <ele>79.87805176</ele>
+            <time>2026-11-20T13:57:22Z</time>
+            <speed>15.1</speed>
+            <course>303.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.7986319" lon="121.00703977">
+            <ele>79.63549805</ele>
+            <time>2026-11-20T13:57:23Z</time>
+            <speed>14.1</speed>
+            <course>295.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79864964" lon="121.00700558">
+            <ele>79.62390137</ele>
+            <time>2026-11-20T13:57:24Z</time>
+            <speed>12.6</speed>
+            <course>293.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79867177" lon="121.00697472">
+            <ele>79.20178223</ele>
+            <time>2026-11-20T13:57:25Z</time>
+            <speed>12.0</speed>
+            <course>307.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79868749" lon="121.00694677">
+            <ele>79.26965332</ele>
+            <time>2026-11-20T13:57:26Z</time>
+            <speed>11.6</speed>
+            <course>303.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.798704" lon="121.00691714">
+            <ele>79.27160645</ele>
+            <time>2026-11-20T13:57:27Z</time>
+            <speed>12.1</speed>
+            <course>303.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79872113" lon="121.00688738">
+            <ele>79.29223633</ele>
+            <time>2026-11-20T13:57:28Z</time>
+            <speed>12.6</speed>
+            <course>302.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79873268" lon="121.00686271">
+            <ele>79.32757568</ele>
+            <time>2026-11-20T13:57:29Z</time>
+            <speed>8.6</speed>
+            <course>293.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79873963" lon="121.00684922">
+            <ele>79.13171387</ele>
+            <time>2026-11-20T13:57:30Z</time>
+            <speed>5.0</speed>
+            <course>291.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79875536" lon="121.00684598">
+            <ele>80.25976562</ele>
+            <time>2026-11-20T13:58:21Z</time>
+            <speed>8.5</speed>
+            <course>301.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79877218" lon="121.0068164">
+            <ele>80.09283447</ele>
+            <time>2026-11-20T13:58:22Z</time>
+            <speed>12.3</speed>
+            <course>311.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79879472" lon="121.00676121">
+            <ele>79.80938721</ele>
+            <time>2026-11-20T13:58:23Z</time>
+            <speed>21.9</speed>
+            <course>300.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79882402" lon="121.00669636">
+            <ele>80.07049561</ele>
+            <time>2026-11-20T13:58:24Z</time>
+            <speed>28.6</speed>
+            <course>296.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79885755" lon="121.00662777">
+            <ele>80.36010742</ele>
+            <time>2026-11-20T13:58:25Z</time>
+            <speed>29.5</speed>
+            <course>298.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79889191" lon="121.00654711">
+            <ele>80.2835083</ele>
+            <time>2026-11-20T13:58:26Z</time>
+            <speed>32.7</speed>
+            <course>297.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79893079" lon="121.00645863">
+            <ele>80.097229</ele>
+            <time>2026-11-20T13:58:27Z</time>
+            <speed>35.4</speed>
+            <course>298.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79897108" lon="121.00636432">
+            <ele>79.83746338</ele>
+            <time>2026-11-20T13:58:28Z</time>
+            <speed>37.5</speed>
+            <course>297.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79901979" lon="121.00626635">
+            <ele>79.56896973</ele>
+            <time>2026-11-20T13:58:29Z</time>
+            <speed>41.6</speed>
+            <course>298.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79907675" lon="121.00616267">
+            <ele>79.13195801</ele>
+            <time>2026-11-20T13:58:30Z</time>
+            <speed>43.8</speed>
+            <course>298.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79913349" lon="121.00605394">
+            <ele>79.36834717</ele>
+            <time>2026-11-20T13:58:31Z</time>
+            <speed>46.1</speed>
+            <course>298.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79919085" lon="121.00593875">
+            <ele>79.35162354</ele>
+            <time>2026-11-20T13:58:32Z</time>
+            <speed>47.4</speed>
+            <course>298.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79925233" lon="121.00582288">
+            <ele>79.5713501</ele>
+            <time>2026-11-20T13:58:33Z</time>
+            <speed>49.6</speed>
+            <course>298.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79931512" lon="121.00570013">
+            <ele>79.45550537</ele>
+            <time>2026-11-20T13:58:34Z</time>
+            <speed>51.7</speed>
+            <course>297.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.7993847" lon="121.00556925">
+            <ele>79.44763184</ele>
+            <time>2026-11-20T13:58:35Z</time>
+            <speed>53.9</speed>
+            <course>298.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79944617" lon="121.00543206">
+            <ele>79.3737793</ele>
+            <time>2026-11-20T13:58:36Z</time>
+            <speed>56.0</speed>
+            <course>297.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79950797" lon="121.00529144">
+            <ele>78.88269043</ele>
+            <time>2026-11-20T13:58:37Z</time>
+            <speed>56.0</speed>
+            <course>297.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79956553" lon="121.00515674">
+            <ele>78.3447876</ele>
+            <time>2026-11-20T13:58:38Z</time>
+            <speed>53.0</speed>
+            <course>298.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79962795" lon="121.00502407">
+            <ele>77.38464355</ele>
+            <time>2026-11-20T13:58:39Z</time>
+            <speed>53.0</speed>
+            <course>298.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79968981" lon="121.00489228">
+            <ele>77.49578857</ele>
+            <time>2026-11-20T13:58:40Z</time>
+            <speed>53.0</speed>
+            <course>298.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79974731" lon="121.00477209">
+            <ele>76.13018799</ele>
+            <time>2026-11-20T13:58:41Z</time>
+            <speed>50.5</speed>
+            <course>298.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79980867" lon="121.0046499">
+            <ele>76.03149414</ele>
+            <time>2026-11-20T13:58:42Z</time>
+            <speed>48.9</speed>
+            <course>298.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79986903" lon="121.00453276">
+            <ele>75.37133789</ele>
+            <time>2026-11-20T13:58:43Z</time>
+            <speed>48.7</speed>
+            <course>298.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79992535" lon="121.00441255">
+            <ele>74.70837402</ele>
+            <time>2026-11-20T13:58:44Z</time>
+            <speed>49.5</speed>
+            <course>297.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.79998291" lon="121.00429343">
+            <ele>74.43286133</ele>
+            <time>2026-11-20T13:58:45Z</time>
+            <speed>49.6</speed>
+            <course>297.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80003914" lon="121.00417285">
+            <ele>73.44708252</ele>
+            <time>2026-11-20T13:58:46Z</time>
+            <speed>50.7</speed>
+            <course>297.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80009451" lon="121.00404973">
+            <ele>73.63018799</ele>
+            <time>2026-11-20T13:58:47Z</time>
+            <speed>50.9</speed>
+            <course>297.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80016038" lon="121.00392634">
+            <ele>72.77679443</ele>
+            <time>2026-11-20T13:58:48Z</time>
+            <speed>52.5</speed>
+            <course>299.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80022233" lon="121.00380386">
+            <ele>71.7543335</ele>
+            <time>2026-11-20T13:58:49Z</time>
+            <speed>49.7</speed>
+            <course>298.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80027639" lon="121.00367558">
+            <ele>71.23809814</ele>
+            <time>2026-11-20T13:58:50Z</time>
+            <speed>48.7</speed>
+            <course>298.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8003391" lon="121.00355216">
+            <ele>70.8225708</ele>
+            <time>2026-11-20T13:58:51Z</time>
+            <speed>50.7</speed>
+            <course>299.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80039944" lon="121.00342594">
+            <ele>70.5703125</ele>
+            <time>2026-11-20T13:58:52Z</time>
+            <speed>51.2</speed>
+            <course>299.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80046027" lon="121.00330802">
+            <ele>70.41516113</ele>
+            <time>2026-11-20T13:58:53Z</time>
+            <speed>49.1</speed>
+            <course>299.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80051466" lon="121.00319751">
+            <ele>70.65258789</ele>
+            <time>2026-11-20T13:58:54Z</time>
+            <speed>45.0</speed>
+            <course>298.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80056926" lon="121.00308868">
+            <ele>70.77203369</ele>
+            <time>2026-11-20T13:58:55Z</time>
+            <speed>43.8</speed>
+            <course>297.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80061675" lon="121.00298258">
+            <ele>71.3079834</ele>
+            <time>2026-11-20T13:58:56Z</time>
+            <speed>40.4</speed>
+            <course>295.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80066046" lon="121.00289637">
+            <ele>71.4152832</ele>
+            <time>2026-11-20T13:58:57Z</time>
+            <speed>33.8</speed>
+            <course>298.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80070027" lon="121.00282889">
+            <ele>70.67059326</ele>
+            <time>2026-11-20T13:58:58Z</time>
+            <speed>25.3</speed>
+            <course>305.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80075034" lon="121.00278214">
+            <ele>70.01690674</ele>
+            <time>2026-11-20T13:58:59Z</time>
+            <speed>22.8</speed>
+            <course>324.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80078762" lon="121.00274791">
+            <ele>69.22686768</ele>
+            <time>2026-11-20T13:59:00Z</time>
+            <speed>18.0</speed>
+            <course>321.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80082367" lon="121.00271052">
+            <ele>69.00592041</ele>
+            <time>2026-11-20T13:59:01Z</time>
+            <speed>19.4</speed>
+            <course>308.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80085302" lon="121.00266415">
+            <ele>69.09521484</ele>
+            <time>2026-11-20T13:59:02Z</time>
+            <speed>22.3</speed>
+            <course>300.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8008753" lon="121.00261452">
+            <ele>68.5211792</ele>
+            <time>2026-11-20T13:59:03Z</time>
+            <speed>21.8</speed>
+            <course>294.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80090158" lon="121.0025719">
+            <ele>67.92797852</ele>
+            <time>2026-11-20T13:59:04Z</time>
+            <speed>17.9</speed>
+            <course>299.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80092814" lon="121.00254109">
+            <ele>67.28033447</ele>
+            <time>2026-11-20T13:59:05Z</time>
+            <speed>14.3</speed>
+            <course>318.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80096087" lon="121.00251998">
+            <ele>66.85534668</ele>
+            <time>2026-11-20T13:59:06Z</time>
+            <speed>14.3</speed>
+            <course>337.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8009962" lon="121.00252405">
+            <ele>65.1706543</ele>
+            <time>2026-11-20T13:59:07Z</time>
+            <speed>14.7</speed>
+            <course>10.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80103127" lon="121.00252216">
+            <ele>64.61212158</ele>
+            <time>2026-11-20T13:59:08Z</time>
+            <speed>13.1</speed>
+            <course>3.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80106239" lon="121.00251834">
+            <ele>65.13775635</ele>
+            <time>2026-11-20T13:59:09Z</time>
+            <speed>12.7</speed>
+            <course>342.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80108954" lon="121.00250248">
+            <ele>64.86993408</ele>
+            <time>2026-11-20T13:59:10Z</time>
+            <speed>12.2</speed>
+            <course>332.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80111113" lon="121.00248167">
+            <ele>64.90380859</ele>
+            <time>2026-11-20T13:59:11Z</time>
+            <speed>11.4</speed>
+            <course>316.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80112345" lon="121.00245945">
+            <ele>64.79418945</ele>
+            <time>2026-11-20T13:59:12Z</time>
+            <speed>7.4</speed>
+            <course>306.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80113295" lon="121.00244146">
+            <ele>66.22442627</ele>
+            <time>2026-11-20T13:59:13Z</time>
+            <speed>6.2</speed>
+            <course>308.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80113728" lon="121.002433">
+            <ele>66.48181152</ele>
+            <time>2026-11-20T13:59:14Z</time>
+            <speed>1.7</speed>
+            <course>308.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80113348" lon="121.00241932">
+            <ele>72.49749756</ele>
+            <time>2026-11-20T14:00:19Z</time>
+            <speed>1.3</speed>
+            <course>308.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80114548" lon="121.00240356">
+            <ele>70.92315674</ele>
+            <time>2026-11-20T14:00:29Z</time>
+            <speed>4.1</speed>
+            <course>295.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80114969" lon="121.00238441">
+            <ele>70.11846924</ele>
+            <time>2026-11-20T14:00:30Z</time>
+            <speed>6.4</speed>
+            <course>265.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80114544" lon="121.00234905">
+            <ele>69.13989258</ele>
+            <time>2026-11-20T14:00:31Z</time>
+            <speed>10.9</speed>
+            <course>258.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.801135" lon="121.00230647">
+            <ele>67.74511719</ele>
+            <time>2026-11-20T14:00:32Z</time>
+            <speed>12.9</speed>
+            <course>252.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80112633" lon="121.00226434">
+            <ele>67.60852051</ele>
+            <time>2026-11-20T14:00:33Z</time>
+            <speed>12.3</speed>
+            <course>256.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8011209" lon="121.00223079">
+            <ele>66.8973999</ele>
+            <time>2026-11-20T14:00:34Z</time>
+            <speed>10.8</speed>
+            <course>274.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80112029" lon="121.00220158">
+            <ele>67.56195068</ele>
+            <time>2026-11-20T14:00:35Z</time>
+            <speed>9.5</speed>
+            <course>267.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8011148" lon="121.00217173">
+            <ele>66.67907715</ele>
+            <time>2026-11-20T14:00:36Z</time>
+            <speed>11.8</speed>
+            <course>270.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80111648" lon="121.00213166">
+            <ele>67.69830322</ele>
+            <time>2026-11-20T14:00:37Z</time>
+            <speed>16.5</speed>
+            <course>275.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80112336" lon="121.00207413">
+            <ele>67.75695801</ele>
+            <time>2026-11-20T14:00:38Z</time>
+            <speed>23.3</speed>
+            <course>291.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80114926" lon="121.00201721">
+            <ele>67.08502197</ele>
+            <time>2026-11-20T14:00:39Z</time>
+            <speed>25.5</speed>
+            <course>296.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80119437" lon="121.00192992">
+            <ele>67.65368652</ele>
+            <time>2026-11-20T14:00:40Z</time>
+            <speed>35.6</speed>
+            <course>297.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80124057" lon="121.00183994">
+            <ele>67.79547119</ele>
+            <time>2026-11-20T14:00:41Z</time>
+            <speed>37.6</speed>
+            <course>298.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80129435" lon="121.00173568">
+            <ele>67.02044678</ele>
+            <time>2026-11-20T14:00:42Z</time>
+            <speed>45.9</speed>
+            <course>297.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80135073" lon="121.00161031">
+            <ele>66.22680664</ele>
+            <time>2026-11-20T14:00:43Z</time>
+            <speed>50.8</speed>
+            <course>297.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8014138" lon="121.00148553">
+            <ele>66.04888916</ele>
+            <time>2026-11-20T14:00:44Z</time>
+            <speed>48.5</speed>
+            <course>298.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80147847" lon="121.00137977">
+            <ele>65.75256348</ele>
+            <time>2026-11-20T14:00:45Z</time>
+            <speed>45.0</speed>
+            <course>297.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80152558" lon="121.0012582">
+            <ele>65.78704834</ele>
+            <time>2026-11-20T14:00:46Z</time>
+            <speed>47.4</speed>
+            <course>295.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80157457" lon="121.00113606">
+            <ele>65.45172119</ele>
+            <time>2026-11-20T14:00:47Z</time>
+            <speed>49.6</speed>
+            <course>296.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80163489" lon="121.00101533">
+            <ele>65.54626465</ele>
+            <time>2026-11-20T14:00:48Z</time>
+            <speed>50.4</speed>
+            <course>299.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80168861" lon="121.00089142">
+            <ele>65.59112549</ele>
+            <time>2026-11-20T14:00:49Z</time>
+            <speed>51.4</speed>
+            <course>297.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80174978" lon="121.00076149">
+            <ele>65.74365234</ele>
+            <time>2026-11-20T14:00:50Z</time>
+            <speed>52.4</speed>
+            <course>297.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80180346" lon="121.0006315">
+            <ele>65.39068604</ele>
+            <time>2026-11-20T14:00:51Z</time>
+            <speed>53.0</speed>
+            <course>298.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80186699" lon="121.00050212">
+            <ele>64.79162598</ele>
+            <time>2026-11-20T14:00:52Z</time>
+            <speed>54.6</speed>
+            <course>298.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80192741" lon="121.00036834">
+            <ele>63.91717529</ele>
+            <time>2026-11-20T14:00:53Z</time>
+            <speed>55.8</speed>
+            <course>297.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8019914" lon="121.00023357">
+            <ele>62.67980957</ele>
+            <time>2026-11-20T14:00:54Z</time>
+            <speed>56.1</speed>
+            <course>296.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80205203" lon="121.00009086">
+            <ele>62.09472656</ele>
+            <time>2026-11-20T14:00:55Z</time>
+            <speed>56.4</speed>
+            <course>295.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80211409" lon="120.99995608">
+            <ele>61.80731201</ele>
+            <time>2026-11-20T14:00:56Z</time>
+            <speed>54.7</speed>
+            <course>296.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80217664" lon="120.99981892">
+            <ele>61.49951172</ele>
+            <time>2026-11-20T14:00:57Z</time>
+            <speed>55.1</speed>
+            <course>296.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8022395" lon="120.99968404">
+            <ele>61.47296143</ele>
+            <time>2026-11-20T14:00:58Z</time>
+            <speed>54.8</speed>
+            <course>296.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8023014" lon="120.99954635">
+            <ele>62.13861084</ele>
+            <time>2026-11-20T14:00:59Z</time>
+            <speed>55.0</speed>
+            <course>295.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80237298" lon="120.99943137">
+            <ele>63.37219238</ele>
+            <time>2026-11-20T14:01:00Z</time>
+            <speed>54.9</speed>
+            <course>298.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80243813" lon="120.99930136">
+            <ele>63.67572021</ele>
+            <time>2026-11-20T14:01:01Z</time>
+            <speed>54.4</speed>
+            <course>298.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80250402" lon="120.99916289">
+            <ele>63.41259766</ele>
+            <time>2026-11-20T14:01:02Z</time>
+            <speed>54.6</speed>
+            <course>298.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80257064" lon="120.99902974">
+            <ele>63.2612915</ele>
+            <time>2026-11-20T14:01:03Z</time>
+            <speed>54.1</speed>
+            <course>298.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80263301" lon="120.99889511">
+            <ele>63.12475586</ele>
+            <time>2026-11-20T14:01:04Z</time>
+            <speed>54.1</speed>
+            <course>296.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80269232" lon="120.99876892">
+            <ele>62.02655029</ele>
+            <time>2026-11-20T14:01:05Z</time>
+            <speed>52.4</speed>
+            <course>297.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80274774" lon="120.99862592">
+            <ele>62.15710449</ele>
+            <time>2026-11-20T14:01:06Z</time>
+            <speed>54.7</speed>
+            <course>295.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8028011" lon="120.99848951">
+            <ele>62.2008667</ele>
+            <time>2026-11-20T14:01:07Z</time>
+            <speed>54.1</speed>
+            <course>295.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8028646" lon="120.99836007">
+            <ele>62.35546875</ele>
+            <time>2026-11-20T14:01:08Z</time>
+            <speed>53.6</speed>
+            <course>299.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80292732" lon="120.99823077">
+            <ele>62.33740234</ele>
+            <time>2026-11-20T14:01:09Z</time>
+            <speed>53.6</speed>
+            <course>298.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80299092" lon="120.9981001">
+            <ele>62.60351562</ele>
+            <time>2026-11-20T14:01:10Z</time>
+            <speed>53.3</speed>
+            <course>297.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8030547" lon="120.9979706">
+            <ele>62.36212158</ele>
+            <time>2026-11-20T14:01:11Z</time>
+            <speed>52.4</speed>
+            <course>299.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80311569" lon="120.99785024">
+            <ele>61.64013672</ele>
+            <time>2026-11-20T14:01:12Z</time>
+            <speed>49.8</speed>
+            <course>299.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80317343" lon="120.99773655">
+            <ele>61.78289795</ele>
+            <time>2026-11-20T14:01:13Z</time>
+            <speed>47.5</speed>
+            <course>298.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80322403" lon="120.99762313">
+            <ele>61.32849121</ele>
+            <time>2026-11-20T14:01:14Z</time>
+            <speed>45.8</speed>
+            <course>298.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80327292" lon="120.99751643">
+            <ele>61.27520752</ele>
+            <time>2026-11-20T14:01:15Z</time>
+            <speed>43.5</speed>
+            <course>298.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8033218" lon="120.99741509">
+            <ele>60.94995117</ele>
+            <time>2026-11-20T14:01:16Z</time>
+            <speed>41.6</speed>
+            <course>299.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80337015" lon="120.99732673">
+            <ele>61.25585938</ele>
+            <time>2026-11-20T14:01:17Z</time>
+            <speed>37.2</speed>
+            <course>299.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.803419" lon="120.99723785">
+            <ele>61.20385742</ele>
+            <time>2026-11-20T14:01:18Z</time>
+            <speed>34.9</speed>
+            <course>299.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80345941" lon="120.99716083">
+            <ele>61.19909668</ele>
+            <time>2026-11-20T14:01:19Z</time>
+            <speed>32.0</speed>
+            <course>299.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80349194" lon="120.99708657">
+            <ele>61.58984375</ele>
+            <time>2026-11-20T14:01:20Z</time>
+            <speed>29.5</speed>
+            <course>296.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80352105" lon="120.997022">
+            <ele>60.94683838</ele>
+            <time>2026-11-20T14:01:21Z</time>
+            <speed>23.2</speed>
+            <course>298.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80354751" lon="120.99696926">
+            <ele>60.5425415</ele>
+            <time>2026-11-20T14:01:22Z</time>
+            <speed>17.8</speed>
+            <course>297.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80356712" lon="120.99692425">
+            <ele>59.70117188</ele>
+            <time>2026-11-20T14:01:23Z</time>
+            <speed>18.0</speed>
+            <course>298.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80359103" lon="120.99689274">
+            <ele>59.27203369</ele>
+            <time>2026-11-20T14:01:24Z</time>
+            <speed>15.4</speed>
+            <course>302.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80360807" lon="120.99686121">
+            <ele>58.83123779</ele>
+            <time>2026-11-20T14:01:25Z</time>
+            <speed>13.8</speed>
+            <course>304.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80362409" lon="120.99683351">
+            <ele>59.25421143</ele>
+            <time>2026-11-20T14:01:26Z</time>
+            <speed>11.7</speed>
+            <course>300.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80363926" lon="120.99680687">
+            <ele>59.2255249</ele>
+            <time>2026-11-20T14:01:27Z</time>
+            <speed>10.8</speed>
+            <course>306.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80365408" lon="120.99678289">
+            <ele>59.38024902</ele>
+            <time>2026-11-20T14:01:28Z</time>
+            <speed>9.6</speed>
+            <course>307.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80366414" lon="120.99675827">
+            <ele>58.92907715</ele>
+            <time>2026-11-20T14:01:29Z</time>
+            <speed>9.4</speed>
+            <course>302.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80367244" lon="120.9967361">
+            <ele>59.48913574</ele>
+            <time>2026-11-20T14:01:30Z</time>
+            <speed>8.9</speed>
+            <course>299.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80368271" lon="120.9967154">
+            <ele>59.82806396</ele>
+            <time>2026-11-20T14:01:31Z</time>
+            <speed>8.1</speed>
+            <course>305.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80369129" lon="120.99669878">
+            <ele>58.45916748</ele>
+            <time>2026-11-20T14:01:32Z</time>
+            <speed>7.3</speed>
+            <course>297.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80370089" lon="120.9966817">
+            <ele>58.15759277</ele>
+            <time>2026-11-20T14:01:33Z</time>
+            <speed>7.3</speed>
+            <course>304.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80370847" lon="120.99666631">
+            <ele>58.1428833</ele>
+            <time>2026-11-20T14:01:34Z</time>
+            <speed>6.2</speed>
+            <course>302.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80371606" lon="120.99665445">
+            <ele>58.09375</ele>
+            <time>2026-11-20T14:01:35Z</time>
+            <speed>5.2</speed>
+            <course>309.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80372157" lon="120.99664454">
+            <ele>57.8949585</ele>
+            <time>2026-11-20T14:01:36Z</time>
+            <speed>4.1</speed>
+            <course>299.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80373238" lon="120.99663852">
+            <ele>60.02087402</ele>
+            <time>2026-11-20T14:02:09Z</time>
+            <speed>1.9</speed>
+            <course>301.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80374312" lon="120.9966144">
+            <ele>60.10174561</ele>
+            <time>2026-11-20T14:02:10Z</time>
+            <speed>12.0</speed>
+            <course>298.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80376462" lon="120.99656505">
+            <ele>60.43536377</ele>
+            <time>2026-11-20T14:02:11Z</time>
+            <speed>18.9</speed>
+            <course>300.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80378801" lon="120.99650641">
+            <ele>60.41229248</ele>
+            <time>2026-11-20T14:02:12Z</time>
+            <speed>24.3</speed>
+            <course>301.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8038229" lon="120.99644082">
+            <ele>60.50891113</ele>
+            <time>2026-11-20T14:02:13Z</time>
+            <speed>28.4</speed>
+            <course>300.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80385777" lon="120.99636695">
+            <ele>60.71868896</ele>
+            <time>2026-11-20T14:02:14Z</time>
+            <speed>31.0</speed>
+            <course>298.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80389335" lon="120.99628144">
+            <ele>60.70635986</ele>
+            <time>2026-11-20T14:02:15Z</time>
+            <speed>35.2</speed>
+            <course>298.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80394115" lon="120.9961715">
+            <ele>60.00817871</ele>
+            <time>2026-11-20T14:02:16Z</time>
+            <speed>42.8</speed>
+            <course>301.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80399846" lon="120.996062">
+            <ele>60.27972412</ele>
+            <time>2026-11-20T14:02:17Z</time>
+            <speed>45.8</speed>
+            <course>300.7</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80405501" lon="120.99594405">
+            <ele>60.65301514</ele>
+            <time>2026-11-20T14:02:18Z</time>
+            <speed>48.4</speed>
+            <course>300.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80411467" lon="120.99582239">
+            <ele>60.45281982</ele>
+            <time>2026-11-20T14:02:19Z</time>
+            <speed>50.2</speed>
+            <course>300.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80417043" lon="120.99569434">
+            <ele>60.88928223</ele>
+            <time>2026-11-20T14:02:20Z</time>
+            <speed>51.0</speed>
+            <course>301.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80423242" lon="120.99557456">
+            <ele>60.10040283</ele>
+            <time>2026-11-20T14:02:21Z</time>
+            <speed>50.6</speed>
+            <course>298.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80429173" lon="120.99545165">
+            <ele>60.10766602</ele>
+            <time>2026-11-20T14:02:22Z</time>
+            <speed>50.7</speed>
+            <course>298.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80435384" lon="120.99532799">
+            <ele>59.87915039</ele>
+            <time>2026-11-20T14:02:23Z</time>
+            <speed>51.1</speed>
+            <course>298.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80441804" lon="120.99520716">
+            <ele>59.46099854</ele>
+            <time>2026-11-20T14:02:24Z</time>
+            <speed>52.1</speed>
+            <course>299.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80448111" lon="120.99508117">
+            <ele>59.03173828</ele>
+            <time>2026-11-20T14:02:25Z</time>
+            <speed>52.8</speed>
+            <course>299.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80454538" lon="120.99495327">
+            <ele>58.82391357</ele>
+            <time>2026-11-20T14:02:26Z</time>
+            <speed>53.5</speed>
+            <course>299.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80461055" lon="120.99482091">
+            <ele>58.68353271</ele>
+            <time>2026-11-20T14:02:27Z</time>
+            <speed>52.4</speed>
+            <course>298.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8046711" lon="120.99469936">
+            <ele>58.12915039</ele>
+            <time>2026-11-20T14:02:28Z</time>
+            <speed>50.4</speed>
+            <course>298.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80472486" lon="120.99458022">
+            <ele>59.89154053</ele>
+            <time>2026-11-20T14:02:29Z</time>
+            <speed>47.9</speed>
+            <course>297.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80477884" lon="120.99446847">
+            <ele>59.88983154</ele>
+            <time>2026-11-20T14:02:30Z</time>
+            <speed>44.7</speed>
+            <course>299.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80483111" lon="120.99436405">
+            <ele>59.72991943</ele>
+            <time>2026-11-20T14:02:31Z</time>
+            <speed>42.8</speed>
+            <course>298.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80488031" lon="120.99426556">
+            <ele>59.5760498</ele>
+            <time>2026-11-20T14:02:32Z</time>
+            <speed>40.1</speed>
+            <course>299.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80492871" lon="120.99417118">
+            <ele>59.30889893</ele>
+            <time>2026-11-20T14:02:33Z</time>
+            <speed>36.5</speed>
+            <course>299.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80497453" lon="120.99409752">
+            <ele>59.10394287</ele>
+            <time>2026-11-20T14:02:34Z</time>
+            <speed>26.5</speed>
+            <course>309.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.8050097" lon="120.99405699">
+            <ele>58.28833008</ele>
+            <time>2026-11-20T14:02:35Z</time>
+            <speed>13.1</speed>
+            <course>322.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80504071" lon="120.99402674">
+            <ele>58.121521</ele>
+            <time>2026-11-20T14:02:36Z</time>
+            <speed>5.3</speed>
+            <course>307.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80504703" lon="120.99400966">
+            <ele>58.64050293</ele>
+            <time>2026-11-20T14:02:37Z</time>
+            <speed>4.5</speed>
+            <course>307.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80504841" lon="120.99401271">
+            <ele>60.48681641</ele>
+            <time>2026-11-20T14:02:43Z</time>
+            <speed>1.5</speed>
+            <course>205.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80503406" lon="120.99400656">
+            <ele>61.86096191</ele>
+            <time>2026-11-20T14:03:18Z</time>
+            <speed>6.0</speed>
+            <course>203.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80499597" lon="120.99399066">
+            <ele>61.7388916</ele>
+            <time>2026-11-20T14:03:19Z</time>
+            <speed>17.1</speed>
+            <course>203.6</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80493746" lon="120.99396256">
+            <ele>61.33203125</ele>
+            <time>2026-11-20T14:03:20Z</time>
+            <speed>27.1</speed>
+            <course>204.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80485586" lon="120.99392445">
+            <ele>61.09777832</ele>
+            <time>2026-11-20T14:03:21Z</time>
+            <speed>36.6</speed>
+            <course>203.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80476695" lon="120.99388138">
+            <ele>61.02539062</ele>
+            <time>2026-11-20T14:03:22Z</time>
+            <speed>39.0</speed>
+            <course>205.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80467768" lon="120.99383379">
+            <ele>61.21405029</ele>
+            <time>2026-11-20T14:03:23Z</time>
+            <speed>40.2</speed>
+            <course>207.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80458298" lon="120.99377889">
+            <ele>61.42053223</ele>
+            <time>2026-11-20T14:03:24Z</time>
+            <speed>44.7</speed>
+            <course>209.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80447841" lon="120.99372098">
+            <ele>60.93920898</ele>
+            <time>2026-11-20T14:03:25Z</time>
+            <speed>45.9</speed>
+            <course>207.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80437744" lon="120.99365979">
+            <ele>60.97235107</ele>
+            <time>2026-11-20T14:03:26Z</time>
+            <speed>45.9</speed>
+            <course>207.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80428097" lon="120.99360201">
+            <ele>61.32757568</ele>
+            <time>2026-11-20T14:03:27Z</time>
+            <speed>43.0</speed>
+            <course>209.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80418983" lon="120.99354739">
+            <ele>61.22991943</ele>
+            <time>2026-11-20T14:03:28Z</time>
+            <speed>40.9</speed>
+            <course>207.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80410238" lon="120.99349894">
+            <ele>60.96142578</ele>
+            <time>2026-11-20T14:03:29Z</time>
+            <speed>39.6</speed>
+            <course>207.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80401312" lon="120.99344903">
+            <ele>61.01635742</ele>
+            <time>2026-11-20T14:03:30Z</time>
+            <speed>39.7</speed>
+            <course>208.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80392581" lon="120.99339686">
+            <ele>61.19494629</ele>
+            <time>2026-11-20T14:03:31Z</time>
+            <speed>39.8</speed>
+            <course>208.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80384125" lon="120.99334744">
+            <ele>60.89794922</ele>
+            <time>2026-11-20T14:03:32Z</time>
+            <speed>36.3</speed>
+            <course>208.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80376537" lon="120.99329977">
+            <ele>60.87432861</ele>
+            <time>2026-11-20T14:03:33Z</time>
+            <speed>33.6</speed>
+            <course>209.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80369484" lon="120.99325045">
+            <ele>60.68145752</ele>
+            <time>2026-11-20T14:03:34Z</time>
+            <speed>30.9</speed>
+            <course>211.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80363186" lon="120.99321364">
+            <ele>60.40441895</ele>
+            <time>2026-11-20T14:03:35Z</time>
+            <speed>28.3</speed>
+            <course>209.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80357334" lon="120.99317663">
+            <ele>60.15838623</ele>
+            <time>2026-11-20T14:03:36Z</time>
+            <speed>25.7</speed>
+            <course>207.8</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80351969" lon="120.99314274">
+            <ele>60.47521973</ele>
+            <time>2026-11-20T14:03:37Z</time>
+            <speed>22.7</speed>
+            <course>207.5</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80347248" lon="120.99311617">
+            <ele>60.12023926</ele>
+            <time>2026-11-20T14:03:38Z</time>
+            <speed>20.0</speed>
+            <course>206.4</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80342958" lon="120.993092">
+            <ele>60.34155273</ele>
+            <time>2026-11-20T14:03:39Z</time>
+            <speed>17.6</speed>
+            <course>208.9</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80339499" lon="120.99307236">
+            <ele>60.18273926</ele>
+            <time>2026-11-20T14:03:40Z</time>
+            <speed>15.2</speed>
+            <course>209.1</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80336838" lon="120.99305316">
+            <ele>60.34246826</ele>
+            <time>2026-11-20T14:03:41Z</time>
+            <speed>9.7</speed>
+            <course>210.3</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80334919" lon="120.993041">
+            <ele>60.48834229</ele>
+            <time>2026-11-20T14:03:42Z</time>
+            <speed>6.6</speed>
+            <course>210.2</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+        <trkpt lat="24.80334322" lon="120.99303687">
+            <ele>60.05541992</ele>
+            <time>2026-11-20T14:03:43Z</time>
+            <speed>2.7</speed>
+            <course>210.0</course>
+            <hdop>0.8</hdop>
+            <vdop>0.5</vdop>
+        </trkpt>
+    </trkseg>
+</trk>
+<metadata>
+    <name>20261120_214907.trk</name>
+    <desc>version=2</desc>
+    <extensions>
+        <agt:ckm>eb4411b0f4f7da91965ae78e5bfe452a</agt:ckm>
+    </extensions>
+</metadata>
+</gpx>

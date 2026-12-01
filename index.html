@@ -1,0 +1,1977 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPX 每日軌跡地圖</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{ --ink:#1c2333; --muted:#6b7280; --line:#e5e7eb; --accent:#2563eb; }
+*{ box-sizing:border-box; }
+html,body{ height:100%; margin:0; }
+body{ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC",sans-serif; color:var(--ink); }
+#sidebar{ position:fixed; top:0; left:0; bottom:0; width:302px; background:#fff; border-right:1px solid var(--line); display:flex; flex-direction:column; z-index:1200; }
+#sidebar .scroll{ overflow-y:auto; flex:1; padding:14px 16px; }
+h1{ font-size:17px; margin:0 0 2px; }
+#status{ font-size:12px; color:var(--muted); min-height:16px; margin-top:2px; }
+.section{ margin:16px 0; padding-top:12px; border-top:1px solid var(--line); }
+.section .row{ display:flex; align-items:center; justify-content:space-between; gap:6px; }
+.section h2{ font-size:12px; letter-spacing:.08em; color:var(--muted); margin:0 0 8px; text-transform:uppercase; }
+label.chip{ display:flex; align-items:center; gap:6px; font-size:13px; padding:4px 0; cursor:pointer; }
+label.chip input{ accent-color:var(--accent); }
+#map{ position:fixed; top:0; left:302px; right:0; bottom:0; background:#dfe8ef; }
+ul#layers{ list-style:none; margin:0; padding:0; }
+.layer-item{ border:1px solid var(--line); border-radius:8px; padding:8px 10px; margin-bottom:8px; }
+.layer-head{ display:flex; align-items:center; gap:8px; }
+.layer-head input{ accent-color:var(--accent); }
+.layer-name{ font-weight:600; font-size:13px; flex:1; }
+.layer-stats{ font-size:11px; color:var(--muted); white-space:nowrap; }
+.layer-sub{ font-size:11px; color:var(--muted); margin:2px 0 0 24px; }
+.opacity-row{ display:flex; align-items:center; gap:8px; margin-top:6px; font-size:11px; color:var(--muted); }
+.opacity-row input{ flex:1; }
+#legendBar{ height:12px; border-radius:6px; margin:4px 0; }
+.legend-labels{ display:flex; justify-content:space-between; font-size:11px; color:var(--muted); }
+.legend-note{ font-size:11px; color:var(--muted); margin-top:4px; }
+.legend-row{ display:flex; align-items:center; gap:6px; font-size:12px; padding:2px 0; }
+.legend-row .dot{ width:10px; height:10px; border-radius:50%; display:inline-block; flex:none; }
+footer{ border-top:1px solid var(--line); padding:12px 16px; }
+.btn{ width:100%; padding:8px 10px; margin:4px 0; font-size:13px; border:1px solid var(--accent); background:var(--accent); color:#fff; border-radius:8px; cursor:pointer; }
+.btn.ghost{ background:#fff; color:var(--accent); }
+.hint{ font-size:11px; color:var(--muted); margin:6px 0 0; }
+#toggleBtn{ display:none; position:fixed; top:10px; left:10px; z-index:1300; background:#fff; border:1px solid var(--line); border-radius:8px; padding:6px 10px; cursor:pointer; }
+.gpx-tip{ font-size:12px; }
+.popup table{ font-size:12px; border-collapse:collapse; }
+.popup td{ padding:2px 10px 2px 0; }
+.popup td:last-child{ font-weight:600; text-align:right; }
+.popup-title{ font-weight:600; font-size:12.5px; margin-bottom:4px; }
+button.mini{ font-size:11px; padding:2px 8px; border:1px solid var(--line); background:#f6f7f9; border-radius:6px; cursor:pointer; }
+button.mini:hover{ background:#eef1f5; }
+.row-btns{ display:flex; gap:6px; }
+select.inp{ width:100%; padding:6px 8px; border:1px solid var(--line); border-radius:6px; font-size:13px; background:#fff; }
+.inline-field{ display:flex; align-items:center; gap:8px; margin-top:8px; font-size:12px; color:var(--muted); }
+.inline-field select{ flex:1; padding:5px 6px; border:1px solid var(--line); border-radius:6px; font-size:12px; background:#fff; }
+.btn-row{ display:flex; gap:6px; }
+.btn-row .btn{ flex:1; margin:4px 0; }
+#animStatus{ font-size:11px; color:var(--muted); margin-top:6px; min-height:14px; }
+#animProgress{ height:4px; background:#eef1f5; border-radius:2px; margin-top:6px; overflow:hidden; }
+#animProgress div{ height:100%; width:0; background:var(--accent); }
+.anim-marker{ position:relative; width:26px; height:26px; background:rgba(255,255,255,.95); border:3px solid #e11d48; border-radius:50%; box-shadow:0 1px 8px rgba(0,0,0,.45); }
+.anim-arrow{ position:absolute; left:50%; top:50%; width:0; height:0; margin-left:-5px; margin-top:-6px; border-left:5px solid transparent; border-right:5px solid transparent; border-bottom:11px solid #e11d48; transform-origin:5px 6px; }
+.video-opts{ display:none; border:1px dashed var(--line); border-radius:8px; padding:10px; margin-top:8px; background:#fafbfc; }
+.video-opts.open{ display:block; }
+.video-opts .field-label{ font-size:11px; color:var(--muted); margin-top:8px; }
+.video-opts .field-label:first-child{ margin-top:0; }
+.export-overlay{ position:fixed; inset:0; background:rgba(10,14,24,.82); z-index:2000; display:flex; align-items:center; justify-content:center; }
+.export-overlay[hidden]{ display:none; }
+.export-card{ width:320px; max-width:86vw; background:#fff; border-radius:14px; padding:22px; text-align:center; }
+.export-card h3{ margin:0 0 4px; font-size:16px; }
+.export-note{ font-size:12px; color:var(--muted); margin-bottom:14px; }
+.export-bar{ height:8px; background:#eef1f5; border-radius:4px; overflow:hidden; }
+.export-bar div{ height:100%; width:0; background:var(--accent); }
+#exportPct{ font-size:12px; color:var(--muted); margin-top:6px; }
+#exportCancelBtn{ margin-top:12px; }
+.dlg-input{ width:100%; margin-top:12px; padding:9px 10px; border:1px solid var(--line); border-radius:8px; font-size:14px; }
+body.mode-3d .leaflet-control-container, body.mode-3d .leaflet-tooltip, body.mode-3d .leaflet-popup{ display:none; }
+body.mode-3d #map{ cursor:grab; }
+body.mode-3d #map:active{ cursor:grabbing; }
+@media (max-width:760px){
+  #sidebar{ transform:translateX(-100%); transition:transform .2s; width:280px; }
+  body.sb-open #sidebar{ transform:none; }
+  #map{ left:0; }
+  #toggleBtn{ display:block; }
+}
+</style>
+</head>
+<body>
+<aside id="sidebar">
+  <div class="scroll">
+    <h1>🗺️ GPX 每日軌跡</h1>
+    <div id="status">初始化中…</div>
+
+    <div class="section">
+      <h2>線段著色</h2>
+      <label class="chip"><input type="radio" name="colormode" value="elevation" checked> 依高度（海拔）</label>
+      <label class="chip"><input type="radio" name="colormode" value="speed"> 依速度</label>
+      <label class="chip"><input type="radio" name="colormode" value="solid"> 單色（依檔案）</label>
+    </div>
+
+    <div class="section">
+      <h2>底圖</h2>
+      <label class="chip"><input type="radio" name="basemap" value="osm" checked> OpenStreetMap 街道</label>
+      <label class="chip"><input type="radio" name="basemap" value="nlsc_hill"> NLSC 台灣地形陰影圖</label>
+      <label class="chip"><input type="radio" name="basemap" value="nlsc_emap"> NLSC 台灣通用電子地圖</label>
+      <label class="chip"><input type="radio" name="basemap" value="nlsc_photo"> NLSC 台灣航照影像</label>
+      <label class="chip"><input type="radio" name="basemap" value="darkgray"> Esri 深灰（免金鑰）</label>
+      <label class="chip"><input type="radio" name="basemap" value="topo"> OpenTopoMap 地形</label>
+      <label class="chip"><input type="radio" name="basemap" value="sat"> Esri 衛星影像</label>
+    </div>
+
+    <div class="section">
+      <h2>線段樣式</h2>
+      <div class="inline-field"><span>粗細</span><input type="range" id="weightRange" min="1" max="8" step="0.5" value="3"><span id="weightVal">3</span></div>
+    </div>
+
+    <div class="section">
+      <div class="row">
+        <h2>圖層（依日期彙整）</h2>
+        <div class="row-btns">
+          <button id="allOn" class="mini">全開</button>
+          <button id="allOff" class="mini">全關</button>
+        </div>
+      </div>
+      <ul id="layers"></ul>
+    </div>
+
+    <div class="section">
+      <h2>動畫播放</h2>
+      <div class="inline-field"><span>圖層</span><select id="animLayerSel"></select></div>
+      <div class="inline-field"><span>速度</span>
+        <select id="animSpeedSel">
+          <option value="1">1x（即時）</option>
+          <option value="10">10x</option>
+          <option value="60" selected>60x</option>
+          <option value="300">300x</option>
+          <option value="600">600x</option>
+          <option value="1800">1800x</option>
+        </select>
+      </div>
+      <div class="btn-row">
+        <button id="playBtn" class="btn">▶ 播放</button>
+        <button id="pauseBtn" class="btn ghost">⏸ 暫停</button>
+        <button id="stopBtn" class="btn ghost">⏹ 停止</button>
+      </div>
+      <div id="animStatus">尚未播放</div>
+      <div id="animProgress"><div></div></div>
+    </div>
+
+    <div class="section">
+      <h2>3D 模式</h2>
+      <button id="toggle3dBtn" class="btn ghost">🧊 切換 3D 模式</button>
+      <div class="inline-field"><span>3D 地面底圖</span>
+        <select id="groundSel">
+          <option value="nlsc_photo" selected>NLSC 航照</option>
+          <option value="nlsc_hill">NLSC 地形陰影圖</option>
+          <option value="nlsc_emap">NLSC 電子地圖</option>
+          <option value="follow">跟隨 2D 底圖</option>
+        </select>
+      </div>
+      <div class="inline-field"><span>垂直誇大</span><input type="range" id="zExagRange" min="1" max="20" step="1" value="3"><span id="zExagVal">3x</span></div>
+      <label class="chip"><input type="checkbox" id="follow3dChk" checked> 播放時鏡頭跟隨圖示</label>
+      <p class="hint">3D 地面由內政部國土測繪中心（wmts.nlsc.gov.tw）圖資＋高程地形構成。拖曳旋轉、滾輪縮放、Shift＋拖曳平移。</p>
+    </div>
+
+    <div class="section">
+      <h2>匯出</h2>
+      <button id="exportPngBtn" class="btn ghost">🖼 匯出圖片（PNG，附標題／時間浮水印）</button>
+      <button id="exportVidBtn" class="btn ghost">🎬 匯出影片（2D 俯視或 3D 立體跟拍）</button>
+      <div id="videoOpts" class="video-opts">
+        <div class="field-label">畫面模式</div>
+        <select id="vidModeSel">
+          <option value="2d" selected>2D 地圖（俯視）</option>
+          <option value="3d">3D 立體（鏡頭跟隨圖示）</option>
+        </select>
+        <div class="field-label">解析度 / 方向</div>
+        <select id="resSel">
+          <option value="1920x1080" selected>橫式 1920 × 1080</option>
+          <option value="1280x720">橫式 1280 × 720</option>
+          <option value="1080x1920">直式 1080 × 1920</option>
+          <option value="720x1280">直式 720 × 1280</option>
+        </select>
+        <div class="field-label">動畫倍速（影片內的時間流速）</div>
+        <select id="vidSpeedSel">
+          <option value="60">60x</option>
+          <option value="100">100x</option>
+          <option value="120">120x</option>
+          <option value="300" selected>300x</option>
+          <option value="600">600x</option>
+          <option value="1200">1200x</option>
+        </select>
+        <div class="btn-row">
+          <button id="startExportBtn" class="btn">開始錄製</button>
+          <button id="cancelExportOptsBtn" class="btn ghost">取消</button>
+        </div>
+      </div>
+      <p class="hint">影片為 WebM/MP4（依瀏覽器），30 fps。2D 模式鏡頭置中圖示；3D 模式以立體跟拍角度拍攝。</p>
+    </div>
+
+    <div class="section">
+      <h2>圖例</h2>
+      <div id="legendBody"></div>
+    </div>
+  </div>
+  <footer>
+    <button id="reloadBtn" class="btn">↻ 重新載入清單</button>
+    <button id="fileBtn" class="btn ghost">＋ 加入 GPX 檔案</button>
+    <input type="file" id="fileInput" accept=".gpx,.xml" multiple hidden>
+    <p class="hint">也可以直接把 .gpx 檔案拖曳到地圖上。點擊軌跡上的點可查看速度 / 高度 / 經緯度。</p>
+  </footer>
+</aside>
+<button id="toggleBtn">☰</button>
+<div id="map"></div>
+<div id="exportOverlay" class="export-overlay" hidden>
+  <div class="export-card">
+    <h3 id="exportTitle">🎬 正在錄製影片…</h3>
+    <div class="export-note" id="exportNote">請稍候，錄製完成會自動下載</div>
+    <div class="export-bar"><div id="exportBarFill"></div></div>
+    <div id="exportPct">0%</div>
+    <button id="exportCancelBtn" class="btn ghost">取消錄製</button>
+  </div>
+</div>
+<div id="pngDialog" class="export-overlay" hidden>
+  <div class="export-card">
+    <h3>🖼 匯出圖片</h3>
+    <div class="export-note">標題與時間會以浮水印繪製在圖片左下角</div>
+    <input id="pngTitleInput" class="dlg-input" type="text" maxlength="80" placeholder="輸入圖片標題（可留空）">
+    <div class="btn-row">
+      <button id="pngOkBtn" class="btn">匯出 PNG</button>
+      <button id="pngCancelBtn" class="btn ghost">取消</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+'use strict';
+/* ============ 工具函式 ============ */
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const escapeHtml = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const haversine = (a, b) => {
+  const R = 6371000, rad = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * rad, dLon = (b.lon - a.lon) * rad;
+  const s = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(s));
+};
+const fmtDist = m => m < 1000 ? `${Math.round(m)} m` : `${(m / 1000).toFixed(2)} km`;
+const fmtTime = t => t ? t.toLocaleString('zh-TW', { hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }) : '—';
+const fmtHM = t => t ? t.toLocaleTimeString('zh-TW', { hour12: false, hour: '2-digit', minute: '2-digit' }) : '';
+
+/* ============ 色彩（免套件，內插漸層） ============ */
+const TURBO = [[48,18,59],[62,64,170],[90,101,232],[70,138,250],[50,170,248],[32,197,220],[31,220,166],[61,237,116],[107,250,91],[165,247,67],[214,230,50],[240,206,61],[246,166,42],[245,125,52],[234,85,53],[212,47,51],[177,24,43],[132,8,37],[84,2,20]];
+const PLASMA = [[0,0,170],[0,80,255],[0,200,255],[0,230,150],[240,240,0],[255,150,0],[225,30,30]]; // 速度：藍(慢) → 青 → 綠 → 黃 → 橙 → 紅(快)
+const SOLID_PALETTE = ['#e6194b','#3cb44b','#4363d8','#f58231','#911eb4','#008080','#f032e6','#9a6324','#800000','#42d4f4','#469990','#000075'];
+
+function scaleColor(anchors, t) {
+  t = Math.max(0, Math.min(1, t));
+  const x = t * (anchors.length - 1);
+  const i = Math.min(Math.floor(x), anchors.length - 2);
+  const f = x - i;
+  const A = anchors[i], B = anchors[i + 1];
+  return `rgb(${Math.round(A[0]+(B[0]-A[0])*f)},${Math.round(A[1]+(B[1]-A[1])*f)},${Math.round(A[2]+(B[2]-A[2])*f)})`;
+}
+const gradientCSS = anchors => `linear-gradient(to right, ${anchors.map(a => `rgb(${a[0]},${a[1]},${a[2]})`).join(',')})`;
+
+/* ============ GPX 解析（原生 DOMParser，零依賴） ============ */
+function parseGpx(text) {
+  const doc = new DOMParser().parseFromString(text, 'application/xml');
+  if (doc.getElementsByTagName('parsererror').length) throw new Error('XML 解析失敗');
+  const els = doc.getElementsByTagName('trkpt');
+  const points = [];
+  let prev = null;
+  for (let i = 0; i < els.length; i++) {
+    const el = els[i];
+    const lat = parseFloat(el.getAttribute('lat'));
+    const lon = parseFloat(el.getAttribute('lon'));
+    if (!isFinite(lat) || !isFinite(lon)) continue;
+    const child = tag => { const n = el.getElementsByTagName(tag)[0]; return n ? n.textContent.trim() : null; };
+    const p = { lat, lon, ele: null, speed: null, time: null, dist: 0 };
+    const ev = parseFloat(child('ele')); if (isFinite(ev)) p.ele = ev;
+    const sv = parseFloat(child('speed')); if (isFinite(sv)) p.speed = sv;
+    const tv = child('time');
+    if (tv) { const d = new Date(tv); if (!isNaN(d)) p.time = d; }
+    if (prev) {
+      const d = haversine(prev, p);
+      p.dist = prev.dist + d;
+      if (p.speed == null && prev.time && p.time) {
+        const dt = (p.time - prev.time) / 1000;
+        if (dt > 0) p.speed = (d / 1000) / (dt / 3600); // 檔案無 speed 標籤時，用距離/時間回推 (km/h)
+      }
+    }
+    points.push(p);
+    prev = p;
+  }
+  if (points.length < 2) throw new Error('軌跡點不足');
+  return points;
+}
+
+/* ============ 狀態與圖層模型 ============ */
+const state = { colorMode: 'elevation', tracks: [], loadedNames: new Set(), fitted: false, lineWidth: 3 };
+const layersMap = new Map(); // key -> {key,name,group,tracks,segments,markers,visible,opacity}
+let nextTrackId = 0;
+
+function layerKeyOf(name) {
+  const m = /^(\d{8})_/.exec(name);
+  return m ? m[1] : '其他';
+}
+function layerTitle(key) {
+  if (key === '其他') return '其他（無日期檔名）';
+  return `${key.slice(0,4)}-${key.slice(4,6)}-${key.slice(6,8)}`;
+}
+function trackLabel(name) {
+  const m = /_(\d{2})(\d{2})(\d{2})\.gpx$/i.exec(name);
+  return m ? `${m[1]}:${m[2]}:${m[3]}` : name.replace(/\.gpx$/i, '');
+}
+
+/* ============ 地圖 ============ */
+const map = L.map('map', { preferCanvas: true });
+const baseLayers = {
+  osm:      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, crossOrigin: true, attribution: '© OpenStreetMap contributors' }),
+  nlsc_hill: L.tileLayer('https://wmts.nlsc.gov.tw/wmts/MOI_HILLSHADE/default/GoogleMapsCompatible/{z}/{y}/{x}', { maxZoom: 19, crossOrigin: true, attribution: '© 內政部國土測繪中心' }),
+  nlsc_emap: L.tileLayer('https://wmts.nlsc.gov.tw/wmts/EMAP5_OPENDATA/default/GoogleMapsCompatible/{z}/{y}/{x}', { maxZoom: 19, crossOrigin: true, attribution: '© 內政部國土測繪中心' }),
+  nlsc_photo: L.tileLayer('https://wmts.nlsc.gov.tw/wmts/PHOTO2/default/GoogleMapsCompatible/{z}/{y}/{x}', { maxZoom: 19, crossOrigin: true, attribution: '© 內政部國土測繪中心' }),
+  darkgray: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16, crossOrigin: true, attribution: '© Esri' }),
+  topo:     L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', { subdomains: 'abc', maxZoom: 17, crossOrigin: true, attribution: '© OpenStreetMap contributors, © OpenTopoMap (CC-BY-SA)' }),
+  sat:      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', { maxZoom: 19, crossOrigin: true, attribution: '© Esri, Maxar, Earthstar Geographics' })
+};
+baseLayers.osm.addTo(map);
+L.control.scale({ imperial: false }).addTo(map);
+
+function createLayer(key) {
+  const layer = { key, name: layerTitle(key), group: L.layerGroup(), tracks: [], segments: [], markers: [], visible: true, opacity: 1 };
+  layersMap.set(key, layer);
+  layer.group.addTo(map);
+  return layer;
+}
+
+/* ============ 加入軌跡（依日期自動彙整到圖層） ============ */
+function addGpxFile(name, text) {
+  const points = parseGpx(text);
+  const id = nextTrackId++;
+  let ascent = 0;
+  for (let i = 1; i < points.length; i++) {
+    if (points[i].ele != null && points[i - 1].ele != null) ascent += Math.max(0, points[i].ele - points[i - 1].ele);
+  }
+  const track = { id, name, label: trackLabel(name), points, ascent };
+  state.tracks.push(track);
+  state.loadedNames.add(name);
+
+  const key = layerKeyOf(name);
+  let layer = layersMap.get(key);
+  if (!layer) layer = createLayer(key);
+  layer.tracks.push(track);
+
+  for (let i = 1; i < points.length; i++) {
+    const seg = L.polyline([[points[i-1].lat, points[i-1].lon], [points[i].lat, points[i].lon]], {
+      weight: state.lineWidth, opacity: layer.opacity, color: '#9ca3af', lineCap: 'round', lineJoin: 'round'
+    });
+    seg._gpx = { track, ia: i - 1, ib: i };
+    seg.addTo(layer.group);
+    layer.segments.push(seg);
+  }
+  const startM = L.circleMarker([points[0].lat, points[0].lon], { radius: 4, color: '#fff', weight: 1.5, fillColor: '#16a34a', fillOpacity: 1, opacity: layer.opacity }).addTo(layer.group);
+  const endM   = L.circleMarker([points[points.length-1].lat, points[points.length-1].lon], { radius: 4, color: '#fff', weight: 1.5, fillColor: '#dc2626', fillOpacity: 1, opacity: layer.opacity }).addTo(layer.group);
+  layer.markers.push(startM, endM);
+
+  if (!state.fitted) {
+    state.fitted = true;
+    const b = L.latLngBounds([]);
+    state.tracks.forEach(t => t.points.forEach(p => b.extend([p.lat, p.lon])));
+    if (b.isValid()) map.fitBounds(b, { padding: [30, 30], maxZoom: 16 });
+  }
+  updateLayerPanel();
+  recolorAll();
+  if (view3d.ready) { view3d.dirty = true; view3d.needFit = true; } // 3D 檢視重建
+}
+
+/* ============ 著色 ============ */
+function segValue(mode, seg) {
+  const t = seg._gpx.track;
+  const a = t.points[seg._gpx.ia], b = t.points[seg._gpx.ib];
+  if (mode === 'elevation') return (a.ele == null || b.ele == null) ? null : (a.ele + b.ele) / 2;
+  if (mode === 'speed') return (a.speed == null || b.speed == null) ? null : (a.speed + b.speed) / 2;
+  return null;
+}
+function colorRange(mode) {
+  let min = Infinity, max = -Infinity;
+  if (mode !== 'solid') {
+    for (const layer of layersMap.values())
+      for (const seg of layer.segments) {
+        const v = segValue(mode, seg);
+        if (v != null) { if (v < min) min = v; if (v > max) max = v; }
+      }
+  }
+  if (!isFinite(min)) { min = 0; max = 1; }
+  return { min, max };
+}
+function segColor(mode, seg, min, max) {
+  if (mode === 'solid') {
+    const idx = state.tracks.indexOf(seg._gpx.track);
+    return SOLID_PALETTE[Math.max(0, idx) % SOLID_PALETTE.length];
+  }
+  const v = segValue(mode, seg);
+  if (v != null && max > min) return scaleColor(mode === 'elevation' ? TURBO : PLASMA, (v - min) / (max - min));
+  return '#9ca3af';
+}
+function recolorAll() {
+  const mode = state.colorMode;
+  const { min, max } = colorRange(mode);
+  for (const layer of layersMap.values())
+    for (const seg of layer.segments) seg.setStyle({ color: segColor(mode, seg, min, max) });
+  updateLegend(min, max);
+  if (view3d.ready) view3d.dirty = true; // 3D 色帶同步更新
+}
+function updateLegend(min, max) {
+  const body = $('#legendBody');
+  if (state.colorMode === 'solid') {
+    body.innerHTML = '<div class="legend-note">每個檔案一種顏色：</div>' +
+      state.tracks.map(t => `<div class="legend-row"><span class="dot" style="background:${SOLID_PALETTE[state.tracks.indexOf(t) % SOLID_PALETTE.length]}"></span>${escapeHtml(t.label)}</div>`).join('');
+  } else {
+    const unit = state.colorMode === 'elevation' ? 'm' : 'km/h';
+    const anchors = state.colorMode === 'elevation' ? TURBO : PLASMA;
+    body.innerHTML =
+      `<div id="legendBar" style="background:${gradientCSS(anchors)}"></div>
+       <div class="legend-labels"><span>${min.toFixed(0)} ${unit}</span><span>${max.toFixed(0)} ${unit}</span></div>
+       <div class="legend-note">${state.colorMode === 'elevation' ? '線段顏色 = 海拔（m），灰色 = 無資料' : '線段顏色 = 速度（km/h）：藍 = 慢 → 紅 = 快，灰色 = 無資料'}</div>`;
+  }
+}
+
+/* ============ 點擊 / 懸停查詢 ============ */
+const CLICK_PX = 12;
+function findNearest(latlng) {
+  const p = map.latLngToContainerPoint(latlng);
+  let best = null;
+  for (const layer of layersMap.values()) {
+    if (!layer.visible) continue;
+    for (const track of layer.tracks) {
+      for (let i = 0; i < track.points.length; i++) {
+        const pt = track.points[i];
+        const q = map.latLngToContainerPoint([pt.lat, pt.lon]);
+        const dx = q.x - p.x, dy = q.y - p.y;
+        const d = Math.sqrt(dx * dx + dy * dy);
+        if (d <= CLICK_PX && (!best || d < best.d)) best = { d, point: pt, track, idx: i };
+      }
+    }
+  }
+  return best;
+}
+function pointPopupHtml(track, idx, p) {
+  return `<div class="popup">
+    <div class="popup-title">${escapeHtml(layerTitle(layerKeyOf(track.name)))} · ${escapeHtml(track.label)}</div>
+    <table>
+      <tr><td>時間</td><td>${fmtTime(p.time)}</td></tr>
+      <tr><td>緯度</td><td>${p.lat.toFixed(6)}</td></tr>
+      <tr><td>經度</td><td>${p.lon.toFixed(6)}</td></tr>
+      <tr><td>高度</td><td>${p.ele == null ? '—' : p.ele.toFixed(1) + ' m'}</td></tr>
+      <tr><td>速度</td><td>${p.speed == null ? '—' : p.speed.toFixed(1) + ' km/h'}</td></tr>
+      <tr><td>距起點</td><td>${fmtDist(p.dist)}</td></tr>
+      <tr><td>點位</td><td>${idx + 1} / ${track.points.length}</td></tr>
+    </table></div>`;
+}
+
+let hoverId = null, lastMove = 0, hoverTrailing = null, lastMouseEvt = null;
+let hoverTip = null, infoPopup = null; // 自管單一 tooltip/popup 實例（Leaflet 1.9 的 map.openTooltip 不會追蹤實例，會造成殘留）
+function closeTip() {
+  hoverId = null;
+  $('#map').style.cursor = '';
+  if (hoverTip) { map.removeLayer(hoverTip); hoverTip = null; }
+}
+function hoverCheck(e) {
+  const f = findNearest(e.latlng);
+  if (f) {
+    $('#map').style.cursor = 'crosshair';
+    const id = f.track.id + ':' + f.idx;
+    if (id !== hoverId) {
+      hoverId = id;
+      const p = f.point;
+      const html = `${fmtTime(p.time)}<br>速度 ${p.speed == null ? '—' : p.speed.toFixed(1) + ' km/h'} · 高度 ${p.ele == null ? '—' : p.ele.toFixed(0) + ' m'}`;
+      if (hoverTip) hoverTip.setLatLng([p.lat, p.lon]).setContent(html);
+      else hoverTip = L.tooltip({ offset: [0, -8], direction: 'top', className: 'gpx-tip' })
+        .setLatLng([p.lat, p.lon]).setContent(html).addTo(map);
+    }
+  } else if (hoverId) {
+    closeTip();
+  }
+}
+map.on('mousemove', e => {
+  lastMouseEvt = e;
+  const now = performance.now();
+  if (now - lastMove < 50) {
+    // 節流期間先排一個尾隨檢查：滑鼠停下後若已離開軌跡，就關閉提示
+    if (!hoverTrailing) {
+      hoverTrailing = setTimeout(() => {
+        hoverTrailing = null;
+        if (lastMouseEvt) hoverCheck(lastMouseEvt);
+      }, 70);
+    }
+    return;
+  }
+  lastMove = now;
+  hoverCheck(e);
+});
+map.on('mouseout', closeTip);
+map.on('click', e => {
+  const f = findNearest(e.latlng);
+  if (!f) return;
+  closeTip();
+  const p = f.point;
+  const html = pointPopupHtml(f.track, f.idx, p);
+  if (infoPopup) infoPopup.setLatLng([p.lat, p.lon]).setContent(html);
+  else infoPopup = L.popup({ closeButton: true, autoPan: true, maxWidth: 270 }).setLatLng([p.lat, p.lon]).setContent(html);
+  infoPopup.openOn(map);
+});
+
+/* ============ 圖層面板 ============ */
+function updateLayerPanel() {
+  const ul = $('#layers');
+  ul.innerHTML = '';
+  const keys = Array.from(layersMap.keys()).sort();
+  for (const key of keys) {
+    const layer = layersMap.get(key);
+    const nTracks = layer.tracks.length;
+    const nPts = layer.tracks.reduce((s, t) => s + t.points.length, 0);
+    const dist = layer.tracks.reduce((s, t) => s + t.points[t.points.length - 1].dist, 0);
+    const ascent = layer.tracks.reduce((s, t) => s + t.ascent, 0);
+    const starts = layer.tracks.map(t => t.points[0] && t.points[0].time).filter(Boolean).sort((a, b) => a - b);
+    const ends = layer.tracks.map(t => t.points[t.points.length - 1] && t.points[t.points.length - 1].time).filter(Boolean).sort((a, b) => b - a);
+    const li = document.createElement('li');
+    li.className = 'layer-item';
+    li.innerHTML = `
+      <div class="layer-head">
+        <input type="checkbox" class="vis" ${layer.visible ? 'checked' : ''}>
+        <span class="layer-name">${escapeHtml(layer.name)}</span>
+        <span class="layer-stats">${nTracks} 軌跡 · ${fmtDist(dist)}</span>
+      </div>
+      <div class="layer-sub">${nPts.toLocaleString()} 點${ascent ? ` · ↑${Math.round(ascent)} m` : ''}${starts.length ? ` · ${fmtHM(starts[0])}–${fmtHM(ends[0])}` : ''}</div>
+      <div class="opacity-row"><span>透明度</span><input type="range" min="0.1" max="1" step="0.05" value="${layer.opacity}"></div>`;
+    li.querySelector('.vis').addEventListener('change', e => { setLayerVisible(layer, e.target.checked); });
+    li.querySelector('input[type=range]').addEventListener('input', e => { setLayerOpacity(layer, parseFloat(e.target.value)); });
+    ul.appendChild(li);
+  }
+  updateAnimLayerSelect();
+}
+function updateAnimLayerSelect() {
+  const sel = $('#animLayerSel');
+  const prev = sel.value;
+  sel.innerHTML = '';
+  const keys = Array.from(layersMap.keys()).sort();
+  keys.forEach(key => {
+    const layer = layersMap.get(key);
+    const opt = document.createElement('option');
+    opt.value = key;
+    opt.textContent = `${layer.name}（${layer.tracks.length} 軌跡）`;
+    sel.appendChild(opt);
+  });
+  if (keys.includes(prev)) sel.value = prev;         // 保留使用者選擇
+  else if (keys.length) sel.value = keys[keys.length - 1]; // 預設最新日期
+}
+function setLayerVisible(layer, vis) {
+  layer.visible = vis;
+  if (vis) layer.group.addTo(map); else map.removeLayer(layer.group);
+}
+function setLayerOpacity(layer, v) {
+  layer.opacity = v;
+  for (const seg of layer.segments) seg.setStyle({ opacity: v });
+  for (const m of layer.markers) m.setStyle({ opacity: v, fillOpacity: v });
+}
+
+/* ============ 載入（伺服器清單 / 拖曳 / 檔案選擇） ============ */
+function setStatus(s) { $('#status').textContent = s; }
+
+async function loadFromServer() {
+  setStatus('讀取檔案清單…');
+  const res = await fetch('api/gpx', { cache: 'no-store' });
+  if (!res.ok) throw new Error(`清單 API 失敗 (${res.status})`);
+  const list = await res.json();
+  let added = 0;
+  for (let i = 0; i < list.length; i++) {
+    const f = list[i];
+    if (state.loadedNames.has(f.name)) continue;
+    setStatus(`載入 ${f.name} (${i + 1}/${list.length})…`);
+    const r = await fetch('gpx/' + encodeURIComponent(f.name), { cache: 'no-store' });
+    if (!r.ok) throw new Error(`讀取 ${f.name} 失敗 (${r.status})`);
+    addGpxFile(f.name, await r.text());
+    added++;
+  }
+  if (!list.length) setStatus('gpx/ 資料夾中沒有檔案，可拖曳檔案加入');
+  else if (!added) setStatus('已是最新');
+  else setStatus(`已載入 ${list.length} 個檔案，共 ${state.tracks.length} 條軌跡`);
+}
+
+function handleFiles(files) {
+  const gpxFiles = Array.from(files).filter(f => /\.(gpx|xml)$/i.test(f.name));
+  if (!gpxFiles.length) { setStatus('請選擇 .gpx 檔案'); return; }
+  let done = 0;
+  gpxFiles.forEach(f => {
+    if (state.loadedNames.has(f.name)) { if (++done === gpxFiles.length) finish(); return; }
+    const rd = new FileReader();
+    rd.onload = () => {
+      try { addGpxFile(f.name, rd.result); }
+      catch (err) { setStatus(`${f.name} 解析失敗：${err.message}`); }
+      if (++done === gpxFiles.length) finish();
+    };
+    rd.onerror = () => { setStatus(`讀取 ${f.name} 失敗`); if (++done === gpxFiles.length) finish(); };
+    rd.readAsText(f);
+  });
+  function finish() { setStatus(`已加入 ${done} 個檔案，共 ${state.tracks.length} 條軌跡`); }
+}
+
+/* ============ UI 事件 ============ */
+$$('input[name=colormode]').forEach(r => r.addEventListener('change', () => { state.colorMode = r.value; recolorAll(); }));
+let currentBase = 'osm';
+$$('input[name=basemap]').forEach(r => r.addEventListener('change', () => {
+  map.removeLayer(baseLayers[currentBase]);
+  currentBase = r.value;
+  baseLayers[currentBase].addTo(map);
+  if (view3d.ready) view3d.groundDirty = true; // 3D 地面地圖換底圖
+}));
+$('#allOn').addEventListener('click', () => { layersMap.forEach(l => setLayerVisible(l, true)); updateLayerPanel(); });
+$('#allOff').addEventListener('click', () => { layersMap.forEach(l => setLayerVisible(l, false)); updateLayerPanel(); });
+$('#reloadBtn').addEventListener('click', () => loadFromServer().catch(err => setStatus(`載入失敗：${err.message}`)));
+$('#fileBtn').addEventListener('click', () => $('#fileInput').click());
+$('#fileInput').addEventListener('change', e => { handleFiles(e.target.files); e.target.value = ''; });
+$('#toggleBtn').addEventListener('click', () => document.body.classList.toggle('sb-open'));
+
+/* 線段粗細 */
+$('#weightRange').addEventListener('input', e => {
+  state.lineWidth = parseFloat(e.target.value);
+  $('#weightVal').textContent = state.lineWidth;
+  for (const layer of layersMap.values())
+    for (const seg of layer.segments) seg.setStyle({ weight: state.lineWidth });
+  if (view3d.ready) view3d.dirty = true; // 3D 色帶寬度同步更新
+});
+
+/* 動畫 */
+$('#playBtn').addEventListener('click', startPlay);
+$('#pauseBtn').addEventListener('click', pausePlay);
+$('#stopBtn').addEventListener('click', stopPlay);
+$('#animSpeedSel').addEventListener('change', () => {
+  player.speedX = parseFloat($('#animSpeedSel').value);
+});
+
+/* 匯出 */
+$('#exportPngBtn').addEventListener('click', () => {
+  $('#pngDialog').hidden = false;
+  $('#pngTitleInput').value = '';
+  setTimeout(() => $('#pngTitleInput').focus(), 50);
+});
+$('#pngCancelBtn').addEventListener('click', () => { $('#pngDialog').hidden = true; });
+$('#pngOkBtn').addEventListener('click', () => {
+  $('#pngDialog').hidden = true;
+  exportPng($('#pngTitleInput').value).catch(err => setStatus(`圖片匯出失敗：${err.message}`));
+});
+$('#pngTitleInput').addEventListener('keydown', e => { if (e.key === 'Enter') $('#pngOkBtn').click(); });
+$('#exportVidBtn').addEventListener('click', () => $('#videoOpts').classList.toggle('open'));
+$('#cancelExportOptsBtn').addEventListener('click', () => $('#videoOpts').classList.remove('open'));
+$('#startExportBtn').addEventListener('click', () => {
+  $('#videoOpts').classList.remove('open');
+  exportVideo().catch(err => setStatus(`影片匯出失敗：${err.message}`));
+});
+$('#exportCancelBtn').addEventListener('click', () => { player.cancelExport = true; });
+
+/* 3D 模式 */
+$('#toggle3dBtn').addEventListener('click', () => toggle3D(!view3d.enabled));
+$('#zExagRange').addEventListener('input', e => {
+  view3d.zExag = parseFloat(e.target.value);
+  $('#zExagVal').textContent = view3d.zExag + 'x';
+  if (view3d.ready) {
+    view3d.dirty = true;       // 重建 3D 色帶高度
+    view3d.groundDirty = true; // 重建地形高度
+  }
+});
+$('#follow3dChk').addEventListener('change', e => { view3d.follow = e.target.checked; });
+$('#groundSel').addEventListener('change', e => {
+  view3d.groundSource = e.target.value;
+  if (view3d.ready) view3d.groundDirty = true; // 重建 3D 地面底圖
+});
+
+
+const mapEl = $('#map');
+['dragenter', 'dragover'].forEach(ev => mapEl.addEventListener(ev, e => e.preventDefault()));
+mapEl.addEventListener('drop', e => {
+  e.preventDefault();
+  handleFiles(e.dataTransfer ? e.dataTransfer.files : []);
+});
+
+/* ============ 3D 檢視狀態（延遲載入 three.js） ============ */
+const view3d = {
+  enabled: false, ready: false, dirty: true, needFit: true,
+  renderer: null, scene: null, camera: null, lookTarget: null,
+  ribbonGroup: null, iconGroup: null, iconArrow: null, iconSphere: null,
+  groundMesh: null, groundDirty: true, groundReady: false, groundPromise: null,
+  groundSource: 'nlsc_photo',
+  hiGroup: null, hiTiles: new Map(), lastHi: 0, terrainElev: null, hiFrame: 0,
+  yaw: Math.PI / 4, pitch: 0.9, dist: 400,
+  follow: true, raf: 0, lastFrame: 0, dragging: false, shiftKey: false,
+  smoothBearing: null, lastBearingT: 0,
+  bounds: null // {cx, cz, radius}
+};
+function ensureThree() {
+  return new Promise((resolve, reject) => {
+    if (window.THREE) return resolve();
+    const s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+    s.onload = () => resolve();
+    s.onerror = () => reject(new Error('無法載入 3D 引擎（three.js），請確認網路連線'));
+    document.head.appendChild(s);
+  });
+}
+
+/* ============ 動畫播放（圖示依速度沿軌跡移動） ============ */
+const player = {
+  running: false, paused: false, exporting: false, cancelExport: false,
+  speedX: 60, seq: null, ti: 0, pi: 0, vclock: 0, jumped: 0, effTotal: 0,
+  marker: null, bearing: 0, lastT: 0, raf: 0
+};
+
+function buildSeq(layerKey) {
+  const layer = layersMap.get(layerKey);
+  if (!layer || !layer.tracks.length) return null;
+  const tracks = layer.tracks.slice().sort((a, b) => {
+    const ta = a.points[0] && a.points[0].time ? a.points[0].time.getTime() : Infinity;
+    const tb = b.points[0] && b.points[0].time ? b.points[0].time.getTime() : Infinity;
+    return ta - tb;
+  });
+  let fallback = Date.now() - 1000;
+  return tracks.map(tr => {
+    const times = new Array(tr.points.length);
+    let t0 = tr.points[0].time ? tr.points[0].time.getTime() : fallback + 1000;
+    fallback = t0;
+    times[0] = t0;
+    for (let i = 1; i < tr.points.length; i++) {
+      const a = tr.points[i - 1], b = tr.points[i];
+      let dt;
+      if (a.time && b.time && b.time > a.time) dt = b.time - a.time;
+      else {
+        const sp = b.speed || a.speed;
+        dt = sp > 0 ? Math.round(haversine(a, b) / (sp / 3.6) * 1000) : 1000;
+      }
+      times[i] = times[i - 1] + Math.max(1, dt);
+    }
+    fallback = times[times.length - 1];
+    return { tr, times };
+  });
+}
+
+function seqEffTotal(seq) {
+  let s = 0;
+  for (const t of seq) s += t.times[t.times.length - 1] - t.times[0];
+  return s;
+}
+
+function playerPosInfo() {
+  const t = player.seq[player.ti];
+  const i = player.pi;
+  const a = t.tr.points[i], b = t.tr.points[i + 1];
+  const ta = t.times[i], tb = t.times[i + 1];
+  const r = tb > ta ? Math.min(1, Math.max(0, (player.vclock - ta) / (tb - ta))) : 0;
+  const lat = a.lat + (b.lat - a.lat) * r;
+  const lon = a.lon + (b.lon - a.lon) * r;
+  const dLon = (b.lon - a.lon) * Math.PI / 180;
+  const bearing = Math.atan2(
+    Math.sin(dLon) * Math.cos(b.lat * Math.PI / 180),
+    Math.cos(a.lat * Math.PI / 180) * Math.sin(b.lat * Math.PI / 180) -
+    Math.sin(a.lat * Math.PI / 180) * Math.cos(b.lat * Math.PI / 180) * Math.cos(dLon));
+  const ele = (a.ele == null || b.ele == null) ? (b.ele != null ? b.ele : a.ele) : (a.ele + (b.ele - a.ele) * r);
+  return { lat, lon, bearing, ele, speed: b.speed || a.speed || null };
+}
+
+function advancePlayer(dtMs) {
+  if (!player.seq) return false;
+  player.vclock += dtMs;
+  const nTracks = player.seq.length;
+  while (player.ti < nTracks - 1) {
+    const t = player.seq[player.ti];
+    if (player.vclock >= t.times[t.times.length - 1]) {
+      const nextStart = player.seq[player.ti + 1].times[0];
+      player.ti++;
+      player.pi = 0;
+      if (player.vclock < nextStart) {
+        player.jumped += nextStart - player.vclock; // 空檔時間不計入進度
+        player.vclock = nextStart;
+      }
+    } else break;
+  }
+  if (player.ti >= nTracks) return false;
+  const t = player.seq[player.ti];
+  if (player.ti === nTracks - 1 && player.vclock >= t.times[t.times.length - 1]) return false; // 播完
+  while (player.pi < t.times.length - 2 && player.vclock >= t.times[player.pi + 1]) player.pi++;
+  return true;
+}
+
+function ensurePlayerMarker() {
+  if (player.marker) return;
+  const icon = L.divIcon({
+    className: '',
+    html: '<div class="anim-marker"><div class="anim-arrow"></div></div>',
+    iconSize: [26, 26], iconAnchor: [13, 13]
+  });
+  player.marker = L.marker([0, 0], { icon, interactive: false, keyboard: false }).addTo(map);
+}
+
+function updatePlayerStatus(pos) {
+  const t = player.seq[player.ti];
+  const t0 = player.seq[0].times[0];
+  const eff = player.effTotal || seqEffTotal(player.seq);
+  const pct = eff > 0 ? Math.min(100, (player.vclock - t0 - (player.jumped || 0)) / eff * 100) : 100;
+  const timeStr = new Date(player.vclock).toLocaleTimeString('zh-TW', { hour12: false });
+  $('#animStatus').textContent = `${timeStr} · ${pos.speed != null ? pos.speed.toFixed(0) + ' km/h' : '—'} · ${t.tr.label}`;
+  $('#animProgress div').style.width = pct + '%';
+}
+
+function renderPlayer() {
+  const pos = playerPosInfo();
+  player.bearing = pos.bearing;
+  ensurePlayerMarker();
+  player.marker.setLatLng([pos.lat, pos.lon]);
+  const el = player.marker.getElement();
+  if (el) el.querySelector('.anim-arrow').style.transform = `rotate(${(pos.bearing * 180 / Math.PI).toFixed(1)}deg)`;
+  map.setView([pos.lat, pos.lon], map.getZoom(), { animate: false }); // 鏡頭跟隨圖示
+  updatePlayerStatus(pos);
+}
+
+function stopPlay() {
+  player.running = false;
+  player.paused = false;
+  cancelAnimationFrame(player.raf);
+  view3d.smoothBearing = null;
+  view3d.lastBearingT = 0;
+  if (player.marker) { player.marker.remove(); player.marker = null; }
+  if (view3d.ready && view3d.iconGroup) view3d.iconGroup.visible = false;
+  player.seq = null;
+  player.ti = 0; player.pi = 0;
+  $('#animStatus').textContent = '尚未播放';
+  $('#animProgress div').style.width = '0%';
+  $('#playBtn').textContent = '▶ 播放';
+}
+
+function startPlay() {
+  if (player.exporting) return;
+  const key = $('#animLayerSel').value;
+  stopPlay();
+  player.seq = buildSeq(key);
+  if (!player.seq) { setStatus('所選圖層沒有軌跡'); return; }
+  player.speedX = parseFloat($('#animSpeedSel').value);
+  player.ti = 0; player.pi = 0;
+  player.vclock = player.seq[0].times[0];
+  player.jumped = 0;
+  player.effTotal = seqEffTotal(player.seq);
+  player.running = true; player.paused = false;
+  $('#playBtn').textContent = '▶ 播放中…';
+  if (view3d.enabled) {
+    view3d.lastFrame = performance.now(); // 由 3D 渲染迴圈驅動
+    view3d.smoothBearing = null;          // 重設平滑方位
+    view3d.lastBearingT = 0;
+    if (view3d.follow) view3d.dist = Math.min(view3d.dist, 120); // 跟拍時拉近
+    if (view3d.ready && view3d.iconGroup) view3d.iconGroup.visible = true;
+  } else {
+    player.lastT = performance.now();
+    player.raf = requestAnimationFrame(tickPlayer);
+  }
+}
+
+function pausePlay() {
+  if (!player.running) return;
+  player.paused = !player.paused;
+  $('#playBtn').textContent = player.paused ? '▶ 繼續' : '▶ 播放中…';
+}
+
+function tickPlayer(now) {
+  if (!player.running) return;
+  const dt = Math.min(200, now - player.lastT);
+  player.lastT = now;
+  if (!player.paused) {
+    const ok = advancePlayer(dt * player.speedX);
+    if (ok) renderPlayer();
+    else { stopPlay(); return; }
+  }
+  player.raf = requestAnimationFrame(tickPlayer);
+}
+
+/* ============ 3D 檢視（three.js，延遲載入） ============ */
+// 使用 Web Mercator（EPSG:3857）公尺座標，讓軌跡與地面地圖精準對齊
+const R_EARTH = 6378137;
+const D2R = Math.PI / 180;
+function mercY(lat) { return R_EARTH * Math.log(Math.tan(Math.PI / 4 + lat * D2R / 2)); }
+function localXY(lat, lon) {
+  const b = view3d.bounds;
+  return { x: (lon - b.lon0) * D2R * R_EARTH, z: mercY(lat) - b.mercY0 };
+}
+function pointXYZ(p) {
+  const r = view3d.bounds;
+  const m = localXY(p.lat, p.lon);
+  const ele = p.ele == null ? r.eleMin : p.ele;
+  return { x: m.x, y: (ele - r.eleMin) * view3d.zExag, z: m.z, ele };
+}
+
+function compute3dBounds() {
+  let lat0 = 0, lon0 = 0, eleMin = Infinity, n = 0;
+  let minX = Infinity, maxX = -Infinity, minZ = Infinity, maxZ = -Infinity;
+  for (const layer of layersMap.values())
+    for (const track of layer.tracks)
+      for (const p of track.points) {
+        lat0 += p.lat; lon0 += p.lon; n++;
+        if (p.ele != null && p.ele < eleMin) eleMin = p.ele;
+      }
+  if (!n) return;
+  lat0 /= n; lon0 /= n;
+  if (!isFinite(eleMin)) eleMin = 0;
+  const mercY0 = mercY(lat0);
+  view3d.bounds = { lat0, lon0, mercY0, eleMin, radius: 0, cx: 0, cz: 0 };
+  for (const layer of layersMap.values())
+    for (const track of layer.tracks)
+      for (const p of track.points) {
+        const m = localXY(p.lat, p.lon);
+        if (m.x < minX) minX = m.x; if (m.x > maxX) maxX = m.x;
+        if (m.z < minZ) minZ = m.z; if (m.z > maxZ) maxZ = m.z;
+      }
+  const cx = (minX + maxX) / 2, cz = (minZ + maxZ) / 2;
+  view3d.bounds = { lat0, lon0, mercY0, eleMin, cx, cz, radius: Math.hypot(maxX - minX, maxZ - minZ) / 2 };
+}
+
+function buildRibbon3D() {
+  if (!view3d.ready) return;
+  view3d.dirty = false;
+  compute3dBounds();
+  const { min, max } = colorRange(state.colorMode);
+  const radius = Math.max(1.5, state.lineWidth) * 1.5; // 圓管半徑（公尺），跟隨「線段粗細」
+  const radial = 8;
+  const group = view3d.ribbonGroup;
+  if (group) {
+    group.traverse(o => { if (o.geometry) o.geometry.dispose(); });
+    group.clear();
+  }
+  for (const layer of layersMap.values())
+    for (const track of layer.tracks) {
+      const pts = track.points;
+      if (pts.length < 2) continue;
+      // 移動平均平滑數值（±3 點），消除 GPS 雜訊造成的色塊
+      const key = state.colorMode === 'speed' ? 'speed' : 'ele';
+      const smoothVals = pts.map((_, i) => {
+        let sum = 0, cnt = 0;
+        for (let j = Math.max(0, i - 3); j <= Math.min(pts.length - 1, i + 3); j++) {
+          const v = pts[j][key];
+          if (v != null) { sum += v; cnt++; }
+        }
+        return cnt ? sum / cnt : null;
+      });
+      const pointColor = i => {
+        if (state.colorMode === 'solid') {
+          const idx = state.tracks.indexOf(track);
+          return SOLID_PALETTE[Math.max(0, idx) % SOLID_PALETTE.length];
+        }
+        const v = smoothVals[i];
+        if (v != null && max > min) return scaleColor(state.colorMode === 'elevation' ? TURBO : PLASMA, (v - min) / (max - min));
+        return '#9ca3af';
+      };
+      // 圓管（圓柱體）軌跡：CatmullRom 平滑曲線 + TubeGeometry，每節套用該點顏色
+      const vecs = pts.map(p => {
+        const m = pointXYZ(p);
+        return new THREE.Vector3(m.x, m.y, m.z);
+      });
+      const curve = new THREE.CatmullRomCurve3(vecs, false, 'catmullrom', 0.5);
+      const segs = pts.length;
+      const geo = new THREE.TubeGeometry(curve, segs, radius, radial, false);
+      const vCount = geo.attributes.position.count;
+      const colors = new Float32Array(vCount * 3);
+      for (let i = 0; i < vCount; i++) {
+        const pIdx = Math.min(pts.length - 1, Math.floor(i / (radial + 1)));
+        const c = new THREE.Color(pointColor(pIdx));
+        colors[i * 3] = c.r; colors[i * 3 + 1] = c.g; colors[i * 3 + 2] = c.b;
+      }
+      geo.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
+      group.add(new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide })));
+    }
+  if (view3d.needFit) {
+    view3d.needFit = false;
+    fit3D();
+  }
+}
+
+function fit3D() {
+  const r = view3d.bounds;
+  if (!r) return;
+  view3d.lookTarget.set(r.cx, 0, r.cz);
+  view3d.yaw = Math.PI / 4;
+  view3d.pitch = 0.95;
+  view3d.dist = Math.min(200000, Math.max(60, r.radius * 1.9));
+}
+
+function ensureLerc() {
+  return new Promise((resolve, reject) => {
+    if (window.Lerc && Lerc.decode) return resolve();
+    const s = document.createElement('script');
+    s.src = 'https://unpkg.com/lerc@4.0.4/LercDecode.js';
+    s.onload = () => resolve();
+    s.onerror = () => reject(new Error('無法載入地形解碼器（lerc）'));
+    document.head.appendChild(s);
+  });
+}
+/* lerc 4.x 需先載入 WASM（load() 會快取） */
+function ensureTerrainDecoder() {
+  return ensureLerc().then(() => {
+    if (window.Lerc && Lerc.isLoaded && Lerc.isLoaded()) return;
+    return window.Lerc && Lerc.load ? Lerc.load() : Promise.resolve();
+  });
+}
+/* Esri WorldElevation3D LERC 高程圖塊（含重試） */
+async function fetchElevationTile(x, y, z) {
+  const url = `https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer/tile/${z}/${y}/${x}`;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetch(url, { mode: 'cors' });
+      if (!res.ok) { if (!attempt) { await sleep(400); continue; } return null; }
+      const buf = await res.arrayBuffer();
+      if (buf.byteLength < 200) return null; // 無資料圖塊（如外海）
+      const dec = Lerc.decode(new Uint8Array(buf));
+      if (dec && dec.pixels && dec.pixels.length) return dec.pixels[0]; // Float32Array 256×256，列 0 = 北
+      return null;
+    } catch (err) { if (!attempt) { await sleep(400); continue; } return null; }
+  }
+  return null;
+}
+
+/* 並發限制抓取整片高程圖塊 */
+async function fetchElevTiles(z, xa, xb, ya, yb) {
+  const map = new Map();
+  const list = [];
+  for (let x = xa; x <= xb; x++) for (let y = ya; y <= yb; y++) list.push([x, y]);
+  const LIMIT = Math.min(6, list.length);
+  async function worker() {
+    while (list.length) {
+      const [x, y] = list.shift();
+      const pix = await fetchElevationTile(x, y, z);
+      if (pix) map.set(x + ':' + y, pix);
+    }
+  }
+  if (LIMIT) await Promise.all(Array.from({ length: LIMIT }, worker));
+  return map;
+}
+
+/* 建立 3D 地形網格（與地圖紋理同一範圍，UV 對齊；圖塊不足自動降一級縮放） */
+async function buildTerrainGeometry(z, x0, x1, y0, y1, Wpx, Hpx, mPerPx) {
+  const STRIDE = 2; // 每 2 像素取樣 → 約 38m 網格（原本 8 像素太粗，全是三角形）
+  const cpt = 256 / STRIDE;
+  const tilesX = x1 - x0 + 1, tilesY = y1 - y0 + 1;
+  const cols = tilesX * cpt + 1, rows = tilesY * cpt + 1;
+  const R2 = 20037508.342789244;
+  const rectW = Wpx * mPerPx, rectH = Hpx * mPerPx;
+  const mPerPxAt = zz => 40075016.68557849 / (Math.pow(2, zz) * 256);
+
+  const b0 = view3d.bounds;
+  const cxAbs = b0.lon0 * D2R * R_EARTH; // 矩形中心的絕對 Mercator x
+  const cyAbs = b0.mercY0;               // 矩形中心的絕對 Mercator y
+  let used = null;
+  for (let zz = z; zz >= Math.max(10, z - 1) && !used; zz--) {
+    const mpp = mPerPxAt(zz);
+    const xa = Math.floor((cxAbs - rectW / 2 + R2) / mpp / 256);
+    const xb = Math.floor((cxAbs + rectW / 2 + R2) / mpp / 256);
+    const ya = Math.floor((R2 - (cyAbs + rectH / 2)) / mpp / 256);
+    const yb = Math.floor((R2 - (cyAbs - rectH / 2)) / mpp / 256);
+    const tmap = await fetchElevTiles(zz, xa, xb, ya, yb);
+    const need = (xb - xa + 1) * (yb - ya + 1);
+    if (tmap.size >= need * 0.6) used = { z: zz, mpp, map: tmap };
+  }
+  if (!used) return null;
+
+  const elev = new Float32Array(cols * rows);
+  const has = new Uint8Array(cols * rows);
+  for (let r = 0; r < rows; r++) {
+    const zNorth = (0.5 - r / (rows - 1)) * rectH; // 北為正（局部）
+    for (let c = 0; c < cols; c++) {
+      const xEast = (c / (cols - 1) - 0.5) * rectW; // 東為正（局部）
+      const px = (cxAbs + xEast + R2) / used.mpp;
+      const py = (R2 - (cyAbs + zNorth)) / used.mpp;
+      const tx = Math.floor(px / 256), ty = Math.floor(py / 256);
+      const data = used.map.get(tx + ':' + ty);
+      if (data) {
+        const ix = Math.min(255, Math.max(0, Math.floor(px - tx * 256)));
+        const iy = Math.min(255, Math.max(0, Math.floor(py - ty * 256)));
+        elev[r * cols + c] = data[iy * 256 + ix];
+        has[r * cols + c] = 1;
+      }
+    }
+  }
+  // 二維內插填補缺失（橫向→縱向→鄰域平均）
+  const fillH = () => {
+    for (let r = 0; r < rows; r++) {
+      let last = null;
+      for (let c = 0; c < cols; c++) {
+        const i = r * cols + c;
+        if (has[i]) last = elev[i]; else if (last != null) elev[i] = last;
+      }
+      last = null;
+      for (let c = cols - 1; c >= 0; c--) {
+        const i = r * cols + c;
+        if (has[i]) last = elev[i]; else if (last != null) elev[i] = last;
+      }
+    }
+  };
+  const fillV = () => {
+    for (let c = 0; c < cols; c++) {
+      let last = null;
+      for (let r = 0; r < rows; r++) {
+        const i = r * cols + c;
+        if (has[i]) last = elev[i]; else if (last != null) elev[i] = last;
+      }
+      last = null;
+      for (let r = rows - 1; r >= 0; r--) {
+        const i = r * cols + c;
+        if (has[i]) last = elev[i]; else if (last != null) elev[i] = last;
+      }
+    }
+  };
+  fillH(); fillV(); fillH();
+  // 剩下的極少數點用全域平均
+  let sum = 0, n2 = 0;
+  for (let i = 0; i < cols * rows; i++) { if (has[i]) { sum += elev[i]; n2++; } }
+  const avg = n2 ? sum / n2 : 0;
+  for (let i = 0; i < cols * rows; i++) { if (!has[i]) { elev[i] = avg; has[i] = 1; } }
+
+  const b = view3d.bounds;
+  const zExag = view3d.zExag || 15;
+  const positions = new Float32Array(cols * rows * 3);
+  const uvs = new Float32Array(cols * rows * 2);
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      const i = r * cols + c;
+      positions[i * 3] = (c / (cols - 1) - 0.5) * rectW;      // 東 +x
+      positions[i * 3 + 1] = (elev[i] - b.eleMin) * zExag;     // 高度
+      positions[i * 3 + 2] = (0.5 - r / (rows - 1)) * rectH;   // 北 +z
+      uvs[i * 2] = c / (cols - 1);
+      uvs[i * 2 + 1] = r / (rows - 1); // 紋理列 0（北）→ v=0（flipY=false）
+    }
+  }
+  const indices = [];
+  for (let r = 0; r < rows - 1; r++) {
+    for (let c = 0; c < cols - 1; c++) {
+      const a = r * cols + c, d = a + 1, e = a + cols, f = e + 1;
+      indices.push(a, d, e, d, f, e); // 繞向朝上（+Y），避免背面剔除
+    }
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+  geo.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
+  geo.setIndex(indices);
+  // 保存高程網格供高解析 LOD 圖塊取樣
+  view3d.terrainElev = { data: elev, cols, rows, rectW, rectH, eleMin: b.eleMin, zExag };
+  return geo;
+}
+
+/* 由地形網格雙線性取樣高程（x/z 為以矩形中心為原點的局部座標） */
+function sampleTerrainElev(xLocal, zLocal) {
+  const g = view3d.terrainElev;
+  if (!g) return null;
+  const c = (xLocal / g.rectW + 0.5) * (g.cols - 1);
+  const r = (0.5 - zLocal / g.rectH) * (g.rows - 1);
+  const c0 = Math.max(0, Math.min(g.cols - 1, Math.floor(c)));
+  const r0 = Math.max(0, Math.min(g.rows - 1, Math.floor(r)));
+  const c1 = Math.min(g.cols - 1, c0 + 1), r1 = Math.min(g.rows - 1, r0 + 1);
+  const fc = c - c0, fr = r - r0;
+  const d = g.data;
+  return (1 - fc) * (1 - fr) * d[r0 * g.cols + c0] + fc * (1 - fr) * d[r0 * g.cols + c1]
+       + (1 - fc) * fr * d[r1 * g.cols + c0] + fc * fr * d[r1 * g.cols + c1];
+}
+
+/* ============ 高解析圖塊覆蓋層（相機附近 z16，解決遠距模糊） ============ */
+const HI_Z = 16;
+const HI_TILE_M = 40075016.68557849 / Math.pow(2, HI_Z); // ≈611.5m
+
+function groundLayerForTiles() {
+  return view3d.groundSource === 'follow' ? baseLayers[currentBase] : (baseLayers[view3d.groundSource] || baseLayers.nlsc_photo);
+}
+
+async function ensureHiTile(tx, ty) {
+  const key = tx + ':' + ty;
+  const old = view3d.hiTiles.get(key);
+  if (old) { old.lastUsed = view3d.hiFrame; return old; }
+  const layer = groundLayerForTiles();
+  const img = await getCachedTile(tileUrlAt(layer, tx, ty, HI_Z));
+  if (!img) return null;
+  const old2 = view3d.hiTiles.get(key); // await 期間可能有並發呼叫已建立
+  if (old2) { old2.lastUsed = view3d.hiFrame; return old2; }
+  const crs = L.CRS.EPSG3857;
+  const centerLL = crs.pointToLatLng(L.point((tx + 0.5) * 256, (ty + 0.5) * 256), HI_Z);
+  const lc = localXY(centerLL.lat, centerLL.lng);
+  const N = 17; // ≈38m 間距，貼合地形
+  const positions = new Float32Array(N * N * 3);
+  const uvs = new Float32Array(N * N * 2);
+  const indices = [];
+  const eleMin = view3d.bounds.eleMin, zExag = view3d.zExag || 3;
+  for (let r = 0; r < N; r++) {
+    for (let c = 0; c < N; c++) {
+      const xL = (c / (N - 1) - 0.5) * HI_TILE_M;
+      const zL = (0.5 - r / (N - 1)) * HI_TILE_M;
+      const elev = sampleTerrainElev(lc.x + xL, lc.z + zL);
+      const y = elev != null ? (elev - eleMin) * zExag : 0;
+      const i = r * N + c;
+      positions[i * 3] = xL;
+      positions[i * 3 + 1] = y + 0.4; // 略高於底層避免 z-fighting
+      positions[i * 3 + 2] = zL;
+      uvs[i * 2] = c / (N - 1);
+      uvs[i * 2 + 1] = r / (N - 1);
+    }
+  }
+  for (let r = 0; r < N - 1; r++)
+    for (let c = 0; c < N - 1; c++) {
+      const a = r * N + c, d = a + 1, e = a + N, f = e + 1;
+      indices.push(a, d, e, d, f, e);
+    }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+  geo.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
+  geo.setIndex(indices);
+  const tex = new THREE.Texture(img);
+  tex.flipY = false;
+  tex.minFilter = THREE.LinearFilter;
+  tex.magFilter = THREE.LinearFilter;
+  tex.generateMipmaps = false;
+  tex.needsUpdate = true;
+  const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: tex, side: THREE.DoubleSide }));
+  mesh.position.set(lc.x, 0, lc.z);
+  const entry = { mesh, lastUsed: view3d.hiFrame };
+  view3d.hiTiles.set(key, entry);
+  view3d.hiGroup.add(mesh);
+  return entry;
+}
+
+/* 相機附近的 z16 圖塊：新增範圍內、移除範圍外（LRU 上限 80 塊） */
+async function updateHiTiles(camX, camY, camZ) {
+  if (!view3d.ready || !view3d.terrainElev) return;
+  const layer = groundLayerForTiles();
+  if ((layer.options.maxZoom || 18) < HI_Z) return;
+  view3d.hiFrame++;
+  const b = view3d.bounds;
+  const cxAbs = b.lon0 * D2R * R_EARTH;
+  const cyAbs = b.mercY0;
+  const R2 = 20037508.342789244;
+  const mpp = HI_TILE_M / 256;
+  const px = (cxAbs + camX + R2) / mpp;
+  const py = (R2 - (cyAbs + camZ)) / mpp;
+  const half = Math.ceil(900 / HI_TILE_M) + 1;
+  const cx = Math.floor(px / 256), cy = Math.floor(py / 256);
+  const jobs = [];
+  for (let tx = cx - half; tx <= cx + half; tx++)
+    for (let ty = cy - half; ty <= cy + half; ty++) jobs.push(ensureHiTile(tx, ty));
+  await Promise.all(jobs);
+  if (view3d.hiTiles.size > 80) {
+    const stale = Array.from(view3d.hiTiles.entries()).sort((a, b) => a[1].lastUsed - b[1].lastUsed);
+    for (const [key, entry] of stale.slice(0, view3d.hiTiles.size - 80)) {
+      view3d.hiGroup.remove(entry.mesh);
+      entry.mesh.geometry.dispose();
+      if (entry.mesh.material.map) entry.mesh.material.map.dispose();
+      view3d.hiTiles.delete(key);
+    }
+  }
+}
+
+function clearHiTiles() {
+  if (!view3d.hiGroup) return;
+  for (const entry of view3d.hiTiles.values()) {
+    view3d.hiGroup.remove(entry.mesh);
+    entry.mesh.geometry.dispose();
+    if (entry.mesh.material.map) entry.mesh.material.map.dispose();
+  }
+  view3d.hiTiles.clear();
+}
+
+/* 把目前底圖的圖塊拼成一張大紋理，貼在 3D 地面上（最大 4096px） */
+function buildGroundTexture() {
+  if (view3d.groundPromise) return view3d.groundPromise;
+  view3d.groundPromise = (async () => {
+    try {
+      view3d.groundDirty = false;
+      clearHiTiles(); // 底圖重建時一併清除高解析覆蓋層
+      let minLat = Infinity, maxLat = -Infinity, minLon = Infinity, maxLon = -Infinity;
+      for (const layer of layersMap.values())
+        for (const track of layer.tracks)
+          for (const p of track.points) {
+            if (p.lat < minLat) minLat = p.lat;
+            if (p.lat > maxLat) maxLat = p.lat;
+            if (p.lon < minLon) minLon = p.lon;
+            if (p.lon > maxLon) maxLon = p.lon;
+          }
+      if (!isFinite(minLat)) { view3d.groundReady = true; return; }
+      const padLat = (maxLat - minLat) * 0.08 || 0.001, padLon = (maxLon - minLon) * 0.08 || 0.001;
+      minLat -= padLat; maxLat += padLat; minLon -= padLon; maxLon += padLon;
+
+      const crs = L.CRS.EPSG3857;
+      const tileLayer = view3d.groundSource === 'follow' ? baseLayers[currentBase] : (baseLayers[view3d.groundSource] || baseLayers.nlsc_hill);
+      const MAX_PX = 4096;
+      let z = Math.min(17, tileLayer.options.maxZoom || 17), minPt, maxPt;
+      for (; z >= 10; z--) {
+        minPt = crs.latLngToPoint(L.latLng(maxLat, minLon), z);
+        maxPt = crs.latLngToPoint(L.latLng(minLat, maxLon), z);
+        if (maxPt.x - minPt.x <= MAX_PX && maxPt.y - minPt.y <= MAX_PX) break;
+      }
+      const n = Math.pow(2, z);
+      const x0 = Math.floor(minPt.x / 256), x1 = Math.floor(maxPt.x / 256);
+      const y0 = Math.max(0, Math.floor(minPt.y / 256)), y1 = Math.min(n - 1, Math.floor(maxPt.y / 256));
+      const W = (x1 - x0 + 1) * 256, H = (y1 - y0 + 1) * 256;
+      const canvas = document.createElement('canvas');
+      canvas.width = W; canvas.height = H;
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#b8c6d0'; // 圖塊覆蓋範圍外（如外海）的底色
+      ctx.fillRect(0, 0, W, H);
+      const jobs = [];
+      for (let x = x0; x <= x1; x++) {
+        for (let y = y0; y <= y1; y++) {
+          const xx = ((x % n) + n) % n;
+          const dx = (x - x0) * 256, dy = (y - y0) * 256;
+          jobs.push(getCachedTile(tileUrlAt(tileLayer, xx, y, z)).then(img => {
+            if (img) ctx.drawImage(img, dx, dy, 256, 256);
+          }));
+        }
+      }
+      await Promise.all(jobs);
+
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.generateMipmaps = false; // 非 2 的冪次畫布安全做法，並減少遠距閃爍
+      tex.minFilter = THREE.LinearFilter;
+      tex.magFilter = THREE.LinearFilter;
+      tex.flipY = false; // 畫布第 0 列 = 北方，搭配 rotateX(-π/2) 後北方落在 +Z
+
+      // 計算地面平面在軌跡座標系中的位置（原點 = 所有點的平均經緯度，Web Mercator 公尺）
+      const mPerPx = 40075016.68557849 / (n * 256);
+      const centerLL = crs.pointToLatLng(L.point((x0 + x1 + 1) / 2 * 256, (y0 + y1 + 1) / 2 * 256), z);
+      const lc = localXY(centerLL.lat, centerLL.lng);
+
+      // 地形（LERC 高程網格），失敗則回退平面
+      let terrainGeo = null;
+      try {
+        await ensureTerrainDecoder();
+        terrainGeo = await buildTerrainGeometry(z, x0, x1, y0, y1, W, H, mPerPx);
+      } catch (err) { terrainGeo = null; }
+
+      const mesh = view3d.groundMesh;
+      if (mesh.material.map) mesh.material.map.dispose();
+      mesh.geometry.dispose();
+      if (terrainGeo) {
+        mesh.geometry = terrainGeo;
+        mesh.rotation.set(0, 0, 0);
+      } else {
+        mesh.geometry = new THREE.PlaneGeometry(W * mPerPx, H * mPerPx);
+        mesh.rotation.x = -Math.PI / 2;
+      }
+      mesh.material = new THREE.MeshBasicMaterial({ map: tex, side: THREE.DoubleSide }); // 無光照全彩（航照原色），任何角度皆明亮可見
+      mesh.position.set(lc.x, -2, lc.z);
+      view3d.groundReady = true;
+    } finally {
+      view3d.groundPromise = null;
+    }
+  })();
+  return view3d.groundPromise;
+}
+
+function update3DIcon() {
+  const pos = playerPosInfo();
+  player.bearing = smoothBearingToward(pos.bearing, pos.speed);
+  const p = pointXYZ({ lat: pos.lat, lon: pos.lon, ele: pos.ele });
+  view3d.iconGroup.position.set(p.x, p.y, p.z);
+  view3d.iconArrow.rotation.y = player.bearing;
+  const s = Math.min(300, Math.max(4, view3d.dist * 0.07));
+  view3d.iconGroup.scale.setScalar(s / 26);
+  view3d.iconGroup.visible = true;
+  updatePlayerStatus(pos);
+}
+
+/* 平滑行進方位：速度極低（GPS 抽動）時保持原方向，行進中以時間比例漸進轉向 */
+function smoothBearingToward(target, speed) {
+  const now = performance.now();
+  const dt = Math.min(1, (now - (view3d.lastBearingT || now)) / 1000);
+  view3d.lastBearingT = now;
+  if (view3d.smoothBearing == null) {
+    view3d.smoothBearing = target;
+    return target;
+  }
+  const lowSpeed = speed == null || speed < 2; // <2 km/h 視為停滯
+  if (!lowSpeed) {
+    view3d.smoothBearing = lerpAngle(view3d.smoothBearing, target, Math.min(1, dt * 2.5));
+  }
+  return view3d.smoothBearing;
+}
+function lerpAngle(a, b, t) {
+  let d = (b - a) % (Math.PI * 2);
+  if (d > Math.PI) d -= Math.PI * 2;
+  if (d < -Math.PI) d += Math.PI * 2;
+  return a + d * t;
+}
+
+function update3DCamera(now, smooth) {
+  if (view3d.follow && player.running && !player.paused) {
+    const bearing = player.bearing;
+    const dir = new THREE.Vector3(Math.sin(bearing), 0, Math.cos(bearing));
+    const pos = view3d.iconGroup.position;
+    const d = Math.max(40, Math.min(500, view3d.dist)); // 近距離跟拍（40–500m）
+    const camPos = pos.clone().addScaledVector(dir, -d).add(new THREE.Vector3(0, d * 0.6, 0));
+    const look = pos.clone().addScaledVector(dir, d * 0.2);
+    if (smooth) {
+      view3d.camera.position.lerp(camPos, 0.2);
+      view3d.lookTarget.lerp(look, 0.2);
+    } else {
+      view3d.camera.position.copy(camPos);
+      view3d.lookTarget.copy(look);
+    }
+  } else {
+    const cp = Math.cos(view3d.pitch);
+    const off = new THREE.Vector3(Math.sin(view3d.yaw) * cp, Math.sin(view3d.pitch), Math.cos(view3d.yaw) * cp).multiplyScalar(view3d.dist);
+    view3d.camera.position.copy(view3d.lookTarget).add(off);
+  }
+  view3d.camera.lookAt(view3d.lookTarget);
+}
+
+function tick3D(now) {
+  view3d.raf = requestAnimationFrame(tick3D);
+  if (!view3d.enabled) return;
+  if (player.exporting) return; // 匯出期間由匯出迴圈完全控制渲染，避免搶幀
+  if (view3d.dirty) buildRibbon3D();
+  if (view3d.groundDirty && view3d.bounds) buildGroundTexture(); // 3D 地面地圖
+  // 相機附近的高解析圖塊（每 400ms 更新一次）
+  const tNow = performance.now();
+  if (tNow - (view3d.lastHi || 0) > 400) {
+    view3d.lastHi = tNow;
+    updateHiTiles(view3d.camera.position.x, view3d.camera.position.y, view3d.camera.position.z);
+  }
+  if (player.running && !player.paused && !player.exporting) {
+    // 低幀率（如軟體渲染）時用較寬的補償上限，維持真實倍速
+    const dt = Math.min(1000, now - (view3d.lastFrame || now));
+    const ok = advancePlayer(dt * player.speedX);
+    if (!ok) stopPlay();
+    else update3DIcon();
+  }
+  view3d.lastFrame = now;
+  update3DCamera(now, true);
+  view3d.renderer.render(view3d.scene, view3d.camera);
+}
+
+function initView3D() {
+  const container = $('#map');
+  const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+  renderer.setSize(container.clientWidth, container.clientHeight);
+  renderer.setClearColor(0x101722);
+  renderer.domElement.style.position = 'absolute';
+  renderer.domElement.style.inset = '0';
+  renderer.domElement.style.zIndex = '750';
+  renderer.domElement.style.display = 'none';
+  container.appendChild(renderer.domElement);
+
+  const scene = new THREE.Scene();
+  const ribbonGroup = new THREE.Group();
+  scene.add(ribbonGroup);
+  const hiGroup = new THREE.Group(); // 高解析圖塊覆蓋層（LOD）
+  scene.add(hiGroup);
+
+  // 地面：貼上目前底圖的地圖紋理（由 buildGroundTexture 填上）
+  const groundMesh = new THREE.Mesh(
+    new THREE.PlaneGeometry(1, 1),
+    new THREE.MeshBasicMaterial({ color: 0x2a3442 })
+  );
+  groundMesh.rotation.x = -Math.PI / 2; // 地面朝上（+Y），法線向上
+  groundMesh.position.y = -2;
+  scene.add(groundMesh);
+
+  const iconGroup = new THREE.Group();
+  const sphere = new THREE.Mesh(new THREE.SphereGeometry(10, 16, 16), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+  const cone = new THREE.Mesh(new THREE.ConeGeometry(8, 24, 4), new THREE.MeshBasicMaterial({ color: 0xe11d48 }));
+  cone.rotation.x = Math.PI / 2; // 尖端朝 +Z（行進方向）
+  cone.position.z = 16;
+  const arrow = new THREE.Group();
+  arrow.add(cone);
+  iconGroup.add(sphere);
+  iconGroup.add(arrow);
+  iconGroup.visible = false;
+  scene.add(iconGroup);
+
+  const camera = new THREE.PerspectiveCamera(55, container.clientWidth / container.clientHeight, 0.1, 500000);
+  camera.position.set(0, 400, 400);
+
+  view3d.renderer = renderer;
+  view3d.scene = scene;
+  view3d.camera = camera;
+  view3d.ribbonGroup = ribbonGroup;
+  view3d.iconGroup = iconGroup;
+  view3d.iconArrow = arrow;
+  view3d.iconSphere = sphere;
+  view3d.groundMesh = groundMesh;
+  view3d.hiGroup = hiGroup;
+  view3d.lookTarget = new THREE.Vector3();
+  view3d.ready = true;
+  view3d.zExag = parseFloat($('#zExagRange').value) || 15;
+
+  const el = renderer.domElement;
+  el.addEventListener('mousedown', e => { view3d.dragging = true; view3d.shiftKey = e.shiftKey; });
+  window.addEventListener('mouseup', () => { view3d.dragging = false; });
+  window.addEventListener('mousemove', e => {
+    if (!view3d.dragging || !view3d.enabled) return;
+    if (view3d.shiftKey) {
+      const right = new THREE.Vector3(-Math.cos(view3d.yaw), 0, Math.sin(view3d.yaw));
+      const fwd = new THREE.Vector3(-Math.sin(view3d.yaw), 0, -Math.cos(view3d.yaw));
+      view3d.lookTarget.addScaledVector(right, -e.movementX * view3d.dist * 0.0012)
+        .addScaledVector(fwd, -e.movementY * view3d.dist * 0.0012);
+    } else {
+      view3d.yaw -= e.movementX * 0.005;
+      view3d.pitch = Math.min(1.55, Math.max(0.02, view3d.pitch - e.movementY * 0.005));
+    }
+  });
+  el.addEventListener('wheel', e => {
+    if (!view3d.enabled) return;
+    e.preventDefault();
+    view3d.dist = Math.min(200000, Math.max(10, view3d.dist * Math.exp(e.deltaY * 0.001)));
+  }, { passive: false });
+  window.addEventListener('resize', () => {
+    if (view3d.enabled) {
+      const c = $('#map');
+      renderer.setSize(c.clientWidth, c.clientHeight);
+      camera.aspect = c.clientWidth / c.clientHeight;
+      camera.updateProjectionMatrix();
+    }
+  });
+}
+
+function toggle3D(on) {
+  if (on && !view3d.enabled) {
+    ensureThree().then(() => {
+      if (!view3d.ready) initView3D();
+      stopPlay();
+      view3d.enabled = true;
+      view3d.dirty = true;
+      document.body.classList.add('mode-3d');
+      view3d.renderer.domElement.style.display = '';
+      view3d.renderer.setSize($('#map').clientWidth, $('#map').clientHeight);
+      view3d.camera.aspect = $('#map').clientWidth / $('#map').clientHeight;
+      view3d.camera.updateProjectionMatrix();
+      $('#toggle3dBtn').textContent = '🗺 回到 2D 模式';
+      view3d.lastFrame = performance.now();
+      view3d.raf = requestAnimationFrame(tick3D);
+    }).catch(err => setStatus(err.message));
+  } else if (!on && view3d.enabled) {
+    stopPlay();
+    view3d.enabled = false;
+    document.body.classList.remove('mode-3d');
+    if (view3d.renderer) view3d.renderer.domElement.style.display = 'none';
+    $('#toggle3dBtn').textContent = '🧊 切換 3D 模式';
+  }
+}
+
+
+/* ============ 匯出（PNG / 影片） ============ */
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+function downloadBlob(blob, name) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+}
+
+const tileCache = new Map(); // url -> Image | null
+/* 手動組圖塊 URL：不能用 layer.getTileUrl（它會用「地圖目前縮放」而非傳入的 z） */
+function tileUrlAt(layer, x, y, z) {
+  let s = '';
+  const subs = layer.options.subdomains;
+  if (subs) {
+    const idx = (x + y) % subs.length;
+    s = subs[idx];
+  }
+  return L.Util.template(layer._url, { r: '', s, x, y, z });
+}
+function getCachedTile(url) {
+  if (tileCache.has(url)) return Promise.resolve(tileCache.get(url));
+  return new Promise(resolve => {
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    const to = setTimeout(() => { tileCache.set(url, null); resolve(null); }, 5000);
+    img.onload = () => { clearTimeout(to); tileCache.set(url, img); resolve(img); };
+    img.onerror = () => { clearTimeout(to); tileCache.set(url, null); resolve(null); };
+    img.src = url;
+  });
+}
+
+function drawPlayIcon(ctx, x, y, bearing) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.beginPath(); ctx.arc(0, 0, 13, 0, Math.PI * 2);
+  ctx.fillStyle = 'rgba(255,255,255,.95)'; ctx.fill();
+  ctx.lineWidth = 3; ctx.strokeStyle = '#e11d48'; ctx.stroke();
+  ctx.rotate(bearing);
+  ctx.beginPath(); ctx.moveTo(0, -9); ctx.lineTo(7, 7); ctx.lineTo(-7, 7); ctx.closePath();
+  ctx.fillStyle = '#e11d48'; ctx.fill();
+  ctx.restore();
+}
+
+async function fetchFrameTiles(center, zoom, w, h) {
+  const tileLayer = baseLayers[currentBase];
+  const world = L.CRS.EPSG3857.latLngToPoint(center, zoom);
+  const tl = { x: world.x - w / 2, y: world.y - h / 2 };
+  const x0 = Math.floor(tl.x / 256), x1 = Math.floor((tl.x + w - 1) / 256);
+  const y0 = Math.floor(tl.y / 256), y1 = Math.floor((tl.y + h - 1) / 256);
+  const n = Math.pow(2, zoom);
+  const jobs = [];
+  for (let x = x0; x <= x1; x++) {
+    for (let y = y0; y <= y1; y++) {
+      if (y < 0 || y >= n) continue;
+      const xx = ((x % n) + n) % n;
+      const dx = x * 256 - tl.x, dy = y * 256 - tl.y;
+      const key = `${xx}:${y}:${zoom}`;
+      const el = tileLayer._tiles && tileLayer._tiles[key] ? tileLayer._tiles[key].el : null;
+      if (el && el.complete && el.naturalWidth) jobs.push(Promise.resolve({ img: el, dx, dy }));
+      else jobs.push(getCachedTile(tileUrlAt(tileLayer, xx, y, zoom)).then(img => ({ img, dx, dy })));
+    }
+  }
+  return { tiles: await Promise.all(jobs), world };
+}
+
+async function drawFrame(ctx, w, h, center, zoom, icon, bearing) {
+  ctx.fillStyle = '#dfe8ef';
+  ctx.fillRect(0, 0, w, h);
+  const { tiles, world } = await fetchFrameTiles(center, zoom, w, h);
+  for (const t of tiles) if (t && t.img) ctx.drawImage(t.img, t.dx, t.dy, 256, 256);
+  const rc = map._renderer && map._renderer._container; // Leaflet Canvas 向量圖層
+  if (rc && rc.width > 0 && rc.height > 0) ctx.drawImage(rc, 0, 0, rc.width, rc.height, 0, 0, w, h);
+  if (icon) {
+    const iw = L.CRS.EPSG3857.latLngToPoint(icon, zoom);
+    drawPlayIcon(ctx, (iw.x - world.x) + w / 2, (iw.y - world.y) + h / 2, bearing || 0);
+  }
+}
+
+function drawWatermark(ctx, w, h, title) {
+  const now = new Date();
+  const timeStr = now.toLocaleString('zh-TW', {
+    hour12: false, year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', second: '2-digit'
+  });
+  const lines = [];
+  if (title && title.trim()) lines.push({ text: title.trim(), font: '600 22px -apple-system, "PingFang TC", sans-serif' });
+  lines.push({ text: timeStr, font: '600 15px -apple-system, "PingFang TC", sans-serif' });
+  if (!lines.length) return;
+  const padX = 20, padY = 14, lineH = 32;
+  ctx.font = lines[0].font;
+  let maxW = 0;
+  for (const l of lines) { ctx.font = l.font; maxW = Math.max(maxW, ctx.measureText(l.text).width); }
+  const bw = maxW + padX * 2;
+  const bh = lines.length * lineH + padY;
+  const bx = 24, by = h - bh - 24; // 左下角
+  ctx.fillStyle = 'rgba(10, 14, 24, 0.62)';
+  ctx.beginPath();
+  if (ctx.roundRect) ctx.roundRect(bx, by, bw, bh, 10);
+  else ctx.rect(bx, by, bw, bh);
+  ctx.fill();
+  ctx.fillStyle = 'rgba(255,255,255,0.96)';
+  ctx.textBaseline = 'middle';
+  lines.forEach((l, i) => {
+    ctx.font = l.font;
+    ctx.fillText(l.text, bx + padX, by + padY / 2 + lineH * i + lineH / 2);
+  });
+}
+
+async function exportPng(title) {
+  if (!state.tracks.length) { setStatus('尚無軌跡可匯出'); return; }
+  setStatus('匯出圖片中…');
+  if (view3d.enabled && view3d.ready) {
+    // 3D 檢視：直接擷取 WebGL 畫面
+    const src = view3d.renderer.domElement;
+    const c = document.createElement('canvas');
+    c.width = src.width; c.height = src.height;
+    const ctx = c.getContext('2d');
+    ctx.drawImage(src, 0, 0);
+    drawWatermark(ctx, c.width, c.height, title);
+    c.toBlob(blob => {
+      if (blob) {
+        downloadBlob(blob, `gpx-map3d-${new Date().toISOString().slice(0, 10)}.png`);
+        setStatus('圖片已匯出');
+      } else setStatus('圖片匯出失敗（瀏覽器不支援）');
+    }, 'image/png');
+    return;
+  }
+  const el = $('#map');
+  const w = el.clientWidth, h = el.clientHeight, scale = 2;
+  const c = document.createElement('canvas');
+  c.width = Math.round(w * scale);
+  c.height = Math.round(h * scale);
+  const ctx = c.getContext('2d');
+  ctx.scale(scale, scale);
+  await drawFrame(ctx, w, h, map.getCenter(), map.getZoom(),
+    player.marker ? player.marker.getLatLng() : null, player.bearing);
+  drawWatermark(ctx, w, h, title);
+  c.toBlob(blob => {
+    if (blob) {
+      downloadBlob(blob, `gpx-map-${new Date().toISOString().slice(0, 10)}.png`);
+      setStatus('圖片已匯出');
+    } else setStatus('圖片匯出失敗（瀏覽器不支援）');
+  }, 'image/png');
+}
+
+async function exportVideo() {
+  if (player.exporting) return;
+  if (!state.tracks.length) { setStatus('尚無軌跡可匯出'); return; }
+  if (typeof MediaRecorder === 'undefined') { setStatus('瀏覽器不支援 MediaRecorder，無法錄製影片'); return; }
+  if ($('#vidModeSel').value === '3d') return exportVideo3D();
+  const [W, H] = $('#resSel').value.split('x').map(Number);
+  const speedX = parseFloat($('#vidSpeedSel').value);
+  const fps = 30;
+  const layerKey = $('#animLayerSel').value;
+  const seq = buildSeq(layerKey);
+  if (!seq) { setStatus('所選圖層沒有軌跡'); return; }
+
+  const el = $('#map');
+  const savedStyle = el.style.cssText;
+  const savedCenter = map.getCenter(), savedZoom = map.getZoom();
+  stopPlay();
+
+  player.exporting = true;
+  player.cancelExport = false;
+  player.seq = seq;
+  player.ti = 0; player.pi = 0;
+  player.vclock = seq[0].times[0];
+  player.jumped = 0;
+  const t0 = seq[0].times[0];
+  const effTotal = seqEffTotal(seq);
+
+  $('#exportOverlay').hidden = false;
+  $('#exportTitle').textContent = '🎬 正在錄製影片…';
+  $('#exportNote').textContent = `${W}×${H}（${W > H ? '橫式' : '直式'}）· ${speedX}x · 30fps · 約 ${Math.max(1, Math.round(effTotal / 1000 / speedX))} 秒`;
+  $('#exportBarFill').style.width = '0%';
+  $('#exportPct').textContent = '準備中…';
+
+  try {
+    el.style.cssText = `position:fixed;left:0;top:0;width:${W}px;height:${H}px;right:auto;bottom:auto;z-index:1600;`;
+    map.invalidateSize();
+    map.setView([seq[0].tr.points[0].lat, seq[0].tr.points[0].lon], savedZoom, { animate: false });
+
+    const stepMs = speedX * 1000 / fps;
+
+    // 預載路徑沿途的圖塊，避免錄製初期出現灰色缺塊
+    $('#exportPct').textContent = '預載地圖圖塊…';
+    let warm = 0;
+    const WARM_LIMIT = Math.min(900, Math.ceil(effTotal / stepMs)); // 最多預載 900 幀（約 30 秒影片）
+    while (warm < WARM_LIMIT && !player.cancelExport) {
+      const ok = advancePlayer(stepMs);
+      if (!ok) break;
+      const pos = playerPosInfo();
+      map.setView([pos.lat, pos.lon], savedZoom, { animate: false });
+      await fetchFrameTiles(map.getCenter(), savedZoom, W, H);
+      warm++;
+      if (warm % 30 === 0) $('#exportPct').textContent = `預載地圖圖塊… ${warm}`;
+    }
+    player.ti = 0; player.pi = 0;
+    player.vclock = seq[0].times[0];
+    player.jumped = 0;
+    map.setView([seq[0].tr.points[0].lat, seq[0].tr.points[0].lon], savedZoom, { animate: false });
+    await sleep(100);
+
+    const canvas = document.createElement('canvas');
+    canvas.width = W; canvas.height = H;
+    const ctx = canvas.getContext('2d');
+
+    const mime = ['video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm', 'video/mp4']
+      .find(m => MediaRecorder.isTypeSupported(m)) || '';
+    // 以真實時間逐幀錄製（canvas.captureStream(fps) + 逐幀繪製），
+    // 確保影片長度 = 幀數 / fps，所有瀏覽器（含 Safari）都適用
+    const stream = canvas.captureStream(fps);
+    const rec = new MediaRecorder(stream, mime ? { mimeType: mime, videoBitsPerSecond: 10e6 } : {});
+    const chunks = [];
+    rec.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+    const stopped = new Promise(res => { rec.onstop = res; });
+    rec.start();
+
+    const frameMs = 1000 / fps;
+    let finished = false, loopErr = null;
+    try {
+      for (;;) {
+        if (player.cancelExport) break;
+        const frameStart = performance.now();
+        const ok = advancePlayer(stepMs);
+        if (!ok) { finished = true; break; }
+        const pos = playerPosInfo();
+        map.setView([pos.lat, pos.lon], savedZoom, { animate: false });
+        await drawFrame(ctx, W, H, map.getCenter(), savedZoom, L.latLng(pos.lat, pos.lon), pos.bearing);
+        const pct = effTotal > 0 ? Math.min(100, (player.vclock - t0 - player.jumped) / effTotal * 100) : 100;
+        $('#exportBarFill').style.width = pct + '%';
+        $('#exportPct').textContent = pct.toFixed(0) + '%';
+        const elapsed = performance.now() - frameStart;
+        if (elapsed < frameMs) await sleep(frameMs - elapsed); // 維持 30fps 節奏
+      }
+    } catch (e) { loopErr = e; }
+    await sleep(300); // 等編碼器消化最後幾幀再停止
+    rec.stop();
+    await stopped;
+
+    const isMp4 = mime.startsWith('video/mp4');
+    if (!player.cancelExport && !loopErr && finished && chunks.length) {
+      const blob = new Blob(chunks, { type: isMp4 ? 'video/mp4' : 'video/webm' });
+      downloadBlob(blob, `gpx-animation-${layerKey}.${isMp4 ? 'mp4' : 'webm'}`);
+      const sizeStr = blob.size >= 1048576 ? (blob.size / 1048576).toFixed(1) + ' MB' : Math.round(blob.size / 1024) + ' KB';
+      setStatus(`影片已匯出（${sizeStr}）`);
+    } else if (player.cancelExport) setStatus('錄製已取消');
+    else setStatus(`影片匯出失敗：${loopErr ? loopErr.message : '未知錯誤'}`);
+  } finally {
+    player.exporting = false;
+    player.cancelExport = false;
+    $('#exportOverlay').hidden = true;
+    el.style.cssText = savedStyle;
+    map.invalidateSize();
+    map.setView(savedCenter, savedZoom, { animate: false });
+    stopPlay();
+  }
+}
+
+async function exportVideo3D() {
+  if (player.exporting) return;
+  if (!state.tracks.length) { setStatus('尚無軌跡可匯出'); return; }
+  const [W, H] = $('#resSel').value.split('x').map(Number);
+  const speedX = parseFloat($('#vidSpeedSel').value);
+  const fps = 30;
+  const layerKey = $('#animLayerSel').value;
+  try { await ensureThree(); }
+  catch (err) { setStatus(err.message); return; }
+  if (!view3d.ready) initView3D();
+  if (view3d.dirty) { view3d.needFit = false; buildRibbon3D(); }
+  const seq = buildSeq(layerKey);
+  if (!seq) { setStatus('所選圖層沒有軌跡'); return; }
+
+  stopPlay();
+  player.exporting = true;
+  player.cancelExport = false;
+  player.seq = seq;
+  player.ti = 0; player.pi = 0;
+  player.vclock = seq[0].times[0];
+  player.jumped = 0;
+  const t0 = seq[0].times[0];
+  const effTotal = seqEffTotal(seq);
+
+  $('#exportOverlay').hidden = false;
+  $('#exportTitle').textContent = '🎬 正在錄製 3D 影片…';
+  $('#exportNote').textContent = `${W}×${H}（${W > H ? '橫式' : '直式'}）· 3D 跟拍 · ${speedX}x · 30fps · 約 ${Math.max(1, Math.round(effTotal / 1000 / speedX))} 秒`;
+  $('#exportBarFill').style.width = '0%';
+  $('#exportPct').textContent = '準備中…';
+
+  // 等 3D 地面地圖就緒再開始錄製
+  for (let i = 0; (view3d.groundDirty || !view3d.groundReady) && i < 5; i++) {
+    $('#exportPct').textContent = '載入 3D 地圖底圖…';
+    await buildGroundTexture();
+  }
+
+  // 預熱沿途高解析圖塊（z16），讓跟拍畫面清晰
+  {
+    const allPts = [];
+    for (const t of seq) for (const p of t.tr.points) allPts.push(p);
+    let done = 0;
+    for (let i = 0; i < allPts.length; i += 12) {
+      const m = pointXYZ(allPts[i]);
+      await updateHiTiles(m.x, 0, m.z);
+      done++;
+      if (done % 40 === 0) $('#exportPct').textContent = `預載高解析圖塊… ${Math.round(done / (allPts.length / 12) * 100)}%`;
+    }
+  }
+  $('#exportPct').textContent = '準備中…';
+
+  const renderer = view3d.renderer;
+  const camera = view3d.camera;
+  const savedCanvasDisplay = renderer.domElement.style.display;
+  const savedSize = { w: $('#map').clientWidth, h: $('#map').clientHeight };
+  const savedPixelRatio = renderer.getPixelRatio();
+  const savedCam = { yaw: view3d.yaw, pitch: view3d.pitch, dist: view3d.dist, target: view3d.lookTarget.clone(), follow: view3d.follow };
+
+  // 跟拍相機：大幅拉近至 icon（固定 80m 距離）
+  const camDist = 80;
+  const camPitch = 0.45;
+  view3d.follow = true;
+  view3d.smoothBearing = null;
+  view3d.lastBearingT = 0;
+
+  try {
+    renderer.domElement.style.display = '';
+    renderer.setPixelRatio(1); // 輸出時以目標解析度 1:1 渲染，避免額外負擔
+    renderer.setSize(W, H, false);
+    camera.aspect = W / H;
+    camera.updateProjectionMatrix();
+    // 初始視角
+    const p0 = playerPosInfo();
+    const m0 = pointXYZ({ lat: p0.lat, lon: p0.lon, ele: p0.ele });
+    const b0 = p0.bearing;
+    const dir0 = new THREE.Vector3(Math.sin(b0), 0, Math.cos(b0));
+    camera.position.set(m0.x - dir0.x * camDist, m0.y + camDist * camPitch * 1.2, m0.z - dir0.z * camDist);
+    view3d.lookTarget.set(m0.x + dir0.x * camDist * 0.2, m0.y, m0.z + dir0.z * camDist * 0.2);
+    camera.lookAt(view3d.lookTarget);
+    view3d.dist = camDist;
+    view3d.pitch = camPitch;
+
+    // 用 2D 畫布中介錄製：WebGL canvas 直接 captureStream 在部分環境只會錄到第一幀
+    const recCanvas = document.createElement('canvas');
+    recCanvas.width = W; recCanvas.height = H;
+    const recCtx = recCanvas.getContext('2d');
+    const mime = ['video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm', 'video/mp4']
+      .find(m => MediaRecorder.isTypeSupported(m)) || '';
+    const stream = recCanvas.captureStream(fps);
+    const rec = new MediaRecorder(stream, mime ? { mimeType: mime, videoBitsPerSecond: 12e6 } : {});
+    const chunks = [];
+    rec.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+    const stopped = new Promise(res => { rec.onstop = res; });
+    rec.start();
+
+    const stepMs = speedX * 1000 / fps;
+    const frameMs = 1000 / fps;
+    let finished = false, loopErr = null;
+    try {
+      for (;;) {
+        if (player.cancelExport) break;
+        const frameStart = performance.now();
+        const ok = advancePlayer(stepMs);
+        if (!ok) { finished = true; break; }
+        const pos = playerPosInfo();
+        // 平滑轉向（低速 GPS 抽動不影響視角）
+        if (view3d.smoothBearing == null) view3d.smoothBearing = pos.bearing;
+        else if (pos.speed == null || pos.speed >= 2) view3d.smoothBearing = lerpAngle(view3d.smoothBearing, pos.bearing, 0.3);
+        player.bearing = view3d.smoothBearing;
+        const p = pointXYZ({ lat: pos.lat, lon: pos.lon, ele: pos.ele });
+        view3d.iconGroup.position.set(p.x, p.y, p.z);
+        view3d.iconArrow.rotation.y = player.bearing;
+        view3d.iconGroup.scale.setScalar(Math.min(300, Math.max(4, camDist * 0.07)) / 26);
+        view3d.iconGroup.visible = true;
+        // 相機置中跟隨圖示（沿行進方向後上方跟拍）
+        const dir = new THREE.Vector3(Math.sin(pos.bearing), 0, Math.cos(pos.bearing));
+        camera.position.set(p.x - dir.x * camDist, p.y + camDist * camPitch * 1.2, p.z - dir.z * camDist);
+        view3d.lookTarget.set(p.x + dir.x * camDist * 0.25, p.y, p.z + dir.z * camDist * 0.25);
+        camera.lookAt(view3d.lookTarget);
+        await updateHiTiles(camera.position.x, camera.position.y, camera.position.z); // 跟拍沿途載入高解析圖塊
+        renderer.render(view3d.scene, camera);
+        recCtx.drawImage(renderer.domElement, 0, 0, W, H); // 複製 WebGL 畫面到錄製用 2D 畫布
+        const pct = effTotal > 0 ? Math.min(100, (player.vclock - t0 - player.jumped) / effTotal * 100) : 100;
+        $('#exportBarFill').style.width = pct + '%';
+        $('#exportPct').textContent = pct.toFixed(0) + '%';
+        const elapsed = performance.now() - frameStart;
+        if (elapsed < frameMs) await sleep(frameMs - elapsed);
+      }
+    } catch (e) { loopErr = e; }
+    await sleep(300);
+    rec.stop();
+    await stopped;
+
+    const isMp4 = mime.startsWith('video/mp4');
+    if (!player.cancelExport && !loopErr && finished && chunks.length) {
+      const blob = new Blob(chunks, { type: isMp4 ? 'video/mp4' : 'video/webm' });
+      downloadBlob(blob, `gpx-animation-3d-${layerKey}.${isMp4 ? 'mp4' : 'webm'}`);
+      const sizeStr = blob.size >= 1048576 ? (blob.size / 1048576).toFixed(1) + ' MB' : Math.round(blob.size / 1024) + ' KB';
+      setStatus(`3D 影片已匯出（${sizeStr}）`);
+    } else if (player.cancelExport) setStatus('錄製已取消');
+    else setStatus(`3D 影片匯出失敗：${loopErr ? loopErr.message : '未知錯誤'}`);
+  } finally {
+    player.exporting = false;
+    player.cancelExport = false;
+    $('#exportOverlay').hidden = true;
+    // 還原渲染器與相機
+    renderer.domElement.style.display = savedCanvasDisplay;
+    renderer.setPixelRatio(savedPixelRatio);
+    if (view3d.enabled) {
+      renderer.setSize(savedSize.w, savedSize.h, false);
+      camera.aspect = savedSize.w / savedSize.h;
+    } else {
+      renderer.setSize(1, 1, false); // 非 3D 模式時縮小以省資源
+    }
+    camera.updateProjectionMatrix();
+    view3d.yaw = savedCam.yaw; view3d.pitch = savedCam.pitch; view3d.dist = savedCam.dist;
+    view3d.lookTarget.copy(savedCam.target);
+    view3d.follow = savedCam.follow;
+    if (view3d.iconGroup) view3d.iconGroup.visible = false;
+    stopPlay();
+  }
+}
+
+/* ============ 啟動 ============ */
+loadFromServer().catch(err => setStatus('未偵測到伺服器：請執行 python3 server.py，或直接拖曳 GPX 檔案到地圖'));
+</script>
+</body>
+</html>
